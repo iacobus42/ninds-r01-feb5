@@ -40,7 +40,7 @@ seeds_in <- seeds$phecode[seeds$type == "Direct" & seeds$phecode != loocv_phecod
 # only need to check Not Associated here since only seeds are inputs
 tide_phecodes <- seeds$phecode[seeds$type == "Not associated"]
 
-if (file.exists(glue::glue("{fit_paths}/{target_phecode}.rds"))) {
+if (file.exists(glue::glue("{fit_paths}/{loocv_phecode}.rds"))) {
   q()
 }
 
@@ -113,18 +113,18 @@ DBI::dbDisconnect(db)
 
 # Fit and Save Model
 model <- feglm(
-    n_events ~ 
-      i(relative_time_period, case, -20) + 
-      i(relative_time_period, interaction_term, -20) | 
-      code_type^case + code_type^relative_time_period + code_type^age_at_t + code_type^female,
-    data = model_data |> filter(relative_time_period >= -30),
-    family = quasipoisson(),
-    offset = ~ log(days_at_risk),
-    vcov = ~ strata,
-    lean = TRUE
-  )
+  n_events ~ 
+    i(relative_time_period, case, -20) + 
+    i(relative_time_period, interaction_term, -20) | 
+    code_type^case + code_type^relative_time_period + code_type^age_at_t + code_type^female,
+  data = model_data |> filter(relative_time_period >= -30),
+  family = quasipoisson(),
+  offset = ~ log(days_at_risk),
+  vcov = ~ strata,
+  lean = TRUE
+)
 
 write_rds(
   broom::tidy(model),
-  glue::glue("{fit_paths}/{target_phecode}.rds")
+  glue::glue("{fit_paths}/{loocv_phecode}.rds")
 )
