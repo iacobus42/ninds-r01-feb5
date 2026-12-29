@@ -128,6 +128,6 @@ model <- feglm(
   )
 
 write_rds(
-  model,
+  broom::tidy(model),
   glue::glue("{fit_paths}/{target_phecode}.rds")
 )
