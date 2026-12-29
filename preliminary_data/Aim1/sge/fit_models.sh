@@ -32,5 +32,5 @@ export OPENBLAS_NUM_THREADS=1
 read phecode < <(sed -n "${SGE_TASK_ID}p" ~/projects/pd-db/R/analysis/phecodes_for_analysis.txt)
 echo "task ${SGE_TASK_ID}: phecode=${phecode}"
 
-cd ~/grants/NINDS-R01-Feb5/preliminary_data/Aim1/discovery/
+cd ~/grants/2027/ninds-r01-feb5/preliminary_data/Aim1/discovery/
 apptainer exec "$HOME/r.sif" Rscript fit_phecode_model.R "$phecode"
