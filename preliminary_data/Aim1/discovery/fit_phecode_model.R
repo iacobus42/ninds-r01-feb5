@@ -25,20 +25,14 @@ connect_to_duckdb <- function(path, read_only = TRUE, cores = 28, mem_limit = "5
 
 db_path <- "/Shared/lss_jsimmeri/data/pd-db/data.duckdb"
 
-seed_path <- "~/projects/pd-db/R/analysis/neilson_phecodes.xlsx"
+seed_path <- "~/projects/pd-db/R/analysis/r01_seeds.csv"
 
 fit_paths <- glue::glue(
   "/Shared/lss_jsimmeri/data/grants/2027/ninds-r01/aim1/phecode_fits/"
 )
 
 # Construct List of Target, Tide Phecodes
-seeds <- readxl::read_xlsx(seed_path) |>
-  select(
-    phecode, type = `Direct/Indirect/Not Associated`
-  ) |>
-  mutate(
-    phecode = as.numeric(phecode)
-  )
+seeds <- read_csv(seed_path)
 
 args <- commandArgs(trailingOnly = TRUE)
 target_phecode <- args[[1]]
