@@ -37,7 +37,8 @@ seeds <- read_csv(seed_path)
 args <- commandArgs(trailingOnly = TRUE)
 loocv_phecode <- args[[1]]
 seeds_in <- seeds$phecode[seeds$type == "Direct" & seeds$phecode != loocv_phecode]
-tide_phecodes <- seeds$phecode[seeds$type == "Not associated" & seeds$phecode != target_phecode]
+# only need to check Not Associated here since only seeds are inputs
+tide_phecodes <- seeds$phecode[seeds$type == "Not associated"]
 
 if (file.exists(glue::glue("{fit_paths}/{target_phecode}.rds"))) {
   q()
