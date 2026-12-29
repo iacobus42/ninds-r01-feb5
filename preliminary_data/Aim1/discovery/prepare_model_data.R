@@ -209,6 +209,12 @@ write_delim(
   col_names = FALSE
 )
 
+write_delim(
+  phecodes_for_analysis |> filter(type == "Direct") |> select(phecode),
+  "~/projects/pd-db/R/analysis/seeds_only.txt",
+  col_names = FALSE
+)
+
 write_csv(
   phecodes_for_analysis,
   "~/projects/pd-db/R/analysis/r01_seeds.csv"
