@@ -15,9 +15,6 @@ library(tidyverse)
 # Where to find the database for the cohort
 db_path <- "/Shared/lss_jsimmeri/data/pd-db/data.duckdb"
 
-# What are the seed conditions as flagged by LN
-seed_path <- "~/projects/pd-db/R/analysis/neilson_phecodes.xlsx"
-
 # Location of the feglm() fits for the by phecode model
 fit_paths <- glue::glue(
   "/Shared/lss_jsimmeri/data/grants/2027/ninds-r01/aim1/phecode_fits/"
