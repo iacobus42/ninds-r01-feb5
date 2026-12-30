@@ -172,7 +172,10 @@ selected_phecodes <- populated |>
 
 # need to also include/force include all seeds
 schrag_2022 <- read_csv(
-  "~/grants/2027/ninds-r01-feb5/preliminary_data/Aim1/discovery/schrag_2022.csv"
+  "~/grants/2027/ninds-r01-feb5/preliminary_data/Aim1/discovery/schrag_2022.csv",
+  col_types = cols(
+    phecode = col_character()
+  )
 )
 
 selected_phecodes <- selected_phecodes |>
