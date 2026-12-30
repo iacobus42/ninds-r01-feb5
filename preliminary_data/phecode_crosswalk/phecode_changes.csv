@@ -1,0 +1,1876 @@
+phecode,phecode_desc,has_children,icd9_codes,icd10_codes_before,icd10_codes_after,codes_added,codes_removed,status,injury_codes_only
+008,Intestinal infection,True,91,31,89,58,0,refit,False
+008.5,Bacterial enteritis,True,44,34,42,8,0,refit,False
+008.51,Intestinal e.coli,False,7,5,5,0,0,unchanged,False
+008.52,Intestinal infection due to C. difficile,False,1,3,3,0,0,unchanged,False
+008.6,Viral Enteritis,False,10,10,12,2,0,refit,False
+008.7,Intestinal infection due to protozoa,False,5,5,5,0,0,unchanged,False
+010,Tuberculosis,False,496,66,68,2,0,refit,False
+031,Diseases due to other mycobacteria,True,11,3,12,9,0,refit,False
+031.1,Leprosy,False,7,9,9,0,0,unchanged,False
+038,Septicemia,True,25,7,32,25,0,refit,False
+038.1,Gram negative septicemia,False,11,17,17,0,0,unchanged,False
+038.2,Gram positive septicemia,False,7,7,7,0,0,unchanged,False
+038.3,Bacteremia,False,1,1,1,0,0,unchanged,False
+041,Bacterial infection NOS,True,122,133,195,62,0,refit,False
+041.1,Staphylococcus infections,True,6,4,10,6,0,refit,False
+041.11,Methicillin sensitive Staphylococcus aureus,False,1,3,3,0,0,unchanged,False
+041.12,Methicillin resistant Staphylococcus aureus,False,2,3,3,0,0,unchanged,False
+041.2,Streptococcus infection,True,15,13,17,4,0,refit,False
+041.21,Rheumatic fever / chorea,False,5,4,4,0,0,unchanged,False
+041.4,E. coli,False,5,6,6,0,0,unchanged,False
+041.8,H. pylori,False,1,1,1,0,0,unchanged,False
+041.9,Infection with drug-resistant microorganisms,False,19,20,24,4,0,refit,False
+053,Herpes zoster,True,13,4,11,7,0,refit,False
+053.1,Herpes zoster with nervous system complications,False,7,7,7,0,0,unchanged,False
+054,Herpes simplex,False,26,24,27,3,0,refit,False
+070,Viral hepatitis,True,38,10,54,44,0,refit,False
+070.1,Viral hepatitis A,False,2,2,2,0,0,unchanged,False
+070.2,Viral hepatitis B,False,10,9,10,1,0,refit,False
+070.3,Viral hepatitis C,False,7,7,7,0,0,unchanged,False
+070.4,Chronic hepatitis,False,5,7,8,1,0,refit,False
+070.9,Hepatitis NOS,False,1,17,17,0,0,unchanged,False
+071,Human immunodeficiency virus [HIV] disease,True,17,3,4,1,0,refit,False
+071.1,"HIV infection, symptomatic",False,5,1,1,0,0,unchanged,False
+078,Viral warts & HPV,False,6,6,6,0,0,unchanged,False
+079,Viral infection,True,130,141,177,38,2,refit,False
+079.1,Varicella infection,False,5,7,7,0,0,unchanged,False
+079.2,Infectious mononucleosis,False,2,19,21,2,0,refit,False
+079.9,"Viremia, NOS",False,1,1,1,0,0,unchanged,False
+080,Postoperative infection,False,8,23,27,8,4,refit,True
+081,Infection/inflammation of internal prosthetic device; implant; and graft,True,17,116,51,26,91,refit,False
+081.1,Graft-versus-host disease,True,5,2,5,3,0,refit,False
+081.11,Acute graft-versus-host disease,False,2,2,2,0,0,unchanged,False
+081.12,Chronic graft-versus-host disease,False,1,1,1,0,0,unchanged,False
+090,Sexually transmitted infections (not HIV or hepatitis),True,147,99,146,47,0,refit,False
+090.2,Gonococcal infections,False,44,32,34,2,0,refit,False
+090.3,Venereal diseases due to Chlamydia trachomatis,False,8,11,11,0,0,unchanged,False
+1000,Burns,False,388,2606,3708,1102,0,refit,True
+1001,Foreign body injury,False,62,497,631,134,0,refit,True
+1002,"Symptoms concerning nutrition, metabolism, and development",False,3,6,6,0,0,unchanged,False
+1003,Sudden death,False,5,0,0,0,0,unchanged,False
+1004,Other signs and symptoms involving emotional state,False,7,8,8,0,0,unchanged,False
+1005,Other symptoms,False,9,9,8,0,1,refit,False
+1006,Crushing injury,False,45,243,316,92,19,refit,True
+1007,Injury to blood vessels,False,102,1742,2514,775,3,refit,True
+1008,Crushing or internal injury to organs,False,159,1031,1164,352,219,refit,True
+1009,"Injury, NOS",False,18,815,2575,1766,6,refit,True
+1010,Other tests,True,136,130,1248,1118,0,refit,False
+1010.1,Screening for infectious and parasitic diseases,False,0,0,14,14,0,refit,False
+1010.2,Screening for malignant neoplasms,False,0,0,25,25,0,refit,False
+1010.3,Screening for other diseases and disorders,False,0,0,39,39,0,refit,False
+1010.4,Genetic Test,False,0,0,28,28,0,refit,False
+1010.6,Persons encountering health services in circumstances related to reproduction,False,0,0,194,194,0,refit,False
+1010.7,"Persons with potential health hazards related to socioeconomic, psychosocial, and other circumstances",False,0,0,395,395,0,refit,False
+1011,Complications of surgical and medical procedures,False,23,790,752,381,419,refit,False
+1012,Late effect,False,5,664,2,0,662,refit,True
+1013,Asphyxia and hypoxemia,False,3,5,171,166,0,refit,True
+1014,"Effects of heat, cold and air pressure",False,26,214,637,423,0,refit,True
+1015,Effects of other external causes,False,42,218,235,132,115,refit,False
+1019,Other ill-defined and unknown causes of morbidity and mortality,False,7,17,18,2,1,refit,False
+1089,Acquired absence of limb,False,0,0,72,72,0,refit,False
+1090,Acquired absence of organs,False,0,0,31,31,0,refit,False
+110,Dermatophytosis / Dermatomycosis,True,17,0,17,17,0,refit,False
+110.1,Dermatophytosis,True,9,5,10,5,0,refit,False
+110.11,Dermatophytosis of nail,False,1,1,1,0,0,unchanged,False
+110.12,Athlete's foot,False,1,1,1,0,0,unchanged,False
+110.13,Dermatophytosis of the body,False,2,3,3,0,0,unchanged,False
+110.2,Dermatomycoses,False,7,6,7,1,0,refit,False
+1100,Family history,False,1,14,80,66,0,refit,False
+112,Candidiasis,True,12,16,18,2,0,refit,False
+112.3,Candidiasis of skin and nails,False,1,1,1,0,0,unchanged,False
+117,Mycoses,True,46,35,78,43,0,refit,False
+117.1,Histoplasmosis,False,25,8,8,0,0,unchanged,False
+117.2,Coccidioidomycosis,False,4,6,7,1,0,refit,False
+117.3,Blastomycotic infection,False,4,15,16,1,0,refit,False
+117.4,Aspergillosis,False,2,10,10,1,1,refit,False
+130,Spirochetal infection,True,32,30,36,6,0,refit,False
+130.1,Lyme disease,False,1,6,6,0,0,unchanged,False
+131,Protozoan infection,False,14,17,17,0,0,unchanged,False
+132,"Infestation (lice, mites)",True,15,19,26,7,0,refit,False
+132.1,Pediculosis and phthirus infestation,False,6,6,6,0,0,unchanged,False
+133,Arthropod-borne diseases,False,34,51,54,3,0,refit,False
+134,Helminthiases,True,73,45,103,58,0,refit,False
+134.1,Intestinal helminthiases,False,33,54,58,4,0,refit,False
+136,Other infectious and parasitic diseases,False,37,49,50,1,0,refit,False
+145,Cancer of mouth,True,47,23,61,38,0,refit,False
+145.1,Cancer of lip,False,9,10,10,0,0,unchanged,False
+145.2,Cancer of tongue,False,11,12,10,0,2,refit,False
+145.3,Cancer of major salivary glands,False,6,5,5,0,0,unchanged,False
+145.4,Cancer of the gums,False,5,4,4,0,0,unchanged,False
+145.5,Cancer of the mouth floor,False,5,5,5,0,0,unchanged,False
+149,"Cancer of larynx, pharynx, nasal cavities",True,50,4,48,44,0,refit,False
+149.1,Cancer of oropharynx,False,11,13,13,0,0,unchanged,False
+149.2,Cancer of nasopharynx,False,7,7,7,0,0,unchanged,False
+149.3,Cancer of hypopharynx,False,7,7,7,0,0,unchanged,False
+149.4,Cancer of larynx,False,9,9,8,0,1,refit,False
+149.5,Hx of malignant neoplasm of oral cavity and pharynx,False,1,2,0,0,2,refit,False
+149.9,Cancer of nasal cavities,False,10,10,9,0,1,refit,False
+150,Cancer of esophagus,False,11,10,8,0,2,refit,False
+151,Cancer of stomach,False,13,18,16,1,3,refit,False
+153,Colorectal cancer,True,40,2,43,41,0,refit,False
+153.2,Colon cancer,False,22,23,23,1,1,refit,False
+153.3,"Malignant neoplasm of rectum, rectosigmoid junction, and anus",False,17,16,18,2,0,refit,False
+155,Cancer of liver and intrahepatic bile duct,True,6,4,11,7,0,refit,False
+155.1,"Malignant neoplasm of liver, primary",False,2,9,7,0,2,refit,False
+157,Pancreatic cancer,False,8,9,10,1,0,refit,False
+158,Neoplasm of unspecified nature of digestive system,False,3,8,8,0,0,unchanged,False
+159,Malignant neoplasm of other and ill-defined sites within the digestive organs and peritoneum,True,35,14,41,30,3,refit,False
+159.2,"Malignant neoplasm of small intestine, including duodenum",False,13,15,18,3,0,refit,False
+159.3,Malignant neoplasm of gallbladder and extrahepatic bile ducts,False,6,5,6,1,0,refit,False
+159.4,Malignant neoplasm of retroperitoneum and peritoneum,False,4,6,6,0,0,unchanged,False
+164,Cancer of intrathoracic organs,False,8,8,8,0,0,unchanged,False
+165,Cancer within the respiratory system,True,29,14,49,35,0,refit,False
+165.1,Cancer of bronchus; lung,False,11,29,33,4,0,refit,False
+170,Cancer of bone and connective tissue,True,22,0,76,76,0,refit,False
+170.1,Bone cancer,False,11,33,34,2,1,refit,False
+170.2,Cancer of connective tissue,False,10,37,41,4,0,refit,False
+172,Skin cancer,True,81,0,270,270,0,refit,False
+172.1,"Melanomas of skin, dx or hx",True,12,1,69,68,0,refit,False
+172.11,Melanomas of skin,False,11,62,65,3,0,refit,False
+172.2,Other non-epithelial cancer of skin,True,58,120,172,53,1,refit,False
+172.21,Basal cell carcinoma,False,10,26,26,0,0,unchanged,False
+172.22,Squamous cell carcinoma,False,10,26,26,0,0,unchanged,False
+172.3,Carcinoma in situ of skin,False,10,29,29,0,0,unchanged,False
+173,Neoplasm of uncertain behavior of skin,False,1,1,1,0,0,unchanged,False
+174,Breast cancer,True,18,0,100,100,0,refit,False
+174.1,Breast cancer [female],True,12,17,55,38,0,refit,False
+174.11,Malignant neoplasm of female breast,False,11,42,38,0,4,refit,False
+174.2,Breast cancer [male],False,3,39,36,0,3,refit,False
+174.3,Neoplasm of uncertain behavior of breast,False,2,5,5,0,0,unchanged,False
+175,Acquired absence of breast,False,7,21,3,1,19,refit,False
+180,Cervical cancer and dysplasia,True,11,0,14,14,0,refit,False
+180.1,Cervical cancer,False,5,7,5,0,2,refit,False
+180.3,Cervical intraepithelial neoplasia [CIN] [Cervical dysplasia],False,5,9,9,0,0,unchanged,False
+182,Malignant neoplasm of uterus,False,7,10,10,0,0,unchanged,False
+184,Cancer of other female genital organs,True,29,4,51,47,0,refit,False
+184.1,Malignant neoplasm of ovary and other uterine adnexa,True,15,23,26,6,3,refit,False
+184.11,Malignant neoplasm of ovary,False,2,7,6,0,1,refit,False
+184.2,Cancer of other female genital organs (excluding uterus and ovary),False,13,17,17,0,0,unchanged,False
+185,Cancer of prostate,False,3,4,3,0,1,refit,False
+187,Cancer of other male genital organs,True,22,6,49,43,0,refit,False
+187.1,Malignant neoplasm of unspecified male genital organ,False,11,21,19,1,3,refit,False
+187.2,Malignant neoplasm of testis,False,4,15,14,0,1,refit,False
+187.8,Neoplasm of uncertain behavior of male genital organs,False,3,8,8,0,0,unchanged,False
+189,Cancer of urinary organs (incl. kidney and bladder),True,30,3,45,42,0,refit,False
+189.1,Cancer of kidney and renal pelvis,True,5,4,14,10,0,refit,False
+189.11,"Malignant neoplasm of kidney, except pelvis",False,1,4,7,3,0,refit,False
+189.12,Malignant neoplasm of renal pelvis,False,2,5,5,0,0,unchanged,False
+189.2,Cancer of bladder,True,15,3,15,12,0,refit,False
+189.21,Malignant neoplasm of bladder,False,12,13,12,0,1,refit,False
+189.4,Malignant neoplasm of other urinary organs,False,9,13,9,0,4,refit,False
+190,Cancer of eye,False,13,42,42,1,1,refit,False
+191,Malignant and unknown neoplasms of brain and nervous system,True,23,9,45,36,0,refit,False
+191.1,Cancer of brain and nervous system,True,20,21,36,15,0,refit,False
+191.11,Cancer of brain,False,12,13,12,0,1,refit,False
+193,Thyroid cancer,False,2,3,2,0,1,refit,False
+194,Cancer of other endocrine glands,False,10,23,24,1,0,refit,False
+195,"Cancer, suspected or other",True,29,12,37,25,0,refit,False
+195.1,"Malignant neoplasm, other",False,16,32,25,2,9,refit,False
+195.3,"Malignant neoplasm of head, face, and neck",False,1,1,1,0,0,unchanged,False
+196,Radiotherapy,False,3,2,0,0,2,refit,False
+197,Chemotherapy,False,6,7,2,0,5,refit,False
+198,Secondary malignant neoplasm,True,40,27,69,42,0,refit,False
+198.1,Secondary malignancy of lymph nodes,False,10,10,10,0,0,unchanged,False
+198.2,Secondary malignancy of respiratory organs,False,4,10,11,1,0,refit,False
+198.3,Secondary malignant neoplasm of digestive systems,False,5,6,7,1,0,refit,False
+198.4,Secondary malignant neoplasm of liver,False,2,2,2,0,0,unchanged,False
+198.5,Secondary malignancy of brain/spine,False,2,4,6,2,0,refit,False
+198.6,Secondary malignancy of bone,False,2,4,4,0,0,unchanged,False
+198.7,Secondary malignant neoplasm of skin,False,1,1,1,0,0,unchanged,False
+199,Neoplasm of uncertain behavior,True,42,81,90,9,0,refit,False
+199.4,Neurofibromatosis,False,6,6,6,0,0,unchanged,False
+200,Myeloproliferative disease,True,11,29,31,2,0,refit,False
+200.1,Polycythemia vera,False,1,2,2,0,0,unchanged,False
+201,Hodgkin's disease,False,82,84,86,2,0,refit,False
+202,"Cancer of other lymphoid, histiocytic tissue",True,186,54,381,333,6,refit,False
+202.2,Non-Hodgkins lymphoma,True,152,191,370,179,0,refit,False
+202.21,Nodular lymphoma,False,10,82,88,6,0,refit,False
+202.22,Reticulosarcoma,False,11,13,13,0,0,unchanged,False
+202.23,Lymphosarcoma,False,10,10,10,0,0,unchanged,False
+202.24,Large cell lymphoma,False,20,23,24,1,0,refit,False
+204,Leukemia,True,134,38,153,115,0,refit,False
+204.1,Lymphoid leukemia,True,22,22,32,10,0,refit,False
+204.11,"Lymphoid leukemia, acute",False,4,4,4,0,0,unchanged,False
+204.12,"Lymphoid leukemia, chronic",False,4,4,4,0,0,unchanged,False
+204.2,Myeloid leukemia,True,26,19,42,23,0,refit,False
+204.21,"Myeloid leukemia, acute",False,4,17,20,3,0,refit,False
+204.22,"Myeloid leukemia, chronic",False,4,3,4,1,0,refit,False
+204.3,Monocytic leukemia,False,22,20,21,1,0,refit,False
+204.4,Multiple myeloma,False,9,17,20,3,0,refit,False
+208,Benign neoplasm of colon,False,12,25,26,1,0,refit,False
+209,Neuroendocrine tumors,False,15,16,16,0,0,unchanged,False
+210,"Benign neoplasm of lip, oral cavity, and pharynx",False,11,15,16,1,0,refit,False
+211,Benign neoplasm of other parts of digestive system,False,9,16,19,3,0,refit,False
+212,Benign neoplasm of respiratory and intrathoracic organs,False,11,14,16,2,0,refit,False
+213,Benign neoplasm of bone and articular cartilage,False,11,23,23,0,0,unchanged,False
+214,Lipoma,True,8,8,19,11,0,refit,False
+214.1,Lipoma of skin and subcutaneous tissue,False,2,10,11,1,0,refit,False
+215,Other benign neoplasm of connective and other soft tissue,False,10,25,26,1,0,refit,False
+216,Benign neoplasm of skin,True,12,52,56,4,0,refit,False
+216.1,Screening for malignant neoplasms of the skin,False,2,10,0,0,10,refit,False
+217,Vascular hamartomas and non-neoplastic nevi,True,2,1,2,1,0,refit,False
+217.1,"Nevus, non-neoplastic",False,1,1,1,0,0,unchanged,False
+218,Benign neoplasm of uterus,True,10,1,10,9,0,refit,False
+218.1,Uterine leiomyoma,False,5,5,5,0,0,unchanged,False
+218.2,Other benign neoplasm of uterus,False,4,5,5,0,0,unchanged,False
+220,Benign neoplasm of ovary,False,1,4,4,0,0,unchanged,False
+221,Benign neoplasm of other female genital organs,False,6,6,6,0,0,unchanged,False
+222,Benign neoplasm of male genital organs,False,8,14,14,0,0,unchanged,False
+223,Benign neoplasm of kidney and other urinary organs,False,9,17,17,0,0,unchanged,False
+224,Benign neoplasm of eye,True,11,20,32,12,0,refit,False
+224.1,"Benign neoplasm of eye, uveal",False,3,12,12,0,0,unchanged,False
+225,Benign neoplasm of brain and other parts of nervous system,True,9,2,11,9,0,refit,False
+225.1,"Benign neoplasm of brain, cranial nerves, meninges",False,4,7,7,0,0,unchanged,False
+225.2,"Benign neoplasm of spinal cord, meninges",False,2,2,2,0,0,unchanged,False
+226,Benign neoplasm of thyroid glands,False,1,1,1,0,0,unchanged,False
+227,Benign neoplasm of other endocrine glands and related structures,True,9,5,12,7,0,refit,False
+227.1,Benign neoplasm of adrenal gland,False,1,4,4,0,0,unchanged,False
+227.2,Benign neoplasm of parathyroid gland,False,1,1,1,0,0,unchanged,False
+227.3,Benign neoplasm of pituitary gland and craniopharyngeal duct (pouch),False,1,2,2,0,0,unchanged,False
+228,"Hemangioma and lymphangioma, any site",True,9,7,8,1,0,refit,False
+228.1,Hemangioma of skin and subcutaneous tissue,False,1,1,1,0,0,unchanged,False
+229,Benign neoplasm of unspecified sites,True,4,5,6,1,0,refit,False
+229.1,Benign neoplasm of lymph nodes,False,1,1,1,0,0,unchanged,False
+230,Kaposi's sarcoma,False,9,12,12,0,0,unchanged,False
+240,Simple and unspecified goiter,False,3,3,3,0,0,unchanged,False
+241,Nontoxic nodular goiter,True,4,2,5,3,0,refit,False
+241.1,Nontoxic uninodular goiter,False,1,1,1,0,0,unchanged,False
+241.2,Nontoxic multinodular goiter,False,1,2,2,0,0,unchanged,False
+242,Thyrotoxicosis with or without goiter,True,32,15,47,32,0,refit,False
+242.1,Graves' disease,False,3,3,3,0,0,unchanged,False
+242.2,Toxic multinodular goiter,False,3,3,3,0,0,unchanged,False
+242.3,Exophthalmos,True,10,27,26,0,1,refit,False
+242.31,Thyrotoxic exophthalmos,False,1,0,0,0,0,unchanged,False
+244,Hypothyroidism,True,8,0,14,14,0,refit,False
+244.1,Secondary hypothyroidism,False,3,2,2,0,0,unchanged,False
+244.2,Acquired hypothyroidism,False,1,4,4,0,0,unchanged,False
+244.3,Iodine hypothyroidism,False,1,0,0,0,0,unchanged,False
+244.4,Hypothyroidism NOS,False,1,1,1,0,0,unchanged,False
+244.5,Congenital hypothyroidism,False,1,7,7,0,0,unchanged,False
+245,Thyroiditis,True,8,3,8,5,0,refit,False
+245.1,"Thyroiditis, acute and subacute",False,2,2,2,0,0,unchanged,False
+245.2,Chronic thyroiditis,True,3,2,3,1,0,refit,False
+245.21,Chronic lymphocytic thyroiditis,False,1,1,1,0,0,unchanged,False
+246,Other disorders of thyroid,True,9,8,10,2,0,refit,False
+246.2,Thyroid cyst,False,1,0,0,0,0,unchanged,False
+246.7,Abnormal results of function study of thyroid,False,2,2,2,0,0,unchanged,False
+249,Secondary diabetes mellitus,False,31,188,232,44,0,refit,False
+250,Diabetes mellitus,True,70,0,514,514,0,refit,False
+250.1,Type 1 diabetes,True,20,15,113,98,0,refit,False
+250.11,Type 1 diabetes with ketoacidosis,False,2,2,3,1,0,refit,False
+250.12,Type 1 diabetes with renal manifestations,False,2,3,4,1,0,refit,False
+250.13,Type 1 diabetes with ophthalmic manifestations,False,2,64,75,11,0,refit,False
+250.14,Type 1 diabetes with neurological manifestations,False,2,7,7,1,1,refit,False
+250.15,Diabetes type 1 with peripheral circulatory disorders,False,2,3,4,1,0,refit,False
+250.2,Type 2 diabetes,True,20,37,119,99,17,refit,False
+250.21,Type 2 diabetes with ketoacidosis,False,2,1,3,3,1,refit,False
+250.22,Type 2 diabetes with renal manifestations,False,2,6,4,1,3,refit,False
+250.23,Type 2 diabetes with ophthalmic manifestations,False,2,129,76,11,64,refit,False
+250.24,Type 2 diabetes with neurological manifestations,False,2,14,7,1,8,refit,False
+250.25,Diabetes type 2 with peripheral circulatory disorders,False,2,6,4,1,3,refit,False
+250.3,Insulin pump user,False,4,3,3,2,2,refit,False
+250.4,Abnormal glucose,True,4,1,9,8,0,refit,False
+250.41,Impaired fasting glucose,False,2,2,2,0,0,unchanged,False
+250.42,Other abnormal glucose,False,1,2,6,4,0,refit,False
+250.5,Glycosuria or Acetonuria,False,2,2,2,0,0,unchanged,False
+250.6,Polyneuropathy in diabetes,False,1,3,3,2,2,refit,False
+250.7,Diabetic retinopathy,False,8,300,368,72,4,refit,False
+251,Other disorders of pancreatic internal secretion,True,8,3,12,9,0,refit,False
+251.1,Hypoglycemia,False,3,8,7,0,1,refit,False
+251.8,Abnormality of secretion of glucagon or gastrin,False,2,2,2,0,0,unchanged,False
+252,Disorders of parathyroid gland,True,9,2,17,15,0,refit,False
+252.1,Hyperparathyroidism,False,5,4,4,0,0,unchanged,False
+252.2,Hypoparathyroidism,False,1,11,11,0,0,unchanged,False
+253,Disorders of the pituitary gland and its hypothalamic control,True,10,4,14,10,0,refit,False
+253.1,Pituitary hyperfunction,True,2,4,6,2,0,refit,False
+253.11,Acromegaly and gigantism,False,1,2,2,0,0,unchanged,False
+253.2,Pituitary hypofunction,False,1,2,2,0,0,unchanged,False
+253.3,Diabetes insipidus,False,1,1,1,0,0,unchanged,False
+253.4,Anterior pituitary disorders,False,1,0,0,0,0,unchanged,False
+253.5,Pituitary dwarfism,False,1,0,0,0,0,unchanged,False
+253.7,Other disorders of neurohypophysis,False,1,1,1,0,0,unchanged,False
+254,Diseases of thymus gland,False,5,5,5,0,0,unchanged,False
+255,Disorders of adrenal glands,True,17,2,32,30,0,refit,False
+255.1,Adrenal hyperfunction,True,9,1,19,18,0,refit,False
+255.11,Cushing's syndrome,False,1,7,7,0,0,unchanged,False
+255.12,Hyperaldosteronism,False,6,9,10,1,0,refit,False
+255.13,Medulloadrenal hyperfunction,False,1,1,1,0,0,unchanged,False
+255.2,Adrenal hypofunction,True,4,0,7,7,0,refit,False
+255.21,Glucocorticoid deficiency,False,1,6,7,1,0,refit,False
+255.22,Mineralocorticoid deficiency,False,1,0,0,0,0,unchanged,False
+255.3,Adrenogenital disorders,False,1,4,4,0,0,unchanged,False
+256,Ovarian dysfunction,True,6,4,6,2,0,refit,False
+256.1,Hyperestrogenism,False,1,1,1,0,0,unchanged,False
+256.4,Polycystic ovaries,False,1,1,1,0,0,unchanged,False
+257,Testicular dysfunction,True,5,4,5,1,0,refit,False
+257.1,Testicular hypofunction,False,1,1,1,0,0,unchanged,False
+258,Iatrogenic endocrine disorders,True,4,4,7,3,0,refit,False
+258.1,Postablative ovarian failure,False,1,2,3,1,0,refit,False
+259,Other endocrine disorders,True,21,24,36,12,0,refit,False
+259.1,Nonspecific abnormal results of other endocrine function study,False,1,1,1,0,0,unchanged,False
+259.2,Carcinoid syndrome,False,1,4,4,0,0,unchanged,False
+259.3,Delay in sexual development and puberty NEC,False,1,1,1,0,0,unchanged,False
+259.4,Precocious sexual development and puberty NEC,False,1,2,2,0,0,unchanged,False
+259.8,Polyglandular activity in multiple endocrine adenomatosis,False,4,5,5,0,0,unchanged,False
+260,Protein-calorie malnutrition,True,17,9,16,11,4,refit,False
+260.1,Cachexia,False,1,3,2,0,1,refit,False
+260.2,severe protein-calorie malnutrition,True,4,2,5,3,0,refit,False
+260.21,Kwashiorkor,False,1,2,2,0,0,unchanged,False
+260.22,Nutritional marasmus,False,1,1,1,0,0,unchanged,False
+260.3,Adult failure to thrive,False,1,1,1,0,0,unchanged,False
+260.6,Anorexia,False,1,1,1,0,0,unchanged,False
+260.7,Polyphagia,False,1,1,1,0,0,unchanged,False
+261,Vitamin deficiency,True,29,5,47,42,0,refit,False
+261.1,Vitamin A deficiency,False,10,12,12,0,0,unchanged,False
+261.2,Vitamin B-complex deficiencies,False,9,14,15,1,0,refit,False
+261.3,Vitamin C deficiencies,False,1,2,2,0,0,unchanged,False
+261.4,Vitamin D deficiency,True,5,2,13,11,0,refit,False
+261.41,Rickets or osteomalacia,False,3,10,11,1,0,refit,False
+262,Mineral deficiency NEC,False,1,10,10,0,0,unchanged,False
+263,Other nutritional deficiency,False,4,11,11,0,0,unchanged,False
+264,Lack of normal physiological development,True,5,0,5,5,0,refit,False
+264.1,Short stature,False,1,1,1,0,0,unchanged,False
+264.2,Failure to thrive (childhood),False,1,1,1,0,0,unchanged,False
+264.3,Delayed milestones,False,1,1,1,0,0,unchanged,False
+264.9,"Lack of normal physiological development, unspecified",False,1,2,2,0,0,unchanged,False
+269,Proteinuria,False,2,7,7,0,0,unchanged,False
+270,Disorders of protein plasma/amino-acid transport and metabolism,True,23,0,97,97,0,refit,False
+270.1,Disturbances of amino-acid transport,True,5,40,48,8,0,refit,False
+270.11,Disturbances of sulphur-bearing amino-acid metabolism,False,1,5,5,0,0,unchanged,False
+270.12,Phenylketonuria [PKU],False,1,2,2,0,0,unchanged,False
+270.2,Disorders of amino-acid metabolism,True,5,16,27,11,0,refit,False
+270.21,Disorders of urea cycle metabolism,False,1,7,7,0,0,unchanged,False
+270.3,Disorders of plasma protein metabolism,True,12,0,22,22,0,refit,False
+270.31,Polyclonal hypergammaglobulinemia,False,1,1,1,0,0,unchanged,False
+270.32,Paraproteinemia,False,2,2,2,0,0,unchanged,False
+270.33,Amyloidosis,False,4,13,13,0,0,unchanged,False
+270.34,Alpha-1-antitrypsin deficiency,False,1,1,1,0,0,unchanged,False
+270.35,Macroglobulinemia,False,1,2,3,1,0,refit,False
+270.38,Other specified disorders of plasma protein metabolism,False,1,2,2,0,0,unchanged,False
+271,Disorders of carbohydrate transport and metabolism,True,9,0,54,54,0,refit,False
+271.3,Intestinal disaccharidase deficiencies and disaccharide malabsorption,False,1,11,8,1,4,refit,False
+271.9,Other disorders of carbohydrate transport and metabolism,False,7,41,46,5,0,refit,False
+272,Disorders of lipoid metabolism,True,7,0,16,16,0,refit,False
+272.1,Hyperlipidemia,True,5,4,13,9,0,refit,False
+272.11,Hypercholesterolemia,False,1,6,6,0,0,unchanged,False
+272.12,Hyperglyceridemia,False,1,1,1,0,0,unchanged,False
+272.13,Mixed hyperlipidemia,False,1,1,1,0,0,unchanged,False
+272.14,Hyperchylomicronemia,False,1,1,1,0,0,unchanged,False
+272.9,Unspecified disorder of lipoid metabolism,False,1,3,3,0,0,unchanged,False
+274,Gout and other crystal arthropathies,True,71,0,613,613,0,refit,False
+274.1,Gout,True,15,33,485,452,0,refit,False
+274.11,Gouty arthropathy,False,8,348,448,102,2,refit,False
+274.2,Crystal arthropathies,True,55,64,128,64,0,refit,False
+274.21,Chondrocalcinosis,False,33,63,64,1,0,refit,False
+275,Disorders of mineral metabolism,True,17,9,39,30,0,refit,False
+275.1,Disorders of iron metabolism,True,5,8,8,1,1,refit,False
+275.11,Hereditary hemochromatosis,False,1,2,2,0,0,unchanged,False
+275.2,Disorders of copper metabolism,False,1,4,4,0,0,unchanged,False
+275.3,Disorders of magnesium metabolism,False,1,5,5,0,0,unchanged,False
+275.5,Disorders of calcium/phosphorus metabolism,True,6,5,12,7,0,refit,False
+275.51,Hypocalcemia,False,2,2,2,0,0,unchanged,False
+275.53,Disorders of phosphorus metabolism,False,1,4,5,1,0,refit,False
+275.6,Hypercalcemia,False,1,1,1,0,0,unchanged,False
+276,"Disorders of fluid, electrolyte, and acid-base balance",True,16,0,20,20,0,refit,False
+276.1,Electrolyte imbalance,True,5,1,5,4,0,refit,False
+276.11,Hyperosmolality and/or hypernatremia,False,1,1,1,0,0,unchanged,False
+276.12,Hyposmolality and/or hyponatremia,False,1,1,1,0,0,unchanged,False
+276.13,Hyperpotassemia,False,1,1,1,0,0,unchanged,False
+276.14,Hypopotassemia,False,1,1,1,0,0,unchanged,False
+276.4,Acid-base balance disorder,True,3,1,7,6,0,refit,False
+276.41,Acidosis,False,1,5,5,0,0,unchanged,False
+276.42,Alkalosis,False,1,1,1,0,0,unchanged,False
+276.5,Hypovolemia,False,4,4,4,0,0,unchanged,False
+276.6,Fluid overload,False,2,3,3,0,0,unchanged,False
+276.8,Polydipsia,False,1,1,1,0,0,unchanged,False
+277,Other disorders of metabolism,True,25,46,122,76,0,refit,False
+277.1,Disorders of porphyrin metabolism,False,1,5,6,1,0,refit,False
+277.2,Other disorders of purine and pyrimidine metabolism,False,1,14,14,0,0,unchanged,False
+277.4,Disorders of bilirubin excretion,False,2,5,5,0,0,unchanged,False
+277.5,Other disorders of lipoid metabolism,True,4,8,32,24,0,refit,False
+277.51,Lipoprotein disorders,False,3,23,23,0,0,unchanged,False
+277.6,Other deficiencies of circulating enzymes,False,1,2,2,0,0,unchanged,False
+277.7,Dysmetabolic syndrome X,False,1,5,5,0,0,unchanged,False
+277.8,Carnitine deficiencies,False,4,6,8,2,0,refit,False
+278,"Overweight, obesity and other hyperalimentation",True,36,14,43,30,1,refit,False
+278.1,Obesity,True,21,17,28,14,3,refit,False
+278.11,Morbid obesity,False,12,12,7,1,6,refit,False
+278.3,Localized adiposity,False,1,1,1,0,0,unchanged,False
+278.4,Abnormal weight gain,False,1,1,1,0,0,unchanged,False
+279,Disorders involving the immune mechanism,True,26,1,56,55,0,refit,False
+279.1,Immunity deficiency,True,17,22,34,12,0,refit,False
+279.11,Deficiency of humoral immunity,False,9,12,12,0,0,unchanged,False
+279.2,Autoimmune disease NEC,False,3,1,1,0,0,unchanged,False
+279.7,Other immunological findings,False,3,5,5,0,0,unchanged,False
+279.8,Other specified disorders involving the immune mechanism,False,1,21,15,0,6,refit,False
+280,Iron deficiency anemias,True,5,0,5,5,0,refit,False
+280.1,"Iron deficiency anemias, unspecified or not due to blood loss",False,3,4,4,0,0,unchanged,False
+280.2,Iron deficiency anemia secondary to blood loss (chronic),False,1,1,1,0,0,unchanged,False
+281,Other deficiency anemia,True,8,3,17,14,0,refit,False
+281.1,Megaloblastic anemia,True,4,1,13,12,0,refit,False
+281.11,Pernicious anemia,False,1,1,1,0,0,unchanged,False
+281.12,Other vitamin B12 deficiency anemia,False,1,6,6,0,0,unchanged,False
+281.13,Folate-deficiency anemia,False,1,5,5,0,0,unchanged,False
+281.9,Deficiency anemias,False,1,1,1,0,0,unchanged,False
+282,Hereditary hemolytic anemias,True,27,0,73,73,0,refit,False
+282.5,Sickle cell anemia,False,11,47,47,0,0,unchanged,False
+282.8,Other hemoglobinopathies,False,9,11,11,0,0,unchanged,False
+282.9,Other hereditary hemolytic anemias,False,6,14,15,1,0,refit,False
+283,Acquired hemolytic anemias,True,7,2,16,14,0,refit,False
+283.1,Autoimmune hemolytic anemias,False,1,7,7,0,0,unchanged,False
+283.2,Non-autoimmune hemolytic anemias,True,4,2,7,5,0,refit,False
+283.21,Hemolytic-uremic syndrome,False,1,5,5,0,0,unchanged,False
+284,Aplastic anemia,True,12,10,19,9,0,refit,False
+284.1,Pancytopenia,False,4,4,4,0,0,unchanged,False
+284.2,Constitutional aplastic anemia,False,3,5,5,0,0,unchanged,False
+285,Other anemias,True,13,6,19,13,0,refit,False
+285.1,Acute posthemorrhagic anemia,False,1,1,1,0,0,unchanged,False
+285.2,Anemia of chronic disease,True,5,1,4,3,0,refit,False
+285.21,Anemia in chronic kidney disease,False,1,1,1,0,0,unchanged,False
+285.22,Anemia in neoplastic disease,False,2,2,2,0,0,unchanged,False
+285.3,Sideroblastic anemia,False,1,4,4,0,0,unchanged,False
+285.8,Hemoglobinuria,False,2,4,4,0,0,unchanged,False
+286,Coagulation defects,True,27,0,46,46,0,refit,False
+286.1,Congenital coagulation defects,True,5,2,16,14,0,refit,False
+286.11,Von willebrand's disease,False,1,12,12,0,0,unchanged,False
+286.12,Congenital deficiency of other clotting factors (including factor VII),False,1,1,1,0,0,unchanged,False
+286.13,Congenital factor VIII disorder,False,1,1,1,0,0,unchanged,False
+286.2,Encounter for long-term (current) use of anticoagulants,False,1,1,0,0,1,refit,False
+286.3,Coagulation defects complicating pregnancy or postpartum,False,10,8,9,1,0,refit,False
+286.4,Acquired coagulation factor deficiency,False,1,2,2,0,0,unchanged,False
+286.5,Hemorrhagic disorder due to intrinsic circulating anticoagulants,False,4,5,5,0,0,unchanged,False
+286.6,Defibrination syndrome,False,1,2,2,0,0,unchanged,False
+286.7,Other and unspecified coagulation defects,False,1,5,5,0,0,unchanged,False
+286.8,Hypercoagulable state,True,2,1,7,6,0,refit,False
+286.81,Primary hypercoagulable state,False,1,6,6,0,0,unchanged,False
+286.9,Abnormal coagulation profile,False,1,1,1,0,0,unchanged,False
+287,Purpura and other hemorrhagic conditions,True,17,4,18,14,0,refit,False
+287.1,Spontaneous ecchymoses,False,1,1,1,0,0,unchanged,False
+287.2,Allergic purpura,False,1,1,1,0,0,unchanged,False
+287.3,Thrombocytopenia,True,10,1,9,8,0,refit,False
+287.31,Primary thrombocytopenia,False,6,5,5,0,0,unchanged,False
+287.32,Secondary thrombocytopenia,False,3,3,3,0,0,unchanged,False
+287.4,Qualitative platelet defects,False,1,3,3,0,0,unchanged,False
+288,Diseases of white blood cells,True,28,12,45,33,0,refit,False
+288.1,Decreased white blood cell count,True,11,4,12,8,0,refit,False
+288.11,Neutropenia,False,7,8,8,0,0,unchanged,False
+288.2,Elevated white blood cell count,False,9,10,10,0,0,unchanged,False
+288.3,Eosinophilia,False,1,9,10,1,0,refit,False
+289,Other diseases of blood and blood-forming organs,True,24,9,51,42,0,refit,False
+289.1,Myelofibrosis,False,1,2,2,0,0,unchanged,False
+289.3,Personal history of diseases of blood and blood-forming organs,False,1,1,1,0,0,unchanged,False
+289.4,Lymphadenitis,False,6,15,16,1,0,refit,False
+289.5,Diseases of spleen,False,6,14,14,0,0,unchanged,False
+289.8,"Polycythemia, secondary",False,1,1,1,0,0,unchanged,False
+289.9,Abnormality of red blood cells,False,5,8,8,0,0,unchanged,False
+290,Delirium dementia and amnestic and other cognitive disorders,True,41,5,125,120,0,refit,False
+290.1,Dementias,True,29,51,91,40,0,refit,False
+290.11,Alzheimer's disease,False,2,5,5,0,0,unchanged,False
+290.12,Dementia with cerebral degenerations,False,5,5,5,0,0,unchanged,False
+290.13,Senile dementia,False,5,1,1,0,0,unchanged,False
+290.16,Vascular dementia,False,5,27,27,0,0,unchanged,False
+290.2,Delirium due to conditions classified elsewhere,False,4,29,29,0,0,unchanged,False
+290.3,Other persistent mental disorders due to conditions classified elsewhere,False,3,2,2,0,0,unchanged,False
+291,Other specified nonpsychotic and/or transient mental disorders,True,13,0,13,13,0,refit,False
+291.1,Transient mental disorders due to conditions classified elsewhere,False,3,3,3,0,0,unchanged,False
+291.4,Specific nonpsychotic mental disorders due to brain damage,False,7,6,8,2,0,refit,False
+291.8,Alteration of consciousness,False,2,2,2,0,0,unchanged,False
+292,Neurological disorders,True,22,7,34,27,0,refit,False
+292.1,Aphasia/speech disturbance,True,10,8,15,7,0,refit,False
+292.11,Aphasia,False,1,1,1,0,0,unchanged,False
+292.12,Symbolic dysfunction,False,4,6,6,0,0,unchanged,False
+292.2,Mild cognitive impairment,False,1,3,3,0,0,unchanged,False
+292.3,Memory loss,False,1,3,3,0,0,unchanged,False
+292.4,Altered mental status,False,1,2,2,0,0,unchanged,False
+292.5,Transient alteration of awareness,False,1,1,1,0,0,unchanged,False
+292.6,Hallucinations,False,1,3,3,0,0,unchanged,False
+293,Symptoms involving head and neck,True,4,3,6,3,0,refit,False
+293.1,"Swelling, mass, or lump in head and neck [Space-occupying lesion, intracranial NOS]",False,1,3,3,0,0,unchanged,False
+295,Schizophrenia and other psychotic disorders,True,90,1,23,22,0,refit,False
+295.1,Schizophrenia,False,70,14,15,1,0,refit,False
+295.2,Paranoid disorders,False,9,3,3,0,0,unchanged,False
+295.3,Psychosis,False,8,4,4,0,0,unchanged,False
+296,Mood disorders,True,70,11,78,67,0,refit,False
+296.1,Bipolar,False,47,41,45,6,2,refit,False
+296.2,Depression,True,17,3,23,20,0,refit,False
+296.22,Major depressive disorder,False,14,16,22,7,1,refit,False
+297,Suicidal ideation or attempt,True,75,330,1618,1523,235,refit,False
+297.1,Suicidal ideation,False,1,1,1,0,0,unchanged,False
+297.2,Suicide or self-inflicted injury,False,54,1064,1485,426,5,refit,False
+300,Anxiety disorders,True,35,6,58,52,0,refit,False
+300.1,Anxiety disorder,True,13,4,38,34,0,refit,False
+300.11,Generalized anxiety disorder,False,1,1,1,0,0,unchanged,False
+300.12,"Agoraphobia, social phobia, and panic disorder",False,4,8,8,0,0,unchanged,False
+300.13,Phobia,False,2,20,25,5,0,refit,False
+300.2,Generalized anxiety & phobic disorders,False,1,0,0,0,0,unchanged,False
+300.3,Obsessive-compulsive disorders,False,1,5,6,1,0,refit,False
+300.4,Dysthymic disorder,False,1,1,1,0,0,unchanged,False
+300.8,Acute reaction to stress,False,7,2,2,0,0,unchanged,False
+300.9,Posttraumatic stress disorder,False,2,5,5,0,0,unchanged,False
+301,Personality disorders,True,26,15,20,5,0,refit,False
+301.1,Schizoid personality disorder,False,5,3,3,0,0,unchanged,False
+301.2,Antisocial/borderline personality disorder,False,4,3,3,0,0,unchanged,False
+302,Sexual and gender identity disorders,True,31,33,40,7,0,refit,False
+302.1,Decreased libido,False,4,4,4,0,0,unchanged,False
+303,Psychogenic and somatoform disorders,True,30,5,31,26,0,refit,False
+303.1,Dissociative disorder,False,5,7,7,0,0,unchanged,False
+303.3,Psychogenic disorder,True,14,4,4,0,0,unchanged,False
+303.31,Gastrointestinal malfunction arising from mental factors,False,1,0,0,0,0,unchanged,False
+303.4,Somatoform disorder,False,8,14,15,1,0,refit,False
+304,Adjustment reaction,False,16,13,13,0,0,unchanged,False
+305,Eating disorders,True,0,0,42,42,0,refit,False
+305.2,Eating disorder,True,8,25,42,17,0,refit,False
+305.21,Anorexia nervosa,False,1,16,16,0,0,unchanged,False
+306,Other mental disorder,True,27,14,22,18,10,refit,False
+306.1,Mental disorders during/after pregnancy,False,6,15,15,0,0,unchanged,False
+306.9,Tension headache,False,1,3,3,0,0,unchanged,False
+312,Conduct disorders,True,31,8,15,7,0,refit,False
+312.3,Impulse control disorder,False,8,6,7,1,0,refit,False
+313,Pervasive developmental disorders,True,37,12,32,20,0,refit,False
+313.1,Attention deficit hyperactivity disorder,False,8,6,6,0,0,unchanged,False
+313.2,Tics and stuttering,False,7,8,8,0,0,unchanged,False
+313.3,Autism,False,13,6,6,0,0,unchanged,False
+315,Developmental delays and disorders,True,28,21,46,25,0,refit,False
+315.1,Learning disorder,False,6,5,6,1,0,refit,False
+315.2,Speech and language disorder,False,9,9,11,2,0,refit,False
+315.3,Mental retardation,False,6,9,9,0,0,unchanged,False
+316,Substance addiction and disorders,True,116,430,408,2,24,refit,False
+316.1,Polyneuropathy due to drugs,False,1,1,1,0,0,unchanged,False
+317,Alcohol-related disorders,True,40,52,75,33,10,refit,False
+317.1,Alcoholism,True,18,20,31,12,1,refit,False
+317.11,Alcoholic liver damage,False,4,11,12,1,0,refit,False
+318,Tobacco use disorder,False,12,18,16,0,2,refit,False
+320,Meningitis,False,37,31,31,0,0,unchanged,False
+323,Encephalitis,True,58,48,61,13,0,refit,False
+323.2,Acute (transverse) myelitis,False,4,1,1,0,0,unchanged,False
+323.8,"Encephalitis, non-infectious",False,4,6,7,1,0,refit,False
+324,Other CNS infection and poliomyelitis,True,45,25,32,7,0,refit,False
+324.1,Jakob-Creutzfeldt disease,False,3,4,4,0,0,unchanged,False
+325,Phlebitis and thrombophlebitis of intracranial venous sinuses,False,1,1,1,0,0,unchanged,False
+327,Sleep disorders,True,70,7,63,58,2,refit,False
+327.1,Hypersomnia,False,11,11,12,1,0,refit,False
+327.3,Sleep apnea,True,13,3,10,7,0,refit,False
+327.31,Central/nonobstructive sleep apnea,False,6,6,6,0,0,unchanged,False
+327.32,Obstructive sleep apnea,False,1,1,1,0,0,unchanged,False
+327.4,Insomnia,True,8,7,10,3,0,refit,False
+327.41,Organic or persistent insomnia,False,3,3,3,0,0,unchanged,False
+327.5,Parasomnia,False,11,10,10,0,0,unchanged,False
+327.6,Circadian rhythm sleep disorder,False,12,10,10,0,0,unchanged,False
+327.7,Sleep related movement disorders,True,7,4,6,2,0,refit,False
+327.71,Restless legs syndrome,False,1,1,1,0,0,unchanged,False
+327.72,Sleep related leg cramps,False,1,1,1,0,0,unchanged,False
+331,Other cerebral degenerations,True,17,27,37,10,0,refit,False
+331.1,Hydrocephalus,False,3,7,7,0,0,unchanged,False
+331.9,"Cerebral degeneration, unspecified",False,1,1,1,0,0,unchanged,False
+332,Parkinson's disease,False,3,7,7,0,0,unchanged,False
+333,Extrapyramidal disease and abnormal movement disorders,True,24,9,40,31,0,refit,False
+333.1,Essential tremor,False,1,3,3,0,0,unchanged,False
+333.2,Myoclonus,False,1,1,1,0,0,unchanged,False
+333.3,Tics and choreas,False,3,5,6,1,0,refit,False
+333.4,Torsion dystonia,False,12,12,12,0,0,unchanged,False
+333.8,Other degenerative diseases of the basal ganglia,False,1,8,8,0,0,unchanged,False
+334,Degenerative disease of the spinal cord,True,30,12,41,29,0,refit,False
+334.1,Spinocerebellar disease,False,8,14,14,0,0,unchanged,False
+334.2,Anterior horn cell disease,True,15,10,12,2,0,refit,False
+334.21,Amyotrophic Lateral Sclerosis,False,1,2,2,0,0,unchanged,False
+335,Multiple sclerosis,False,1,9,9,0,0,unchanged,False
+337,Disorders of the autonomic nervous system,True,8,9,13,4,0,refit,False
+337.1,Peripheral autonomic neuropathy,False,4,3,3,0,0,unchanged,False
+338,Pain,True,11,0,10,10,0,refit,False
+338.1,Acute pain,False,5,4,5,1,0,refit,False
+338.2,Chronic pain,False,5,4,5,1,0,refit,False
+339,Other headache syndromes,False,25,42,44,2,0,refit,False
+340,Migraine,True,52,77,99,22,0,refit,False
+340.1,Migraine with aura,False,9,9,10,1,0,refit,False
+341,Other demyelinating diseases of central nervous system,False,5,13,14,1,0,refit,False
+342,Hemiplegia,False,17,18,19,1,0,refit,False
+343,Infantile cerebral palsy,False,8,7,7,0,0,unchanged,False
+344,Other paralytic syndromes,False,27,42,43,1,0,refit,False
+345,"Epilepsy, recurrent seizures, convulsions",True,32,3,88,85,0,refit,False
+345.1,Epilepsy,True,24,49,79,30,0,refit,False
+345.11,Generalized convulsive epilepsy,False,3,5,5,0,0,unchanged,False
+345.12,Partial epilepsy,False,6,12,18,6,0,refit,False
+345.3,Convulsions,False,5,6,7,1,0,refit,False
+346,Abnormal findings on study of brain and/or nervous system,True,16,11,28,17,0,refit,False
+346.1,Nonspecific abnormal findings on radiological and other examination of skull and head,False,1,2,2,0,0,unchanged,False
+346.2,Nonspecific abnormal results of function study of brain and central nervous system,False,5,5,5,0,0,unchanged,False
+346.3,Nonspecific abnormal findings in cerebrospinal fluid,False,1,10,10,0,0,unchanged,False
+347,Cataplexy and narcolepsy,False,7,6,7,1,0,refit,False
+348,Other conditions of brain,True,17,3,141,138,0,refit,False
+348.2,Cerebral edema and compression of brain,False,3,24,3,0,21,refit,True
+348.4,Cerebral cysts,False,1,1,1,0,0,unchanged,False
+348.7,Coma,False,2,61,123,63,1,refit,False
+348.8,"Encephalopathy, not elsewhere classified",False,4,9,9,1,1,refit,False
+348.9,"Other conditions of brain, NOS",False,3,2,2,0,0,unchanged,False
+349,Other and unspecified disorders of the nervous system,False,12,38,41,3,0,refit,False
+350,Abnormal movement,True,7,0,26,26,0,refit,False
+350.1,Abnormal involuntary movements,False,2,8,8,0,0,unchanged,False
+350.2,Abnormality of gait,False,1,5,6,1,0,refit,False
+350.3,Lack of coordination,False,1,4,5,1,0,refit,False
+350.5,Abnormal reflex,False,1,1,1,0,0,unchanged,False
+350.6,Disturbances of sensation of smell and taste,False,1,6,6,0,0,unchanged,False
+351,Other peripheral nerve disorders,False,18,83,81,1,3,refit,False
+352,Disorders of other cranial nerves,True,19,9,26,17,0,refit,False
+352.1,Trigeminal nerve disorders [CN5],False,5,5,5,0,0,unchanged,False
+352.2,Facial nerve disorders [CN7],False,5,12,12,0,0,unchanged,False
+353,Nerve root and plexus disorders,True,10,7,13,6,0,refit,False
+353.1,Nerve plexus lesions,False,3,6,3,0,3,refit,False
+353.2,Nerve root lesions,False,3,3,3,0,0,unchanged,False
+355,Complex regional/central pain syndrome,True,11,26,27,1,0,refit,False
+355.1,Chronic pain syndrome,False,1,1,1,0,0,unchanged,False
+356,Hereditary and idiopathic peripheral neuropathy,False,8,7,7,0,0,unchanged,False
+357,Inflammatory and toxic neuropathy,False,11,51,54,3,0,refit,False
+358,Myoneural disorders,True,12,9,12,3,0,refit,False
+358.1,Myasthenia gravis,False,3,3,3,0,0,unchanged,False
+359,Muscular dystrophies and other myopathies,True,20,0,81,81,0,refit,False
+359.1,Muscular dystrophies,False,9,29,29,0,0,unchanged,False
+359.2,Myopathy,False,10,50,52,2,0,refit,False
+360,Disorders of the globe,True,24,49,107,58,0,refit,False
+360.2,Progressive myopia,False,1,25,30,5,0,refit,False
+360.3,Hypotony of eye,False,7,27,27,0,0,unchanged,False
+361,Retinal detachments and defects,True,27,35,79,48,4,refit,False
+361.1,Retinal detachment with retinal defect,False,9,30,31,1,0,refit,False
+361.2,Retinoschisis and retinal cysts,False,7,16,16,0,0,unchanged,False
+362,Other retinal disorders,True,69,3,297,294,0,refit,False
+362.1,Retinopathy of prematurity,False,8,41,41,0,0,unchanged,False
+362.2,Degeneration of macula and posterior pole of retina,True,8,1,68,67,0,refit,False
+362.21,"Macular degeneration, dry",False,1,21,25,4,0,refit,False
+362.22,"Macular degeneration, wet",False,1,17,21,4,0,refit,False
+362.23,Cystoid macular degeneration of retina,False,2,10,10,0,0,unchanged,False
+362.26,Macular puckering of retina,False,1,5,5,0,0,unchanged,False
+362.27,Drusen (degenerative) of retina,False,1,5,5,0,0,unchanged,False
+362.29,Macular degeneration (senile) of retina NOS,False,1,6,2,0,4,refit,False
+362.3,Other nondiabetic retinopathy,True,10,26,44,18,0,refit,False
+362.31,Separation of retinal layers,False,5,22,18,0,4,refit,False
+362.4,Retinal vascular changes and abnormalities,False,16,91,89,2,4,refit,False
+362.5,Toxic maculopathy of retina,False,1,5,5,0,0,unchanged,False
+362.6,Peripheral retinal degenerations,False,8,32,32,0,0,unchanged,False
+362.7,Hereditary retinal dystrophies,False,9,8,8,0,0,unchanged,False
+362.8,Retinal hemorrhage/ischemia,False,2,6,6,0,0,unchanged,False
+362.9,Retinal edema,False,1,1,1,0,0,unchanged,False
+363,"Chorioretinal inflammations, scars, and other disorders of choroid",True,32,36,80,44,0,refit,False
+363.3,Chorioretinal scars,False,7,21,21,0,0,unchanged,False
+363.4,Choroidal degenerations,False,14,23,23,0,0,unchanged,False
+364,Corneal opacity and other disorders of cornea,True,62,97,224,127,0,refit,False
+364.1,Corneal opacity,False,6,23,24,1,0,refit,False
+364.2,Corneal edema,False,5,16,16,0,0,unchanged,False
+364.4,Corneal degenerations,True,14,34,50,16,0,refit,False
+364.41,Keratoconus,False,4,16,16,0,0,unchanged,False
+364.5,Corneal dystrophy,True,10,31,36,5,0,refit,False
+364.51,Fuchs' dystrophy,False,1,5,5,0,0,unchanged,False
+364.9,Cornea replaced by transplant,False,1,1,1,0,0,unchanged,False
+365,Glaucoma,True,53,230,344,114,0,refit,False
+365.1,Open-angle glaucoma,True,8,87,122,35,0,refit,False
+365.11,Primary open angle glaucoma,False,1,26,30,4,0,refit,False
+365.2,Primary angle-closure glaucoma,False,7,52,52,0,0,unchanged,False
+365.5,Pseudoexfoliation glaucoma,False,1,25,25,0,0,unchanged,False
+366,Cataract,True,47,51,145,95,1,refit,False
+366.1,Nonsenile Cataract,False,7,31,32,1,0,refit,False
+366.2,Senile cataract,False,11,38,40,2,0,refit,False
+366.3,Traumatic cataract,False,5,21,21,0,0,unchanged,False
+367,Disorders of refraction and accommodation; blindness and low vision,True,62,4,106,102,0,refit,False
+367.1,Myopia,False,1,5,5,0,0,unchanged,False
+367.2,Astigmatism,False,4,16,16,0,0,unchanged,False
+367.4,Presbyopia,False,1,1,1,0,0,unchanged,False
+367.8,Hypermetropia,False,1,5,5,0,0,unchanged,False
+367.9,Blindness and low vision,False,51,57,75,18,0,refit,False
+368,Visual disturbances,True,53,11,127,116,0,refit,False
+368.1,Amblyopia,False,5,25,26,1,0,refit,False
+368.2,Diplopia and disorders of binocular vision,False,7,6,7,1,0,refit,False
+368.3,Anisometropia,False,3,3,3,0,0,unchanged,False
+368.4,Visual field defects,False,9,32,32,0,0,unchanged,False
+368.5,Color vision deficiencies,False,7,8,8,0,0,unchanged,False
+368.7,Disorders of accommodation,False,4,16,16,0,0,unchanged,False
+368.9,Subjective visual disturbances,True,8,20,23,3,0,refit,False
+368.91,Psychophysical visual disturbances,False,1,3,3,0,0,unchanged,False
+369,Infection of the eye,True,72,91,178,88,1,refit,False
+369.2,"Eye infection, viral",False,22,20,21,1,0,refit,False
+369.5,"Conjunctivitis, infectious",False,16,66,67,1,0,refit,False
+370,Keratitis,True,39,56,154,98,0,refit,False
+370.1,Corneal ulcer,False,9,41,41,0,0,unchanged,False
+370.2,Superficial keratitis,False,6,25,26,1,0,refit,False
+370.3,Keratoconjunctivitis,True,9,26,31,5,0,refit,False
+370.31,Keratoconjunctivitis sicca,False,1,5,5,0,0,unchanged,False
+371,Inflammation of the eye,True,74,28,284,256,0,refit,False
+371.1,"Uveitis, noninfectious or NOS",False,35,121,123,2,0,refit,False
+371.2,"Conjunctivitis, noninfectious",True,9,16,28,12,0,refit,False
+371.21,Allergic conjunctivitis,False,3,12,12,0,0,unchanged,False
+371.3,Inflammation of eyelids,True,15,75,93,18,0,refit,False
+371.33,Noninfectious dermatoses of eyelid,False,3,17,17,0,0,unchanged,False
+371.9,Chronic inflammatory disorders of orbit,False,4,12,12,0,0,unchanged,False
+372,Disorders of conjunctiva,False,31,127,129,2,0,refit,False
+374,Other disorders of eyelids,True,47,104,283,179,0,refit,False
+374.1,Ectropion or entropion,False,13,97,97,0,0,unchanged,False
+374.2,Lagophthalmos,False,5,45,45,0,0,unchanged,False
+374.3,Ptosis of eyelid,False,6,29,29,0,0,unchanged,False
+374.6,Dermatochalasis,False,1,8,8,0,0,unchanged,False
+375,Disorders of lacrimal system,True,34,102,123,21,0,refit,False
+375.1,Dry eyes,False,1,5,5,0,0,unchanged,False
+375.2,Epiphora,False,4,16,16,0,0,unchanged,False
+376,Disorders of the orbit,False,20,66,66,0,0,unchanged,False
+377,Disorders of optic nerve and visual pathways,True,47,67,121,54,0,refit,False
+377.1,Optic atrophy,False,8,18,18,0,0,unchanged,False
+377.3,Optic neuritis/neuropathy,False,12,36,37,1,0,refit,False
+378,Strabismus and other disorders of binocular eye movements,True,78,17,152,135,0,refit,False
+378.1,Strabismus (not specified as paralytic),False,46,91,91,0,0,unchanged,False
+378.2,Nystagmus and other irregular eye movements,False,11,11,12,1,0,refit,False
+378.5,Paralytic strabismus,False,8,31,31,0,0,unchanged,False
+379,Other disorders of eye,True,84,47,304,257,0,refit,False
+379.1,Scleritis and episcleritis,False,10,53,53,0,0,unchanged,False
+379.2,Disorders of vitreous body,False,9,39,40,1,0,refit,False
+379.3,Aphakia and other disorders of lens,False,6,24,25,1,0,refit,False
+379.4,Anomalies of pupillary function,False,8,12,12,0,0,unchanged,False
+379.5,Disorders of iris and ciliary body,True,33,116,122,6,0,refit,False
+379.51,Pigmentary iris degeneration,False,1,5,5,0,0,unchanged,False
+379.9,"Pain, swelling or discharge of eye",False,3,5,5,0,0,unchanged,False
+380,Disorders of external ear,True,32,75,186,111,0,refit,False
+380.1,Otitis externa,False,11,102,105,3,0,refit,False
+380.4,Impacted cerumen,False,1,5,5,0,0,unchanged,False
+381,Otitis media and Eustachian tube disorders,True,64,0,257,257,0,refit,False
+381.1,Otitis media,True,27,54,107,53,0,refit,False
+381.11,Suppurative and unspecified otitis media,False,10,51,51,0,0,unchanged,False
+381.2,Eustachian tube disorders,False,14,52,54,2,0,refit,False
+381.3,Mastoiditis & related conditions,False,18,83,86,3,0,refit,False
+381.9,Otorrhea,False,4,10,10,0,0,unchanged,False
+382,Otalgia,False,4,5,5,0,0,unchanged,False
+383,Otosclerosis,False,6,26,26,0,0,unchanged,False
+384,Other disorders of tympanic membrane,True,17,22,81,59,0,refit,False
+384.1,Myringitis,False,5,26,26,0,0,unchanged,False
+384.4,Perforation of tympanic membrane,False,7,32,33,1,0,refit,False
+385,Other disorders of middle ear and mastoid,True,30,11,84,73,0,refit,False
+385.3,Cholesteatoma,False,9,41,41,0,0,unchanged,False
+385.5,Tympanosclerosis and middle ear disease related to otitis media,False,17,31,31,0,0,unchanged,False
+386,Vertiginous syndromes and other disorders of vestibular system,True,38,11,74,63,0,refit,False
+386.1,Meniere's disease,False,6,7,7,0,0,unchanged,False
+386.2,Peripheral or central vertigo,True,6,20,26,6,0,refit,False
+386.21,Central origin vertigo,False,1,6,6,0,0,unchanged,False
+386.3,Labyrinthitis,False,23,32,32,0,0,unchanged,False
+386.9,Dizziness and giddiness (Light-headedness and vertigo),False,1,1,1,0,0,unchanged,False
+388,Other disorders of ear,False,5,17,16,1,2,refit,False
+389,Hearing loss,True,51,33,125,94,2,refit,False
+389.1,Sensorineural hearing loss,False,10,7,8,1,0,refit,False
+389.2,Conductive hearing loss,False,9,7,8,1,0,refit,False
+389.3,Degenerative and vascular disorders of ear,False,7,22,22,0,0,unchanged,False
+389.4,Tinnitus,False,4,9,10,1,0,refit,False
+389.5,Disorders of acoustic nerve,False,9,38,38,0,0,unchanged,False
+394,Rheumatic disease of the heart valves,True,28,9,32,23,0,refit,False
+394.1,Mitral valve stenosis and aortic valve stenosis,False,6,2,2,0,0,unchanged,False
+394.2,Mitral valve disease,False,5,6,6,0,0,unchanged,False
+394.3,Aortic valve disease,False,4,3,3,0,0,unchanged,False
+394.4,Acute rheumatic heart disease,False,7,6,6,0,0,unchanged,False
+394.7,Disease of tricuspid valve,False,1,6,6,0,0,unchanged,False
+395,Heart valve disorders,True,8,2,31,29,0,refit,False
+395.1,Nonrheumatic mitral valve disorders,False,1,8,8,0,0,unchanged,False
+395.2,Nonrheumatic aortic valve disorders,False,1,6,6,0,0,unchanged,False
+395.3,Nonrheumatic tricuspid valve disorders,False,1,6,6,0,0,unchanged,False
+395.4,Nonrheumatic pulmonary valve disorders,False,1,6,6,0,0,unchanged,False
+395.6,Heart valve replaced,False,2,3,3,0,0,unchanged,False
+396,Abnormal heart sounds,False,2,5,6,1,0,refit,False
+401,Hypertension,True,52,2,27,25,0,refit,False
+401.1,Essential hypertension,False,3,4,1,0,3,refit,False
+401.2,Hypertensive heart and/or renal disease,True,36,5,12,7,0,refit,False
+401.21,Hypertensive heart disease,False,10,3,3,0,0,unchanged,False
+401.22,Hypertensive chronic kidney disease,False,10,3,3,0,0,unchanged,False
+401.3,Other hypertensive complications,False,12,9,12,3,0,refit,False
+402,Elevated blood pressure reading without diagnosis of hypertension,False,1,1,1,0,0,unchanged,False
+411,Ischemic Heart Disease,True,76,0,110,110,0,refit,False
+411.1,Unstable angina (intermediate coronary syndrome),False,1,9,9,0,0,unchanged,False
+411.2,Myocardial infarction,False,46,32,35,4,1,refit,False
+411.3,Angina pectoris,False,4,39,30,0,9,refit,False
+411.4,Coronary atherosclerosis,True,19,48,46,6,8,refit,False
+411.41,Aneurysm and dissection of heart,False,5,4,4,0,0,unchanged,False
+411.8,"Other chronic ischemic heart disease, unspecified",False,3,7,7,0,0,unchanged,False
+411.9,Other acute and subacute forms of ischemic heart disease,False,2,4,4,0,0,unchanged,False
+414,Other forms of chronic heart disease,True,8,10,11,1,0,refit,False
+414.2,ASCVD,False,1,0,0,0,0,unchanged,False
+415,Pulmonary heart disease,True,18,5,37,32,0,refit,False
+415.1,Acute pulmonary heart disease,True,6,5,14,9,0,refit,False
+415.11,"Pulmonary embolism and infarction, acute",False,4,10,11,1,0,refit,False
+415.2,Chronic pulmonary heart disease,True,6,17,17,1,1,refit,False
+415.21,Primary pulmonary hypertension,False,1,1,1,0,0,unchanged,False
+416,Cardiomegaly,False,1,1,1,0,0,unchanged,False
+418,Nonspecific chest pain,True,4,4,5,1,0,refit,False
+418.1,Precordial pain,False,1,1,1,0,0,unchanged,False
+420,Carditis,True,47,3,46,43,0,refit,False
+420.1,Myocarditis,False,15,14,14,0,0,unchanged,False
+420.2,Pericarditis,True,17,8,21,13,0,refit,False
+420.21,Acute pericarditis,False,7,8,8,0,0,unchanged,False
+420.22,Chronic pericarditis,False,5,5,5,0,0,unchanged,False
+420.3,Endocarditis,False,11,8,8,0,0,unchanged,False
+425,Cardiomyopathy,True,13,1,18,17,0,refit,False
+425.1,Primary/intrinsic cardiomyopathies,True,7,11,13,2,0,refit,False
+425.11,Hypertrophic obstructive cardiomyopathy,False,2,1,1,0,0,unchanged,False
+425.12,Other hypertrophic cardiomyopathy,False,1,1,1,0,0,unchanged,False
+425.2,Secondary/extrinsic cardiomyopathies,False,3,2,2,0,0,unchanged,False
+425.8,Other cardiomyopathy,False,2,2,2,0,0,unchanged,False
+426,Cardiac conduction disorders,True,35,1,29,28,0,refit,False
+426.2,Atrioventricular [AV] block,True,7,2,6,4,0,refit,False
+426.21,First degree AV block,False,1,1,1,0,0,unchanged,False
+426.22,Mobitz II AV block,False,1,0,0,0,0,unchanged,False
+426.23,Second degree AV block,False,1,1,1,0,0,unchanged,False
+426.24,"Atrioventricular block, complete",False,1,1,1,0,0,unchanged,False
+426.25,Other heart block,False,1,1,1,0,0,unchanged,False
+426.3,Bundle branch block,True,9,4,14,10,0,refit,False
+426.31,Right bundle branch block,False,3,3,4,1,0,refit,False
+426.32,Left bundle branch block,False,2,5,6,1,0,refit,False
+426.4,Anomalous atrioventricular excitation,False,1,1,1,0,0,unchanged,False
+426.7,Abnormal electrocardiogram [ECG] [EKG],False,1,1,1,0,0,unchanged,False
+426.8,Other cardiac conduction disorders,False,5,3,3,0,0,unchanged,False
+426.9,Cardiac pacemaker/device in situ,True,11,3,3,2,2,refit,False
+426.91,Cardiac pacemaker in situ,False,5,27,1,0,26,refit,False
+426.92,Cardiac defibrillator in situ,False,3,14,1,0,13,refit,False
+427,Cardiac dysrhythmias,True,22,0,47,47,0,refit,False
+427.1,"Paroxysmal tachycardia, unspecified",True,3,2,13,11,0,refit,False
+427.11,Paroxysmal supraventricular tachycardia,False,1,5,5,0,0,unchanged,False
+427.12,Paroxysmal ventricular tachycardia,False,1,6,6,0,0,unchanged,False
+427.2,Atrial fibrillation and flutter,True,3,1,12,11,0,refit,False
+427.21,Atrial fibrillation,False,1,5,5,0,0,unchanged,False
+427.22,Atrial flutter,False,1,6,6,0,0,unchanged,False
+427.3,Other specified cardiac dysrhythmias,False,2,6,5,0,1,refit,False
+427.4,Cardiac arrest and ventricular fibrillation,True,5,1,8,7,0,refit,False
+427.41,Ventricular fibrillation and flutter,False,2,3,3,0,0,unchanged,False
+427.42,Cardiac arrest,False,2,5,5,0,0,unchanged,False
+427.5,Arrhythmia (cardiac) NOS,False,1,1,1,0,0,unchanged,False
+427.6,Premature beats,True,4,3,5,2,0,refit,False
+427.61,Supraventricular premature beats,False,1,1,1,0,0,unchanged,False
+427.7,Tachycardia NOS,False,1,1,1,0,0,unchanged,False
+427.8,Sinoatrial node dysfunction (Bradycardia),False,1,1,1,0,0,unchanged,False
+427.9,Palpitations,False,1,1,1,0,0,unchanged,False
+428,Congestive heart failure; nonhypertensive,True,21,0,30,30,0,refit,False
+428.1,Congestive heart failure (CHF) NOS,False,3,11,2,0,9,refit,False
+428.2,Heart failure NOS,False,2,2,13,11,0,refit,False
+428.3,Heart failure with reduced EF [Systolic or combined heart failure],False,10,8,10,2,0,refit,False
+428.4,Heart failure with preserved EF [Diastolic heart failure],False,5,4,5,1,0,refit,False
+429,Ill-defined descriptions and complications of heart disease,True,17,0,58,58,0,refit,False
+429.1,Heart transplant/surgery,False,9,39,40,3,2,refit,False
+429.2,Abnormal function study of cardiovascular system,False,3,3,3,0,0,unchanged,False
+429.3,Symptoms involving cardiovascular system,False,2,6,6,0,0,unchanged,False
+429.9,"Cardiac complications, not elsewhere classified",False,1,14,17,3,0,refit,False
+430,Intracranial hemorrhage,True,8,2,42,40,0,refit,False
+430.1,Subarachnoid hemorrhage,False,2,25,25,0,0,unchanged,False
+430.2,Intracerebral hemorrhage,False,2,9,10,1,0,refit,False
+430.3,Subdural hemorrhage,False,1,4,5,1,0,refit,False
+433,Cerebrovascular disease,True,89,17,486,469,0,refit,False
+433.1,Occlusion and stenosis of precerebral arteries,True,20,14,56,42,0,refit,False
+433.11,"Occlusion of cerebral arteries, with cerebral infarction",False,6,39,41,2,0,refit,False
+433.12,Cerebral atherosclerosis,False,1,1,1,0,0,unchanged,False
+433.2,Occlusion of cerebral arteries,True,11,21,96,75,0,refit,False
+433.21,"Cerebral artery occlusion, with cerebral infarction",False,3,72,75,3,0,refit,False
+433.3,Cerebral ischemia,True,10,6,19,13,0,refit,False
+433.31,Transient cerebral ischemia,False,8,12,12,0,0,unchanged,False
+433.32,Moyamoya disease,False,1,1,1,0,0,unchanged,False
+433.5,Cerebral aneurysm,False,1,1,1,0,0,unchanged,False
+433.6,"Acute, but ill-defined cerebrovascular disease",False,6,4,7,3,0,refit,False
+433.8,Late effects of cerebrovascular disease,False,36,271,289,18,0,refit,False
+440,Atherosclerosis,True,17,4,278,274,0,refit,False
+440.1,Atherosclerosis of renal artery,False,1,1,1,0,0,unchanged,False
+440.2,Atherosclerosis of the extremities,True,12,245,272,27,0,refit,False
+440.21,Atherosclerosis of native arteries of the extremities with ulceration or gangrene,False,2,21,21,0,0,unchanged,False
+440.22,Atherosclerosis of native arteries of the extremities with intermittent claudication,False,1,6,6,0,0,unchanged,False
+440.9,Atherosclerosis of aorta,False,1,1,1,0,0,unchanged,False
+441,Vascular insufficiency of intestine,True,4,6,28,26,4,refit,False
+441.1,Acute vascular insufficiency of intestine,False,1,20,25,5,0,refit,False
+441.2,Chronic vascular insufficiency of intestine,False,1,1,1,0,0,unchanged,False
+442,Other aneurysm,True,32,2,61,59,0,refit,False
+442.1,Aortic aneurysm,True,14,30,40,10,0,refit,False
+442.11,Abdominal aortic aneurysm,False,2,10,10,0,0,unchanged,False
+442.2,Aneurysm of iliac artery,False,1,1,1,0,0,unchanged,False
+442.3,Aneurysm of artery of lower extremity,False,1,1,1,0,0,unchanged,False
+442.4,Arterial dissection,False,6,10,11,1,0,refit,False
+442.8,Aneurysm of other specified artery,False,8,6,6,0,0,unchanged,False
+443,Peripheral vascular disease,True,7,1,10,9,0,refit,False
+443.1,Raynaud's syndrome,False,1,3,3,0,0,unchanged,False
+443.7,Peripheral angiopathy in diseases classified elsewhere,False,1,12,2,0,10,refit,False
+443.8,Other specified peripheral vascular diseases,False,3,4,4,0,0,unchanged,False
+443.9,"Peripheral vascular disease, unspecified",False,1,1,1,0,0,unchanged,False
+444,Arterial embolism and thrombosis,True,19,6,28,22,0,refit,False
+444.1,Arterial embolism and thrombosis of lower extremity artery,False,1,2,2,0,0,unchanged,False
+444.2,Embolism and thrombosis of abdominal aorta,False,3,5,5,0,0,unchanged,False
+444.5,Atheroembolism,False,7,13,15,2,0,refit,False
+446,Polyarteritis nodosa and allied conditions,True,15,2,21,19,0,refit,False
+446.1,Thromboangiitis obliterans,False,2,1,1,0,0,unchanged,False
+446.2,Acute febrile mucocutaneous lymph node syndrome (Kawasaki disease),False,1,1,1,0,0,unchanged,False
+446.3,Hypersensitivity angitis,False,4,1,1,0,0,unchanged,False
+446.4,Wegener's granulomatosis,False,1,4,4,0,0,unchanged,False
+446.5,Giant cell arteritis,False,1,2,2,0,0,unchanged,False
+446.6,Polyarteritis nodosa,False,1,4,4,0,0,unchanged,False
+446.7,Takayasu's disease,False,1,1,1,0,0,unchanged,False
+446.8,Thrombotic microangiopathy,False,1,4,4,0,0,unchanged,False
+446.9,Arteritis NOS,False,1,1,1,0,0,unchanged,False
+447,Other disorders of arteries and arterioles,True,14,13,19,6,0,refit,False
+447.1,Stricture of artery,False,1,1,1,0,0,unchanged,False
+447.7,Aortic ectasia,False,5,5,5,0,0,unchanged,False
+448,Disease of capillaries,False,3,4,5,1,0,refit,False
+450,Noninfectious disorders of lymphatic channels,False,6,5,6,1,0,refit,False
+451,Phlebitis and thrombophlebitis,True,14,9,48,39,0,refit,False
+451.2,Phlebitis and thrombophlebitis of lower extremities,False,5,39,39,0,0,unchanged,False
+452,Other venous embolism and thrombosis,True,42,38,212,174,0,refit,False
+452.1,Iatrogenic pulmonary embolism and infarction,False,1,0,0,0,0,unchanged,False
+452.2,Deep vein thrombosis [DVT],False,18,140,145,5,0,refit,False
+452.8,Postphlebitic syndrome,False,6,26,26,0,0,unchanged,False
+453,Chronic venous hypertension,False,6,26,26,0,0,unchanged,False
+454,Varicose veins,True,12,6,78,72,0,refit,False
+454.1,Varicose veins of lower extremity,True,6,6,71,65,0,refit,False
+454.11,"Varicose veins of lower extremity, symptomatic",False,4,60,65,5,0,refit,False
+455,Hemorrhoids,False,11,34,34,0,0,unchanged,False
+456,Chronic venous insufficiency [CVI],False,1,2,2,0,0,unchanged,False
+457,"Encounter for long-term (current) use of anticoagulants, antithrombotics, aspirin",True,3,0,0,0,0,unchanged,False
+457.2,Encounter for long-term (current) use of antiplatelets/antithrombotics,False,1,1,0,0,1,refit,False
+457.3,Encounter for long-term (current) use of aspirin,False,1,1,0,0,1,refit,False
+458,Hypotension,True,9,2,9,7,0,refit,False
+458.1,Orthostatic hypotension,False,1,1,1,0,0,unchanged,False
+458.2,Iatrogenic hypotension,False,3,3,3,0,0,unchanged,False
+458.9,Hypotension NOS,False,2,4,4,0,0,unchanged,False
+459,Other disorders of circulatory system,True,10,1,12,11,0,refit,False
+459.1,Hemorrhage NOS,False,1,1,1,0,0,unchanged,False
+459.7,Blood vessel replaced,False,1,2,3,1,0,refit,False
+459.9,Circulatory disease NEC,False,7,7,7,0,0,unchanged,False
+464,Acute sinusitis,False,7,22,22,0,0,unchanged,False
+465,Acute upper respiratory infections of multiple or unspecified sites,True,27,16,26,10,0,refit,False
+465.2,Acute pharyngitis,False,1,3,3,0,0,unchanged,False
+465.4,Acute laryngitis and tracheitis,False,10,6,6,0,0,unchanged,False
+470,Septal Deviations/Turbinate Hypertrophy,False,2,2,2,0,0,unchanged,False
+471,Nasal polyps,False,5,5,5,0,0,unchanged,False
+472,Chronic pharyngitis and nasopharyngitis,False,4,3,4,1,0,refit,False
+473,Diseases of the larynx and vocal cords,True,26,7,25,19,1,refit,False
+473.1,Chronic laryngitis,False,3,3,3,0,0,unchanged,False
+473.3,Paralysis/spasm of vocal cords or larynx,False,7,5,5,0,0,unchanged,False
+473.4,Voice disturbance,False,8,6,8,2,0,refit,False
+474,Acute and chronic tonsillitis,True,15,1,18,17,0,refit,False
+474.1,Acute tonsillitis,False,1,6,7,1,0,refit,False
+474.2,Chronic tonsillitis and adenoiditis,False,12,10,10,0,0,unchanged,False
+475,Chronic sinusitis,True,8,8,9,1,0,refit,False
+475.9,Postnasal drip,False,1,1,1,0,0,unchanged,False
+476,Allergic rhinitis,False,5,7,8,1,0,refit,False
+477,Epistaxis or throat hemorrhage,False,2,2,2,0,0,unchanged,False
+478,Throat pain,False,1,1,1,0,0,unchanged,False
+479,Other upper respiratory disease,False,19,30,31,1,0,refit,False
+480,Pneumonia,True,67,7,68,61,0,refit,False
+480.1,Bacterial pneumonia,True,37,30,35,5,0,refit,False
+480.11,Pneumococcal pneumonia,False,2,2,2,0,0,unchanged,False
+480.12,Pseudomonal pneumonia,False,1,1,1,0,0,unchanged,False
+480.13,MRSA pneumonia,False,1,2,2,0,0,unchanged,False
+480.2,Viral pneumonia,False,10,11,13,2,0,refit,False
+480.3,Pneumonia due to fungus (mycoses),False,7,8,7,0,1,refit,False
+480.5,Bronchopneumonia and lung abscess,False,6,6,6,0,0,unchanged,False
+481,Influenza,False,16,40,47,7,0,refit,False
+483,Acute bronchitis and bronchiolitis,False,6,14,14,0,0,unchanged,False
+495,Asthma,True,20,10,21,11,0,refit,False
+495.1,Chronic obstructive asthma,True,4,0,0,0,0,unchanged,False
+495.11,Chronic obstructive asthma with exacerbation,False,2,0,0,0,0,unchanged,False
+495.2,Asthma with exacerbation,False,7,11,11,0,0,unchanged,False
+496,Chronic airway obstruction,True,16,1,24,23,0,refit,False
+496.1,Emphysema,False,3,6,6,0,0,unchanged,False
+496.2,Chronic bronchitis,True,9,6,10,4,0,refit,False
+496.21,Obstructive chronic bronchitis,False,4,6,3,0,3,refit,False
+496.3,Bronchiectasis,False,3,4,4,0,0,unchanged,False
+497,Bronchitis,False,1,1,1,0,0,unchanged,False
+498,Acute bronchospasm,False,1,1,1,0,0,unchanged,False
+499,Cystic fibrosis,False,6,7,7,0,0,unchanged,False
+500,Lung disease due to external agents,True,35,19,51,34,2,refit,False
+500.1,Extrinsic allergic alveolitis,False,12,14,16,2,0,refit,False
+500.2,Pneumoconiosis,False,7,16,16,0,0,unchanged,False
+501,Pneumonitis due to inhalation of food or vomitus,False,1,1,1,0,0,unchanged,False
+502,Postinflammatory pulmonary fibrosis,False,2,7,6,0,1,refit,False
+503,Pulmonary congestion and hypostasis,False,2,2,2,0,0,unchanged,False
+504,Other alveolar and parietoalveolar pneumonopathy,True,22,14,23,9,0,refit,False
+504.1,Idiopathic fibrosing alveolitis,False,9,10,9,0,1,refit,False
+505,Other pulmonary inflammation or edema,False,2,7,6,0,1,refit,False
+506,Empyema and pneumothorax,False,13,15,16,1,0,refit,False
+507,Pleurisy; pleural effusion,False,6,11,12,1,0,refit,False
+508,Pulmonary collapse; interstitial and compensatory emphysema,False,3,5,5,0,0,unchanged,False
+509,"Respiratory failure, insufficiency, arrest",True,16,4,34,30,0,refit,False
+509.1,Respiratory failure,False,3,16,16,0,0,unchanged,False
+509.2,Respiratory insufficiency,False,1,3,3,1,1,refit,False
+509.3,Pulmonary insufficiency or respiratory failure following trauma and surgery,False,4,6,6,0,0,unchanged,False
+509.5,Respiratory arrest,False,1,1,1,0,0,unchanged,False
+509.8,Dependence on respirator [Ventilator] or supplemental oxygen,False,6,5,5,0,0,unchanged,False
+510,Other diseases of lung,True,7,8,22,14,0,refit,False
+510.2,Lung transplant,False,2,10,14,6,2,refit,False
+512,Other symptoms of respiratory system,True,8,1,17,16,0,refit,False
+512.1,Wheezing,False,1,1,1,0,0,unchanged,False
+512.2,Painful respiration,False,1,2,2,0,0,unchanged,False
+512.3,Abnormal chest sounds,False,2,0,0,0,0,unchanged,False
+512.7,Shortness of breath,False,1,4,3,0,1,refit,False
+512.8,Cough,False,1,7,7,0,0,unchanged,False
+512.9,Other dyspnea,False,1,5,4,0,1,refit,False
+513,Respiratory abnormalities,True,11,2,12,10,0,refit,False
+513.3,Hypoventilation,True,5,3,6,3,0,refit,False
+513.31,Apnea,False,2,2,2,0,0,unchanged,False
+513.32,Orthopnea,False,1,1,1,0,0,unchanged,False
+513.4,Hyperventilation,False,2,2,2,0,0,unchanged,False
+513.8,Disorders of diaphragm,False,2,2,2,0,0,unchanged,False
+514,Abnormal findings examination of lungs,True,4,2,4,2,0,refit,False
+514.1,Abnormal results of function study of pulmonary system,False,1,1,1,0,0,unchanged,False
+514.2,Solitary pulmonary nodule,False,1,1,1,0,0,unchanged,False
+516,Abnormal sputum,True,5,2,7,5,0,refit,False
+516.1,Hemoptysis,False,4,4,5,1,0,refit,False
+519,"Other diseases of respiratory system, not elsewhere classified",True,15,1,19,18,0,refit,False
+519.1,Tracheostomy complications,False,4,6,6,0,0,unchanged,False
+519.2,Respiratory complications,False,3,7,7,0,0,unchanged,False
+519.8,"Other diseases of respiratory system, NEC",False,4,5,4,0,1,refit,False
+519.9,Symptoms involving respiratory system and other chest symptoms,False,3,1,1,0,0,unchanged,False
+520,Disorders of tooth development,True,11,5,15,10,0,refit,False
+520.1,Hereditary disturbances in tooth structure,False,5,6,6,0,0,unchanged,False
+520.2,Disturbances in tooth eruption,False,1,3,4,1,0,refit,False
+521,Diseases of hard tissues of teeth,True,45,5,24,19,0,refit,False
+521.1,Dental caries,False,11,10,12,2,0,refit,False
+521.2,"Dental abrasion, erosion and attrition",False,21,7,4,0,3,refit,False
+521.4,Tooth complications likely association with other diseases,False,7,3,3,0,0,unchanged,False
+522,Diseases of pulp and periapical tissues,True,9,6,13,7,0,refit,False
+522.1,Pulpitis and necrosis of tooth pulp,False,3,5,5,0,0,unchanged,False
+522.5,Periapical abscess,False,2,2,2,0,0,unchanged,False
+523,Gingival and periodontal diseases,True,29,12,51,44,5,refit,False
+523.1,Gingivitis,False,13,15,17,2,0,refit,False
+523.3,Periodontitis (acute or chronic),True,12,2,27,25,0,refit,False
+523.31,Acute periodontitis,False,9,24,13,0,11,refit,False
+523.32,Chronic periodontitis,False,2,2,13,11,0,refit,False
+524,"Dentofacial anomalies, including malocclusion",True,46,19,43,24,0,refit,False
+524.3,Anomalies of tooth position/malocclusion,False,22,23,23,1,1,refit,False
+525,Other diseases of the teeth and supporting structures,True,46,36,83,48,1,refit,False
+525.1,Loss of teeth or edentulism,False,17,50,50,0,0,unchanged,False
+525.2,Atrophy of edentulous alveolar ridge,False,8,8,8,0,0,unchanged,False
+526,Diseases of the jaws,True,40,6,63,57,0,refit,False
+526.1,Cysts of the jaws,False,3,4,5,1,0,refit,False
+526.3,Anomalies of jaw size/symmetry,False,16,15,16,1,0,refit,False
+526.4,Temporomandibular joint disorders,True,7,5,30,25,0,refit,False
+526.41,"Temporomandibular joint disorder, unspecified",False,1,15,14,0,1,refit,False
+526.42,Arthralgia/ankylosis of temporomandibular joint,False,2,10,10,0,0,unchanged,False
+526.5,Inflammatory conditions of jaw,False,2,2,2,0,0,unchanged,False
+526.8,Exostosis of jaw,False,1,0,0,0,0,unchanged,False
+526.9,Jaw disease NOS,False,3,3,3,0,0,unchanged,False
+527,Diseases of the salivary glands,True,9,5,14,9,0,refit,False
+527.1,Hypertrophy of salivary gland,False,1,1,1,0,0,unchanged,False
+527.2,Sialoadenitis,False,1,5,5,0,0,unchanged,False
+527.7,Disturbance of salivary secretion,False,1,2,2,0,0,unchanged,False
+527.8,Other specified diseases of the salivary glands,False,1,1,1,0,0,unchanged,False
+528,"Diseases of the oral soft tissues, excluding lesions specific for gingiva and tongue",True,19,11,24,15,2,refit,False
+528.1,Stomatitis and mucositis,True,4,1,4,3,0,refit,False
+528.11,Stomatitis and mucositis (ulcerative),False,2,2,2,0,0,unchanged,False
+528.12,Oral aphthae,False,1,1,1,0,0,unchanged,False
+528.3,Cellulitis and abscess of oral soft tissues,False,2,2,2,0,0,unchanged,False
+528.4,Cysts of oral soft tissues,True,2,1,2,1,0,refit,False
+528.41,Cyst of the salivary gland,False,1,1,1,0,0,unchanged,False
+528.5,Diseases of lips,False,1,1,1,0,0,unchanged,False
+528.6,Leukoplakia of oral mucosa,False,3,4,4,0,0,unchanged,False
+528.7,Sialolithiasis,False,1,1,1,0,0,unchanged,False
+529,Diseases and other conditions of the tongue,True,10,6,11,5,0,refit,False
+529.1,Glossitis,False,3,4,4,0,0,unchanged,False
+529.6,Glossodynia,False,1,1,1,0,0,unchanged,False
+530,Diseases of esophagus,True,30,3,42,39,0,refit,False
+530.1,"Esophagitis, GERD and related diseases",True,11,7,22,15,0,refit,False
+530.11,GERD,False,1,2,2,0,0,unchanged,False
+530.12,Ulcer of esophagus,False,3,3,3,0,0,unchanged,False
+530.13,Barrett's esophagus,False,1,5,6,1,0,refit,False
+530.14,Reflux esophagitis,False,1,3,3,0,0,unchanged,False
+530.15,Eosinophilic esophagitis,False,1,1,1,0,0,unchanged,False
+530.2,Esophageal bleeding (varices/hemorrhage),False,6,8,11,3,0,refit,False
+530.3,Stricture and stenosis of esophagus,False,1,1,1,0,0,unchanged,False
+530.5,Disorders of esophageal motility,False,2,2,2,0,0,unchanged,False
+530.6,"Diverticulum of esophagus, acquired",False,1,1,1,0,0,unchanged,False
+530.7,Gastroesophageal laceration-hemorrhage syndrome,False,1,1,1,0,0,unchanged,False
+530.9,Heartburn,False,1,1,1,0,0,unchanged,False
+531,Peptic ulcer (excl. esophageal),True,113,3,41,38,0,refit,False
+531.1,Hemorrhage from gastrointestinal ulcer,False,48,16,16,0,0,unchanged,False
+531.2,Gastric ulcer,False,15,6,6,0,0,unchanged,False
+531.3,Duodenal ulcer,False,15,6,6,0,0,unchanged,False
+531.4,"Peptic ulcer, site unspecified",False,16,6,6,0,0,unchanged,False
+531.5,Gastrojejunal ulcer,False,15,5,5,0,0,unchanged,False
+532,Dysphagia,False,7,8,9,1,0,refit,False
+535,Gastritis and duodenitis,True,22,3,26,23,0,refit,False
+535.1,Acute gastritis,False,3,4,4,0,0,unchanged,False
+535.2,Atrophic gastritis,False,3,5,5,0,0,unchanged,False
+535.6,Duodenitis,False,3,3,3,0,0,unchanged,False
+535.8,Other specified gastritis,False,9,7,7,0,0,unchanged,False
+535.9,"Gastritis and duodenitis, NOS",False,3,5,5,0,0,unchanged,False
+536,Disorders of function of stomach,True,10,2,11,9,0,refit,False
+536.3,Gastroparesis,False,1,4,1,0,3,refit,False
+536.7,"Complications of gastrostomy, colostomy and enterostomy",False,5,7,7,0,0,unchanged,False
+536.8,Dyspepsia and other specified disorders of function of stomach,False,1,1,1,0,0,unchanged,False
+537,Other disorders of stomach and duodenum,True,16,21,24,3,0,refit,False
+537.1,Lesions of stomach and duodenum,False,3,3,3,0,0,unchanged,False
+539,Bariatric surgery,False,13,16,16,3,3,refit,False
+540,Appendiceal conditions,True,10,8,29,21,0,refit,False
+540.1,Appendicitis,True,6,2,22,20,0,refit,False
+540.11,Acute appendicitis,False,3,19,20,1,0,refit,False
+550,Abdominal hernia,True,58,9,73,64,0,refit,False
+550.1,Inguinal hernia,False,16,16,19,3,0,refit,False
+550.2,Diaphragmatic hernia,False,3,4,4,0,0,unchanged,False
+550.3,Femoral hernia,False,15,18,19,1,0,refit,False
+550.4,Umbilical hernia,False,3,4,4,0,0,unchanged,False
+550.5,Ventral hernia,False,9,14,14,0,0,unchanged,False
+550.6,Incisional hernia,False,3,6,6,0,0,unchanged,False
+555,Inflammatory bowel disease and other gastroenteritis and colitis,True,15,0,88,88,0,refit,False
+555.1,Regional enteritis,False,4,32,32,0,0,unchanged,False
+555.2,Ulcerative colitis,True,10,33,56,23,0,refit,False
+555.21,Ulcerative colitis (chronic),False,5,23,23,0,0,unchanged,False
+556,Ulceration of the lower GI tract,True,5,1,5,4,0,refit,False
+556.1,Ulceration of intestine,True,4,2,4,2,0,refit,False
+556.11,Angiodysplasia of intestine (without mention of hemorrhage),False,2,2,2,0,0,unchanged,False
+557,Intestinal malabsorption (non-celiac),True,6,12,13,2,1,refit,False
+557.1,Celiac disease,False,2,2,2,0,0,unchanged,False
+558,Noninfectious gastroenteritis,False,5,7,9,2,0,refit,False
+559,Ileostomy status,False,2,2,1,0,1,refit,False
+560,Intestinal obstruction without mention of hernia,True,13,0,32,32,0,refit,False
+560.1,Paralytic ileus,False,1,2,2,0,0,unchanged,False
+560.2,Impaction of intestine,False,4,4,3,0,1,refit,False
+560.3,Peritoneal or intestinal adhesions,False,1,4,4,0,0,unchanged,False
+560.4,Other intestinal obstruction,False,6,23,24,1,0,refit,False
+561,Symptoms involving digestive system,True,9,12,23,11,0,refit,False
+561.1,Diarrhea,False,1,8,6,0,2,refit,False
+561.2,Flatulence,False,1,4,5,1,0,refit,False
+562,Diverticulosis and diverticulitis,True,11,1,26,25,0,refit,False
+562.1,Diverticulosis,False,4,10,10,0,0,unchanged,False
+562.2,Diverticulitis,False,4,16,16,0,0,unchanged,False
+563,Constipation,False,5,7,7,1,1,refit,False
+564,Functional digestive disorders,True,12,11,22,11,0,refit,False
+564.1,Irritable Bowel Syndrome,False,1,6,6,0,0,unchanged,False
+564.8,Abnormal findings on exam of gastrointestinal tract/ abdominal area,False,2,2,2,0,0,unchanged,False
+564.9,Personal history of diseases of digestive system,False,3,2,2,0,0,unchanged,False
+565,Anal and rectal conditions,True,14,53,55,3,1,refit,False
+565.1,Anal and rectal polyp,False,1,2,2,0,0,unchanged,False
+567,Peritonitis and retroperitoneal infections,False,18,34,34,0,0,unchanged,False
+568,Other disorders of peritoneum,True,7,7,9,2,0,refit,False
+568.1,Peritoneal adhesions (postoperative) (postinfection),False,1,2,2,0,0,unchanged,False
+569,Other disorders of intestine,True,16,29,54,26,1,refit,False
+569.1,Toxic gastroenteritis and colitis,False,1,1,1,0,0,unchanged,False
+569.2,Gastrointestinal complications,False,8,13,21,8,0,refit,False
+571,Chronic liver disease and cirrhosis,True,12,0,34,34,0,refit,False
+571.5,Other chronic nonalcoholic liver disease,True,3,6,15,9,0,refit,False
+571.51,Cirrhosis of liver without mention of alcohol,False,1,7,8,1,0,refit,False
+571.6,Primary biliary cirrhosis,False,1,3,3,0,0,unchanged,False
+571.8,Liver abscess and sequelae of chronic liver disease,True,7,15,16,1,0,refit,False
+571.81,Portal hypertension,False,1,1,1,0,0,unchanged,False
+572,Ascites (non malignant),False,2,2,2,0,0,unchanged,False
+573,Other disorders of liver,True,15,10,32,22,0,refit,False
+573.1,Chronic passive congestion of liver,False,1,1,1,0,0,unchanged,False
+573.2,Liver replaced by transplant,False,2,8,7,0,1,refit,False
+573.3,Hepatomegaly,False,1,2,2,0,0,unchanged,False
+573.4,Acute and subacute necrosis of liver,False,2,3,3,0,0,unchanged,False
+573.5,Jaundice (not of newborn),False,1,1,1,0,0,unchanged,False
+573.6,Nonspecific elevation of levels of transaminase or lactic acid dehydrogenase [LDH],False,1,3,3,0,0,unchanged,False
+573.7,Abnormal results of function study of liver,False,1,1,1,0,0,unchanged,False
+573.9,Abnormal serum enzyme levels,False,1,3,3,0,0,unchanged,False
+574,Cholelithiasis and cholecystitis,True,36,0,55,55,0,refit,False
+574.1,Cholelithiasis,True,9,6,17,11,0,refit,False
+574.11,Cholelithiasis with acute cholecystitis,False,3,5,5,0,0,unchanged,False
+574.12,Cholelithiasis with other cholecystitis,False,3,8,8,0,0,unchanged,False
+574.2,Calculus of bile duct,False,21,30,33,3,0,refit,False
+574.3,Cholecystitis without cholelithiasis,False,5,7,6,0,1,refit,False
+575,Other biliary tract disease,True,18,1,32,31,0,refit,False
+575.1,Cholangitis,False,1,11,11,0,0,unchanged,False
+575.2,Obstruction of bile duct,False,1,1,1,0,0,unchanged,False
+575.6,Cholesterolosis of gallbladder,False,1,1,1,0,0,unchanged,False
+575.7,Other disorders of gallbladder,False,6,7,7,0,0,unchanged,False
+575.8,Other disorders of biliary tract,False,7,9,9,0,0,unchanged,False
+575.9,Nonspecific abnormal findings on radiological and other examination of biliary tract,False,1,1,1,0,0,unchanged,False
+577,Diseases of pancreas,True,7,5,35,30,0,refit,False
+577.1,Acute pancreatitis,False,1,23,26,3,0,refit,False
+577.2,Chronic pancreatitis,False,1,2,2,0,0,unchanged,False
+577.3,Cyst and pseudocyst of pancreas,False,1,2,2,0,0,unchanged,False
+578,Gastrointestinal hemorrhage,True,5,0,4,4,0,refit,False
+578.1,Hematemesis,False,1,1,1,0,0,unchanged,False
+578.2,Blood in stool,False,1,1,1,0,0,unchanged,False
+578.8,Hemorrhage of rectum and anus,False,1,1,1,0,0,unchanged,False
+578.9,Hemorrhage of gastrointestinal tract,False,1,1,1,0,0,unchanged,False
+579,Other symptoms involving abdomen and pelvis,True,26,19,22,3,0,refit,False
+579.2,Splenomegaly,False,1,2,2,0,0,unchanged,False
+579.8,Nonspecific abnormal findings in stool contents,False,2,1,1,0,0,unchanged,False
+580,Nephritis; nephrosis; renal sclerosis,True,39,2,133,131,0,refit,False
+580.1,Glomerulonephritis,True,23,0,79,79,0,refit,False
+580.11,Proliferative glomerulonephritis,False,10,43,43,0,0,unchanged,False
+580.12,Non-proliferative glomerulonephritis,False,4,25,25,0,0,unchanged,False
+580.13,"Acute glomerulonephritis, NOS",False,4,6,6,0,0,unchanged,False
+580.14,"Chronic glomerulonephritis, NOS",False,4,5,5,0,0,unchanged,False
+580.2,Nephrotic syndrome without mention of glomerulonephritis,False,5,16,13,0,3,refit,False
+580.3,Nephritis and nephropathy without mention of glomerulonephritis,True,6,1,39,38,0,refit,False
+580.31,Nephritis and nephropathy in diseases classified elsewhere,False,1,7,4,0,3,refit,False
+580.32,Nephritis and nephropathy with pathological lesion,False,4,33,34,1,0,refit,False
+580.4,"Renal sclerosis, NOS",False,2,2,2,0,0,unchanged,False
+585,Renal failure,True,34,0,23,23,0,refit,False
+585.1,Acute renal failure,False,5,6,6,0,0,unchanged,False
+585.2,Renal failure NOS,False,2,1,1,0,0,unchanged,False
+585.3,Chronic renal failure [CKD],True,24,2,14,12,0,refit,False
+585.31,Renal dialysis,False,17,35,5,0,30,refit,False
+585.32,End stage renal disease,False,2,2,2,0,0,unchanged,False
+585.33,"Chronic Kidney Disease, Stage III",False,1,4,4,0,0,unchanged,False
+585.34,"Chronic Kidney Disease, Stage IV",False,1,1,1,0,0,unchanged,False
+585.4,"Chronic kidney disease, Stage I or II",False,2,2,2,0,0,unchanged,False
+586,Other disorders of the kidney and ureters,True,21,5,30,25,0,refit,False
+586.1,Anatomical abnormalities of kidney and ureters,True,10,1,17,16,0,refit,False
+586.11,Small kidney,False,4,5,5,0,0,unchanged,False
+586.12,Vesicoureteral reflux,False,5,11,11,0,0,unchanged,False
+586.2,"Cyst of kidney, acquired",False,1,1,1,0,0,unchanged,False
+586.3,Vascular disorders of kidney/hypertrophy,False,2,2,2,0,0,unchanged,False
+586.4,Stricture/obstruction of ureter,False,4,5,5,0,0,unchanged,False
+587,Kidney replaced by transplant,False,2,8,7,0,1,refit,False
+588,Disorders resulting from impaired renal function,True,7,10,12,2,0,refit,False
+588.1,Renal osteodystrophy,False,1,1,1,0,0,unchanged,False
+588.2,Secondary hyperparathyroidism (of renal origin),False,1,1,1,0,0,unchanged,False
+589,Abnormal results of function study of kidney,False,1,1,1,0,0,unchanged,False
+590,Pyelonephritis,False,13,14,14,0,0,unchanged,False
+591,Urinary tract infection,False,2,2,2,0,0,unchanged,False
+592,Cystitis and urethritis,True,21,0,35,35,0,refit,False
+592.1,Cystitis,True,10,9,21,12,0,refit,False
+592.11,Acute cystitis,False,1,3,3,0,0,unchanged,False
+592.12,Chronic cystitis,False,3,6,6,0,0,unchanged,False
+592.13,Chronic interstitial cystitis,False,1,3,3,0,0,unchanged,False
+592.2,Urethritis and urethral syndrome,True,5,3,4,1,0,refit,False
+592.21,Urethral syndrome,False,1,1,1,0,0,unchanged,False
+592.3,Urethral stricture due to infection,False,4,8,10,2,0,refit,False
+593,Hematuria,True,4,2,7,5,0,refit,False
+593.1,Gross hematuria,False,1,1,1,0,0,unchanged,False
+593.2,Microscopic hematuria,False,1,4,4,0,0,unchanged,False
+594,Urinary calculus,True,12,4,13,9,0,refit,False
+594.1,Calculus of kidney,False,1,2,2,0,0,unchanged,False
+594.2,Calculus of lower urinary tract,False,5,5,5,0,0,unchanged,False
+594.3,Calculus of ureter,False,1,1,1,0,0,unchanged,False
+594.8,Renal colic,False,1,1,1,0,0,unchanged,False
+595,Hydronephrosis,False,2,4,5,1,0,refit,False
+596,Other disorders of bladder,True,21,12,21,9,0,refit,False
+596.1,Bladder neck obstruction,False,1,1,1,0,0,unchanged,False
+596.5,Functional disorders of bladder,False,8,7,8,1,0,refit,False
+597,Other disorders of urethra and urinary tract,True,15,6,65,59,0,refit,False
+597.1,Urethral stricture (not specified as infectious),False,4,35,38,3,0,refit,False
+597.2,Urinary complications NEC,False,1,18,18,0,0,unchanged,False
+597.8,Urethral hypermobility/ISD,False,3,3,3,0,0,unchanged,False
+598,Abnormal findings on examination of urine,True,4,2,19,17,0,refit,False
+598.4,Other cells and casts in urine,False,1,0,0,0,0,unchanged,False
+598.9,Other nonspecific findings on examination of urine,False,1,20,17,1,4,refit,False
+599,Other symptoms/disorders or the urinary system,True,54,19,73,57,3,refit,False
+599.1,Urinary obstruction,False,3,1,1,0,0,unchanged,False
+599.2,Retention of urine,False,4,5,5,0,0,unchanged,False
+599.3,Dysuria,False,1,3,3,0,0,unchanged,False
+599.4,Urinary incontinence,False,11,11,13,2,0,refit,False
+599.5,Frequency of urination and polyuria,False,4,6,6,0,0,unchanged,False
+599.6,Oliguria and anuria,False,1,1,1,0,0,unchanged,False
+599.7,Urethral discharge,False,1,3,3,0,0,unchanged,False
+599.8,Other symptoms involving urinary system,False,4,13,14,1,0,refit,False
+599.9,Other abnormality of urination,False,7,9,9,0,0,unchanged,False
+600,Hyperplasia of prostate,False,14,6,6,0,0,unchanged,False
+601,Inflammatory diseases of prostate,True,18,0,30,30,0,refit,False
+601.1,Prostatitis,True,7,5,12,7,0,refit,False
+601.11,Acute prostatitis,False,2,4,4,0,0,unchanged,False
+601.12,Chronic prostatitis,False,1,3,3,0,0,unchanged,False
+601.3,Orchitis and epididymitis,False,6,5,5,0,0,unchanged,False
+601.4,Balanoposthitis,False,1,2,2,0,0,unchanged,False
+601.8,Other inflammatory disorders of male genital organs,False,3,10,11,1,0,refit,False
+602,Other disorders of prostate,True,7,7,12,5,0,refit,False
+602.3,Dysplasia of prostate,False,1,5,5,0,0,unchanged,False
+603,Other disorders of testis,True,13,11,20,9,0,refit,False
+603.1,Hydrocele,False,5,4,4,0,0,unchanged,False
+603.2,Spermatocele,False,1,5,5,0,0,unchanged,False
+604,Disorders of penis,True,11,14,23,9,0,refit,False
+604.1,Redundant prepuce and phimosis/BXO,False,2,8,8,0,0,unchanged,False
+604.2,Vascular disorders of penis,False,1,0,0,0,0,unchanged,False
+604.3,Peyronie's disease,False,1,1,1,0,0,unchanged,False
+605,Erectile dysfunction [ED],False,2,19,22,3,0,refit,False
+608,Other disorders of male genital organs,False,10,21,23,3,1,refit,False
+609,Male infertility and abnormal spermatozoa,True,7,0,32,32,0,refit,False
+609.1,"Infertility, male",True,4,4,20,16,0,refit,False
+609.11,Azoospermia and oligospermia,False,2,14,16,2,0,refit,False
+609.2,Abnormal spermatozoa,False,2,12,12,0,0,unchanged,False
+610,Benign mammary dysplasias,True,9,0,33,33,0,refit,False
+610.1,Cystic mastopathy,False,2,9,9,0,0,unchanged,False
+610.2,Fibroadenosis of breast,False,1,4,4,0,0,unchanged,False
+610.3,Fibrosclerosis of breast,False,1,4,4,0,0,unchanged,False
+610.4,Benign neoplasm of breast,False,1,4,4,0,0,unchanged,False
+610.8,Other specified benign mammary dysplasias,False,3,13,13,0,0,unchanged,False
+611,Abnormal findings on mammogram or breast exam,True,6,14,39,25,0,refit,False
+611.1,Abnormal mammogram,True,4,2,3,1,0,refit,False
+611.11,Mammographic microcalcification,False,1,1,1,0,0,unchanged,False
+611.3,Lump or mass in breast,False,1,18,22,4,0,refit,False
+612,"Breast conditions, congenital or relating to hormones",True,10,1,11,10,0,refit,False
+612.1,Galactorrhea,False,7,2,2,0,0,unchanged,False
+612.2,Hypertrophy of breast (Gynecomastia),False,1,1,1,0,0,unchanged,False
+612.3,Congenital anomalies of breast,False,1,7,7,0,0,unchanged,False
+613,Other nonmalignant breast conditions,True,13,2,19,17,0,refit,False
+613.1,Inflammatory disease of breast,False,3,8,7,0,1,refit,False
+613.5,Mastodynia,False,1,1,1,0,0,unchanged,False
+613.7,Other signs and symptoms in breast,False,2,5,5,0,0,unchanged,False
+613.8,Other specified disorders of breast,False,4,3,3,0,0,unchanged,False
+613.9,Breast disorder NOS,False,1,1,1,0,0,unchanged,False
+614,Inflammatory diseases of female pelvic organs,True,30,4,47,43,0,refit,False
+614.1,"Pelvic peritoneal adhesions, female (postoperative) (postinfection)",False,1,1,1,0,0,unchanged,False
+614.3,Pelvic inflammatory disease (PID),True,6,5,19,14,0,refit,False
+614.31,Acute inflammatory pelvic disease,False,2,5,5,0,0,unchanged,False
+614.32,Chronic inflammatory pelvic disease,False,2,6,6,0,0,unchanged,False
+614.33,"Pelvic inflammatory disease, NOS",False,1,3,3,0,0,unchanged,False
+614.4,"Inflammatory diseases of uterus, except cervix",False,4,3,3,0,0,unchanged,False
+614.5,"Inflammatory disease of cervix, vagina, and vulva",True,15,6,20,14,0,refit,False
+614.51,Cervicitis and endocervicitis,False,1,1,1,0,0,unchanged,False
+614.52,Vaginitis and vulvovaginitis,False,3,6,6,0,0,unchanged,False
+614.53,Cyst or abscess of Bartholin's gland,False,2,3,3,0,0,unchanged,False
+614.54,Abscess or ulceration of vulva,False,4,3,3,0,0,unchanged,False
+615,Endometriosis,False,10,145,145,0,0,unchanged,False
+617,"Disorders secondary to childbirth, surgery, trauma",False,14,12,13,1,0,refit,False
+618,Genital prolapse,True,23,5,19,14,0,refit,False
+618.1,Prolapse of vaginal walls,False,8,8,8,0,0,unchanged,False
+618.2,Uterine/Uterovaginal prolapse,False,4,3,3,0,0,unchanged,False
+618.5,Prolapse of vaginal vault after hysterectomy,False,1,1,1,0,0,unchanged,False
+618.6,"Vaginal enterocele, congenital or acquired",False,1,2,2,0,0,unchanged,False
+619,Noninflammatory female genital disorders,True,73,4,85,81,0,refit,False
+619.1,"Noninflammatory disorders of ovary, fallopian tube, and broad ligament",False,4,18,18,0,0,unchanged,False
+619.2,"Disorders of uterus, NEC",False,28,32,33,1,0,refit,False
+619.3,Noninflammatory disorders of cervix,False,13,10,10,0,0,unchanged,False
+619.4,Noninflammatory disorders of vagina,False,10,10,10,0,0,unchanged,False
+619.5,Noninflammatory disorders of vulva and perineum,False,9,11,11,0,0,unchanged,False
+620,Dysplasia of female genital organs,True,6,7,8,1,0,refit,False
+620.1,Dysplasia of cervix,False,1,1,1,0,0,unchanged,False
+621,Endometrial hyperplasia,False,7,4,4,0,0,unchanged,False
+622,Polyp of female genital organs,True,4,2,6,4,0,refit,False
+622.1,Polyp of corpus uteri,False,1,3,3,0,0,unchanged,False
+622.2,Mucous polyp of cervix,False,1,1,1,0,0,unchanged,False
+623,Hypertrophy of female genital organs,False,4,7,7,0,0,unchanged,False
+624,Symptoms involving female genital tract,True,8,2,18,16,0,refit,False
+624.1,Dystrophy of female genital tract,False,2,1,1,0,0,unchanged,False
+624.2,Atrophy of female genital tract,False,2,14,14,0,0,unchanged,False
+624.9,"stress incontinence, female",False,1,1,1,0,0,unchanged,False
+625,Pain and other symptoms associated with female genital organs,True,11,7,13,7,1,refit,False
+625.1,Dyspareunia,False,2,6,6,0,0,unchanged,False
+626,Disorders of menstruation and other abnormal bleeding from female genital tract,True,22,3,28,25,0,refit,False
+626.1,Irregular menstrual cycle/bleeding,True,8,3,15,12,0,refit,False
+626.11,Absent or infrequent menstruation,False,2,6,7,1,0,refit,False
+626.12,Excessive or frequent menstruation,False,1,1,1,0,0,unchanged,False
+626.13,Irregular menstrual cycle,False,1,1,1,0,0,unchanged,False
+626.14,Irregular menstrual bleeding,False,2,2,2,0,0,unchanged,False
+626.15,"Infertility, female, associated with anovulation",False,1,1,1,0,0,unchanged,False
+626.2,Dysmenorrhea,True,2,3,4,1,0,refit,False
+626.21,Mittelschmerz,False,1,1,1,0,0,unchanged,False
+626.4,Premenstrual tension syndromes,False,1,1,1,0,0,unchanged,False
+626.8,"Infertility, female",False,7,5,5,0,0,unchanged,False
+627,Menopausal and postmenopausal disorders,True,12,2,11,9,0,refit,False
+627.1,Postmenopausal bleeding,False,1,1,1,0,0,unchanged,False
+627.2,Symptomatic menopause,True,3,1,1,0,0,unchanged,False
+627.21,Symptomatic artificial menopause,False,1,0,0,0,0,unchanged,False
+627.22,Need for Hormone replacement therapy (postmenopausal),False,1,1,0,0,1,refit,False
+627.3,Postmenopausal atrophic vaginitis,False,1,1,1,0,0,unchanged,False
+627.4,Premenopausal menorrhagia,False,1,1,1,0,0,unchanged,False
+627.5,Premature menopause and other ovarian failure,False,3,5,5,0,0,unchanged,False
+628,Ovarian cyst,False,3,17,17,0,0,unchanged,False
+634,Miscarriage; stillbirth,True,93,82,132,55,5,refit,False
+634.1,Missed abortion/Hydatidiform mole,False,4,5,5,0,0,unchanged,False
+634.3,Ectopic pregnancy,False,16,44,44,0,0,unchanged,False
+635,Hemorrhage during pregnancy; childbirth and postpartum,True,51,12,117,105,0,refit,False
+635.2,"Antepartum hemorrhage, abruptio placentae, and placenta previa",False,25,94,101,7,0,refit,False
+635.3,Placenta previa and abruptio placenta,False,13,4,4,0,0,unchanged,False
+636,Early or threatened labor; hemorrhage in early pregnancy,True,39,18,89,76,5,refit,False
+636.1,Threatened premature labor,False,3,5,5,0,0,unchanged,False
+636.2,Early onset of delivery,False,3,51,58,7,0,refit,False
+636.3,Hemorrhage in early pregnancy,False,13,4,4,0,0,unchanged,False
+636.8,Cervical incompetence,False,10,9,9,0,0,unchanged,False
+637,Short gestation; low birth weight; and fetal growth retardation,False,81,48,55,7,0,refit,False
+638,Other high-risk pregnancy,False,5,21,85,64,0,refit,False
+639,Complications following abortion or ectopic and molar pregnancies,False,10,14,16,2,0,refit,False
+642,"Hypertension complicating pregnancy, childbirth, and the puerperium",True,55,57,103,46,0,refit,False
+642.1,Preeclampsia and eclampsia,False,24,40,40,0,0,unchanged,False
+643,Excessive vomiting in pregnancy,True,21,4,6,2,0,refit,False
+643.1,Hyperemesis gravidarum,False,8,2,2,0,0,unchanged,False
+644,Anemia during pregnancy,False,6,8,9,1,0,refit,False
+645,Late pregnancy and failed induction,False,21,7,8,1,0,refit,False
+646,Other complications of pregnancy NEC,False,33,168,178,10,0,refit,False
+647,Infectious and parasitic complications affecting pregnancy,True,129,100,178,78,0,refit,False
+647.1,Infections of genitourinary tract during pregnancy,False,6,53,55,2,0,refit,False
+647.3,Major puerperal infection,False,27,12,13,1,0,refit,False
+649,"Other conditions or status of the mother complicating pregnancy, childbirth, or the puerperium",True,62,89,155,66,0,refit,False
+649.1,Diabetes or abnormal glucose tolerance complicating pregnancy,False,12,53,59,6,0,refit,False
+650,Normal delivery,False,2,1,1,0,0,unchanged,False
+651,Multiple gestation,False,71,279,294,17,2,refit,False
+652,Malposition and malpresentation of fetus or obstruction,False,123,190,192,2,0,refit,False
+653,Problems associated with amniotic cavity and membranes,False,34,228,260,32,0,refit,False
+654,Other and unspecified complications of birth; puerperium affecting management of mother,True,40,17,159,158,16,refit,False
+654.1,"Abnormality of organs and soft tissues of pelvis complicating pregnancy, childbirth, or the puerperium",False,16,23,24,1,0,refit,False
+654.2,Rhesus isoimmunization in pregnancy,False,8,116,134,18,0,refit,False
+655,Known or suspected fetal abnormality affecting management of mother,True,84,567,619,52,0,refit,False
+655.1,Abnormality in fetal heart rate or rhythm,False,4,1,1,0,0,unchanged,False
+656,Other perinatal conditions of fetus or newborn,True,127,82,309,227,0,refit,False
+656.1,Isoimmunization of fetus or newborn,False,7,10,12,2,0,refit,False
+656.2,Respiratory conditions of fetus and newborn,True,17,24,45,21,0,refit,False
+656.22,Interstitial emphysema and related conditions of newborn,False,1,5,6,1,0,refit,False
+656.26,Transitory tachypnea or apnea of newborn,False,3,13,13,0,0,unchanged,False
+656.3,Endocrine and metabolic disturbances of fetus and newborn,False,18,49,53,4,0,refit,False
+656.4,Hemorrhage of fetus or newborn,False,15,29,32,3,0,refit,False
+656.5,Hematological disorders of newborn,False,11,11,12,1,0,refit,False
+656.6,Perinatal disorders of digestive system,False,13,20,23,3,0,refit,False
+656.7,Conditions involving the integument and temperature regulation of fetus and newborn,False,11,19,20,1,0,refit,False
+656.8,Perinatal jaundice,False,11,16,20,4,0,refit,False
+656.9,Neonatal bradycardia or tachycardia,False,2,2,3,1,0,refit,False
+657,Infections specific to the perinatal period,False,15,39,43,4,0,refit,False
+658,Maternal complication of pregnancy affecting fetus or newborn,False,69,99,97,14,16,refit,False
+661,Fetal distress and abnormal forces of labor,False,86,71,66,1,6,refit,False
+663,Umbilical cord complications during labor and delivery,False,13,40,82,42,0,refit,False
+665,Obstetrical/birth trauma,False,84,69,74,5,0,refit,False
+668,Complications of the administration of anesthetic or other sedation in labor and delivery,False,31,20,23,3,0,refit,False
+669,Complications of labor and delivery NEC,False,62,34,38,4,0,refit,False
+671,Venous/cerebrovascular complications embolism in pregnancy and the puerperium,False,76,86,90,4,0,refit,False
+674,Other complications of the puerperium NEC,False,29,13,13,0,0,unchanged,False
+676,Other disorders of the breast associated with childbirth and disorders of lactation,False,49,22,25,3,0,refit,False
+679,Complications of in utero procedures,False,13,8,8,0,0,unchanged,False
+681,Superficial cellulitis and abscess,True,20,10,108,98,0,refit,False
+681.1,Cellulitis and abscess of fingers/toes,False,9,19,19,0,0,unchanged,False
+681.2,Cellulitis and abscess of face/neck,False,2,7,11,4,0,refit,False
+681.3,Cellulitis and abscess of arm/hand,False,2,21,21,0,0,unchanged,False
+681.5,"Cellulitis and abscess of leg, except foot",False,1,14,14,0,0,unchanged,False
+681.6,"Cellulitis and abscess of foot, toe",False,1,6,6,0,0,unchanged,False
+681.7,Cellulitis and abscess of trunk,False,2,28,30,2,0,refit,False
+686,Other local infections of skin and subcutaneous tissue,True,31,16,103,87,0,refit,False
+686.1,Carbuncle and furuncle,False,11,64,65,1,0,refit,False
+686.2,Impetigo,False,2,8,8,0,0,unchanged,False
+686.3,Pilonidal cyst,False,3,6,8,2,0,refit,False
+686.4,Pyogenic granuloma,False,1,2,3,1,0,refit,False
+686.5,Pyoderma,False,4,3,3,0,0,unchanged,False
+687,Symptoms affecting skin,True,4,2,23,21,0,refit,False
+687.1,Rash and other nonspecific skin eruption,False,1,1,1,0,0,unchanged,False
+687.2,"Localized superficial swelling, mass, or lump",False,1,12,12,0,0,unchanged,False
+687.3,Changes in skin texture,False,1,1,1,0,0,unchanged,False
+687.4,Disturbance of skin sensation,False,1,7,7,0,0,unchanged,False
+689,Disorder of skin and subcutaneous tissue NOS,False,4,12,10,0,2,refit,False
+690,Erythematosquamous dermatosis,True,7,1,8,7,0,refit,False
+690.1,Seborrheic dermatitis,False,5,7,7,0,0,unchanged,False
+691,Congenital anomalies of skin,True,6,10,21,11,0,refit,False
+691.1,Ichthyosis congenita,False,1,8,8,0,0,unchanged,False
+691.3,Congenital pigmentary anomalies of skin,False,1,3,3,0,0,unchanged,False
+694,Dyschromia and Vitiligo,True,5,0,16,16,0,refit,False
+694.1,Vitiligo,False,1,1,1,0,0,unchanged,False
+694.2,Other dyschromia,False,2,11,12,1,0,refit,False
+694.3,Vascular disorders of skin,False,1,3,3,0,0,unchanged,False
+695,Erythematous conditions,True,50,10,106,96,0,refit,False
+695.1,Toxic erythema,False,9,15,15,0,0,unchanged,False
+695.2,Bullous dermatoses,True,12,3,23,20,0,refit,False
+695.21,Dermatitis herpetiformis,False,4,4,4,0,0,unchanged,False
+695.22,Pemphigus and pemphigoid,False,5,15,16,1,0,refit,False
+695.3,Rosacea,False,1,5,5,0,0,unchanged,False
+695.4,Lupus (localized and systemic),True,3,8,22,14,0,refit,False
+695.41,Cutaneous lupus erythematosus,False,1,4,4,0,0,unchanged,False
+695.42,Systemic lupus erythematosus,False,1,10,10,0,0,unchanged,False
+695.7,Prurigo and Lichen,False,7,18,19,1,0,refit,False
+695.8,Other specified erythematous conditions,True,5,10,10,1,1,refit,False
+695.81,Erythema nodosum,False,1,1,1,0,0,unchanged,False
+695.9,Unspecified erythematous condition,False,1,1,1,0,0,unchanged,False
+696,Psoriasis and related disorders,True,8,0,27,27,0,refit,False
+696.2,Parapsoriasis,False,1,10,10,0,0,unchanged,False
+696.3,Pityriasis,False,3,3,3,0,0,unchanged,False
+696.4,Psoriasis,True,3,1,14,13,0,refit,False
+696.41,Psoriasis vulgaris,False,1,6,6,0,0,unchanged,False
+696.42,Psoriatic arthropathy,False,1,7,7,0,0,unchanged,False
+697,Sarcoidosis,False,2,14,15,1,0,refit,False
+698,Pruritus and related conditions,False,5,9,9,0,0,unchanged,False
+700,Corns and callosities,False,1,1,1,0,0,unchanged,False
+701,Other hypertrophic and atrophic conditions of skin,True,12,26,73,47,0,refit,False
+701.1,"Keratoderma, acquired",False,1,7,7,0,0,unchanged,False
+701.2,Scar conditions and fibrosis of skin,False,1,1,1,0,0,unchanged,False
+701.3,Circumscribed scleroderma,False,1,4,4,0,0,unchanged,False
+701.4,Keloid scar,False,1,1,1,0,0,unchanged,False
+701.5,Abnormal granulation tissue,False,3,33,33,1,1,refit,False
+701.6,Acquired acanthosis nigricans,False,1,1,1,0,0,unchanged,False
+702,Degenerative skin conditions and other dermatoses,True,7,1,6,5,0,refit,False
+702.1,Actinic keratosis,False,1,1,1,0,0,unchanged,False
+702.2,Seborrheic keratosis,False,3,3,3,0,0,unchanged,False
+702.4,Degenerative skin disorders,False,1,1,1,0,0,unchanged,False
+703,"Diseases of nail, NOS",True,5,9,10,1,0,refit,False
+703.1,Ingrowing nail,False,1,1,1,0,0,unchanged,False
+704,Diseases of hair and hair follicles,True,13,4,39,35,0,refit,False
+704.1,Alopecia,True,5,17,22,5,0,refit,False
+704.11,Alopecia Areata,False,1,4,4,0,0,unchanged,False
+704.12,Telogen effluvium,False,1,1,1,0,0,unchanged,False
+704.2,Hirsutism,False,1,7,7,0,0,unchanged,False
+704.8,Other specified diseases of hair and hair follicles,False,2,6,6,0,0,unchanged,False
+705,Disorders of sweat glands,True,13,13,25,12,0,refit,False
+705.1,Dyshidrosis,False,1,1,1,0,0,unchanged,False
+705.3,Hidradenitis,False,1,1,1,0,0,unchanged,False
+705.8,Hyperhidrosis,False,4,9,9,0,0,unchanged,False
+706,Diseases of sebaceous glands,True,7,0,18,18,0,refit,False
+706.1,Acne,False,2,10,10,0,0,unchanged,False
+706.2,Sebaceous cyst,False,1,7,7,0,0,unchanged,False
+706.3,Seborrhea,False,1,0,0,0,0,unchanged,False
+706.8,Other specified diseases of sebaceous glands,False,1,1,1,0,0,unchanged,False
+707,Chronic ulcer of skin,True,28,1,632,631,0,refit,False
+707.1,Decubitus ulcer,False,17,191,208,17,0,refit,False
+707.2,Chronic ulcer of leg or foot,False,8,260,281,21,0,refit,False
+707.3,Chronic ulcer of unspecified site,False,2,142,142,0,0,unchanged,False
+709,Diffuse diseases of connective tissue,True,8,0,54,54,0,refit,False
+709.2,Sicca syndrome,False,1,14,14,0,0,unchanged,False
+709.3,Systemic sclerosis,False,2,9,9,0,0,unchanged,False
+709.4,Polymyositis,False,1,5,5,0,0,unchanged,False
+709.5,Dermatomyositis,False,1,18,19,1,0,refit,False
+709.6,Other specified diffuse diseases of connective tissue,False,1,5,5,0,0,unchanged,False
+709.7,Unspecified diffuse connective tissue disease,False,1,2,2,0,0,unchanged,False
+710,"Osteomyelitis, periostitis, and other infections involving bone",True,79,10,315,305,0,refit,False
+710.1,Osteomyelitis,True,34,1,273,272,0,refit,False
+710.11,Acute osteomyelitis,False,11,93,96,3,0,refit,False
+710.12,Chronic osteomyelitis,False,11,159,163,4,0,refit,False
+710.19,Unspecified osteomyelitis,False,11,14,13,0,1,refit,False
+710.2,Periostitis,False,11,0,0,0,0,unchanged,False
+710.3,Osteopathy resulting from poliomyelitis,False,11,32,32,0,0,unchanged,False
+711,Arthropathy associated with infections,True,118,100,264,164,0,refit,False
+711.1,Pyogenic arthritis,False,11,126,128,2,0,refit,False
+711.2,Reiter's disease,False,12,32,32,0,0,unchanged,False
+711.3,Behcet's syndrome,False,12,1,1,0,0,unchanged,False
+712,Infective connective tissue disorders,False,4,50,50,0,0,unchanged,False
+713,Arthropathy associated with other disorders classified elsewhere,True,10,129,163,34,0,refit,False
+713.5,Arthropathy associated with neurological disorders,False,1,36,33,0,3,refit,False
+714,Rheumatoid arthritis and other inflammatory polyarthropathies,True,14,36,612,576,0,refit,False
+714.1,Rheumatoid arthritis,False,4,403,411,8,0,refit,False
+714.2,Juvenile rheumatoid arthritis,False,5,164,165,1,0,refit,False
+715,Other inflammatory spondylopathies,True,8,42,80,38,0,refit,False
+715.1,Sacroiliitis NEC,False,1,1,1,0,0,unchanged,False
+715.2,Ankylosing spondylitis,False,1,31,22,0,9,refit,False
+715.3,Spinal enthesopathy,False,1,11,11,0,0,unchanged,False
+716,Other arthropathies,True,99,40,226,186,0,refit,False
+716.1,Unspecified polyarthropathy or polyarthritis,False,11,0,0,0,0,unchanged,False
+716.2,Unspecified monoarthritis,False,10,29,30,1,0,refit,False
+716.3,Kaschin-Beck disease,False,11,32,32,0,0,unchanged,False
+716.8,Palindromic rheumatism,False,11,64,64,0,0,unchanged,False
+716.9,Arthropathy NOS,False,23,72,67,0,5,refit,False
+717,Polymyalgia Rheumatica,False,2,1,1,0,0,unchanged,False
+720,Spinal stenosis,True,7,64,74,10,0,refit,False
+720.1,Spinal stenosis of lumbar region,False,2,10,10,0,0,unchanged,False
+721,Spondylosis and allied disorders,True,16,11,85,74,0,refit,False
+721.1,Spondylosis without myelopathy,False,5,28,32,4,0,refit,False
+721.2,Spondylosis with myelopathy,False,5,20,20,0,0,unchanged,False
+721.8,Other allied disorders of spine,False,3,23,22,0,1,refit,False
+722,Intervertebral disc disorders,True,31,0,98,98,0,refit,False
+722.1,Displacement of intervertebral disc,False,5,12,14,2,0,refit,False
+722.3,Schmorl's nodes,False,5,5,5,0,0,unchanged,False
+722.6,Degeneration of intervertebral disc,False,5,20,22,2,0,refit,False
+722.7,Intervertebral disc disorder with myelopathy,False,5,12,14,2,0,refit,False
+722.8,Postlaminectomy syndrome,False,5,1,1,0,0,unchanged,False
+722.9,Other and unspecified disc disorder,False,5,41,42,2,1,refit,False
+723,Other disorders of cervical region,True,6,7,5,1,3,refit,False
+723.1,Torticollis,False,1,1,1,0,0,unchanged,False
+724,Other and unspecified disorders of back,True,8,0,41,41,0,refit,False
+724.1,Disorders of sacrum,False,1,8,2,0,6,refit,False
+724.2,Disorders of coccyx,False,4,1,0,0,1,refit,False
+724.8,Other symptoms referable to back,False,1,9,19,10,0,refit,False
+724.9,Other unspecified back disorders,False,1,15,20,10,5,refit,False
+726,Peripheral enthesopathies and allied syndromes,True,35,50,175,125,0,refit,False
+726.1,Enthesopathy,False,18,101,101,0,0,unchanged,False
+726.2,Synoviopathy,False,2,5,5,0,0,unchanged,False
+726.3,Bursitis,False,6,16,17,1,0,refit,False
+726.4,Calcaneal spur; Exostosis NOS,False,2,7,7,0,0,unchanged,False
+727,"Other disorders of synovium, tendon, and bursa",True,39,257,684,427,0,refit,False
+727.1,Synovitis and tenosynovitis,False,9,143,145,2,0,refit,False
+727.2,Bursitis disorders,False,2,69,72,3,0,refit,False
+727.4,"Ganglion and cyst of synovium, tendon, and bursa",False,6,60,60,0,0,unchanged,False
+727.5,Rupture of synovium,False,4,42,42,0,0,unchanged,False
+727.6,"Rupture of tendon, nontraumatic",False,11,92,92,0,0,unchanged,False
+727.7,Contracture of tendon (sheath),False,1,5,5,0,0,unchanged,False
+727.8,Plica syndrome,False,1,4,4,0,0,unchanged,False
+728,"Disorders of muscle, ligament, and fascia",True,19,97,339,242,0,refit,False
+728.1,Muscular calcification and ossification,False,6,199,202,3,0,refit,False
+728.2,Laxity of ligament or hypermobility syndrome,False,2,32,32,0,0,unchanged,False
+728.7,Fasciitis,True,3,8,6,1,3,refit,False
+728.71,Contracture of palmar fascia [Dupuytren's disease],False,1,1,1,0,0,unchanged,False
+729,Other disorders of soft tissues,True,16,65,82,17,0,refit,False
+729.1,"Rheumatism, unspecified and fibrositis",False,1,1,1,0,0,unchanged,False
+729.3,Panniculitis,False,4,3,3,0,0,unchanged,False
+729.7,Nontraumatic compartment syndrome,False,5,11,11,0,0,unchanged,False
+731,Osteitis deformans and osteopathies associated with other disorders classified elsewhere,True,6,125,193,68,0,refit,False
+731.1,Osteitis deformans [Paget's disease of bone],False,2,65,66,1,0,refit,False
+732,Osteochondropathies,True,11,114,247,133,0,refit,False
+732.1,Juvenile osteochondrosis,False,6,100,101,1,0,refit,False
+732.7,Osteochondritis dissecans,False,1,32,32,0,0,unchanged,False
+733,Other disorders of bone and cartilage,True,24,336,6478,6152,10,refit,False
+733.2,Cyst of bone,False,5,127,127,0,0,unchanged,False
+733.4,Aseptic necrosis of bone,False,8,284,290,6,0,refit,False
+733.6,Costochondritis,False,1,1,0,0,1,refit,False
+733.8,Malunion and nonunion of fracture,False,3,5692,5694,2,0,refit,False
+733.9,Chondromalacia,False,1,32,0,0,32,refit,False
+735,Acquired foot deformities,True,21,25,63,38,0,refit,False
+735.1,Flat foot,False,2,4,4,0,0,unchanged,False
+735.2,Acquired toe deformities,True,7,13,22,9,0,refit,False
+735.21,Hammer toe (acquired),False,2,4,4,0,0,unchanged,False
+735.22,Claw toe (acquired),False,1,1,1,0,0,unchanged,False
+735.23,Hallux rigidus,False,1,4,4,0,0,unchanged,False
+735.3,Hallux valgus (Bunion),False,2,11,17,6,0,refit,False
+736,Other acquired deformities of limbs,True,31,62,150,88,0,refit,False
+736.1,Acquired deformities of forearm,False,10,32,32,0,0,unchanged,False
+736.2,Acquired deformities of finger,False,6,21,21,0,0,unchanged,False
+736.3,Acquired deformities of hip,False,5,14,14,0,0,unchanged,False
+736.4,Genu valgum or varum (acquired),False,3,8,8,0,0,unchanged,False
+736.5,Acquired deformities of knee,False,2,5,5,0,0,unchanged,False
+736.6,Unequal leg length (acquired),False,1,10,10,0,0,unchanged,False
+737,Curvature of spine,True,27,16,116,108,8,refit,False
+737.1,Kyphosis (acquired),False,7,27,31,4,0,refit,False
+737.2,Lordosis (acquired),False,6,11,11,0,0,unchanged,False
+737.3,Kyphoscoliosis and scoliosis,False,8,58,66,8,0,refit,False
+738,Other acquired musculoskeletal deformity,True,15,22,45,23,0,refit,False
+738.4,Acquired spondylolisthesis,False,1,20,21,1,0,refit,False
+739,Contracture of joint,False,11,36,36,0,0,unchanged,False
+740,Osteoarthrosis,True,53,0,126,126,0,refit,False
+740.1,Osteoarthritis; localized,True,30,3,116,113,0,refit,False
+740.11,"Osteoarthrosis, localized, primary",False,10,37,38,1,0,refit,False
+740.12,"Osteoarthrosis, localized, secondary",False,10,73,75,2,0,refit,False
+740.2,"Osteoarthrosis, generalized",False,4,6,6,0,0,unchanged,False
+740.3,"Osteoarthrosis involving more than one site, but not specified as generalized",False,3,3,3,0,0,unchanged,False
+740.9,Osteoarthrosis NOS,False,10,4,4,0,0,unchanged,False
+741,Symptoms and disorders of the joints,True,96,74,247,176,3,refit,False
+741.1,Ankylosis of joint,False,11,34,34,0,0,unchanged,False
+741.2,Stiffness of joint,False,11,33,34,1,0,refit,False
+741.3,Difficulty in walking,False,7,1,1,0,0,unchanged,False
+741.4,Joint effusions,False,11,34,34,0,0,unchanged,False
+741.5,Hemarthrosis,False,11,34,34,0,0,unchanged,False
+741.6,Villonodular synovitis,False,11,32,32,0,0,unchanged,False
+742,"Derangement of joint, non-traumatic",True,79,1,276,275,0,refit,False
+742.1,Loose body in joint,False,10,30,30,0,0,unchanged,False
+742.2,"Pathological, developmental or recurrent dislocation",False,33,91,92,1,0,refit,False
+742.8,Articular cartilage disorder,False,10,30,30,1,1,refit,False
+742.9,Other derangement of joint,False,23,103,123,20,0,refit,False
+743,"Osteoporosis, osteopenia and pathological fracture",True,35,0,1577,1577,0,refit,False
+743.1,Osteoporosis,True,6,0,4,4,0,refit,False
+743.11,Osteoporosis NOS,False,1,1,4,3,0,refit,False
+743.12,Senile osteoporosis,False,1,0,0,0,0,unchanged,False
+743.13,Other specified osteoporosis,False,3,2,0,0,2,refit,False
+743.2,Pathologic fracture,True,20,615,1250,714,79,refit,False
+743.21,Pathologic fracture of vertebrae,False,2,70,46,10,34,refit,False
+743.22,Pathologic fracture of femur,False,4,81,2,0,79,refit,False
+743.4,Stress fracture,False,7,92,321,229,0,refit,False
+743.9,Osteopenia or other disorder of bone and cartilage,False,1,3,2,0,1,refit,False
+745,Pain in joint,False,11,29,32,3,0,refit,False
+747,Cardiac and circulatory congenital anomalies,True,75,12,121,109,0,refit,False
+747.1,Cardiac congenital anomalies,True,58,17,95,78,0,refit,False
+747.11,Cardiac shunt/ heart septal defect,False,19,29,30,1,0,refit,False
+747.12,Valvular heart disease/ heart chambers,False,14,18,16,1,3,refit,False
+747.13,Congenital anomalies of great vessels,False,15,29,34,5,0,refit,False
+747.2,Congenital anomalies of peripheral vascular system,False,8,14,14,0,0,unchanged,False
+748,"Anomalies of respiratory system, congenital",False,12,29,30,1,0,refit,False
+749,Congenital anomalies of face and neck,True,66,53,98,45,0,refit,False
+749.1,Cleft palate,False,20,19,19,0,0,unchanged,False
+749.2,Congenital anomalies of skull and face bones,False,1,24,25,1,0,refit,False
+750,Digestive congenital anomalies,True,42,5,72,67,0,refit,False
+750.1,Upper gastrointestinal congenital anomalies,True,25,5,25,20,0,refit,False
+750.11,Esophageal atresia/tracheoesophageal fistula,False,1,5,5,0,0,unchanged,False
+750.13,Congenital anomalies of mouth/tongue,False,17,8,8,0,0,unchanged,False
+750.14,Congenital anomalies of esophagus,False,1,5,5,0,0,unchanged,False
+750.15,Congenital anomalies of stomach,False,2,3,3,0,0,unchanged,False
+750.2,Lower gastrointestinal congenital anomalies,True,13,1,41,40,0,refit,False
+750.21,Congenital anomalies of intestine,False,6,23,24,1,0,refit,False
+750.22,"Congenital anomaly of gallbladder, bile ducts, liver, pancreas",False,6,16,16,0,0,unchanged,False
+750.5,Congenital hypertrophic pyloric stenosis,False,1,2,1,0,1,refit,False
+751,Genitourinary congenital anomalies,True,67,1,189,188,0,refit,False
+751.1,Congenital anomalies of genital organs,True,40,18,114,96,0,refit,False
+751.11,Congenital anomalies of female genital organs,False,24,50,58,8,0,refit,False
+751.12,Congenital anomalies of male genital organs,False,11,35,38,3,0,refit,False
+751.2,Congenital anomalies of urinary system,True,18,32,63,31,0,refit,False
+751.21,Cystic kidney disease,False,10,14,14,0,0,unchanged,False
+751.22,Other specified congenital anomalies of kidney,False,2,14,15,1,0,refit,False
+751.3,Obstructive genitourinary defect,False,6,11,11,0,0,unchanged,False
+752,Nervous system congenital anomalies,True,29,3,55,52,0,refit,False
+752.1,Neural tube defects,True,17,12,28,16,0,refit,False
+752.11,Spina bifida,False,11,16,16,0,0,unchanged,False
+752.2,Other specified congenital anomalies of nervous system,False,9,23,24,1,0,refit,False
+753,Congenital anomalies of the eye,True,45,16,35,19,0,refit,False
+753.1,Congenital cataract and lens anomalies,False,10,8,8,0,0,unchanged,False
+753.2,Congenital anomalies of posterior segment of eye,False,10,7,7,0,0,unchanged,False
+754,Congenital musculoskeletal deformities of spine,True,10,11,12,1,0,refit,False
+754.1,"Lumbosacral spondylolysis, congenital",False,1,0,0,0,0,unchanged,False
+754.2,"Spondylolisthesis, congenital",False,1,1,1,0,0,unchanged,False
+755,Congenital anomalies of limbs,True,84,2,215,213,0,refit,False
+755.1,Congenital deformities of feet,False,16,46,46,0,0,unchanged,False
+755.3,Congenital anomaly of fingers/toes,False,16,34,34,0,0,unchanged,False
+755.4,"Congenital anomalies of upper limb, including shoulder girdle",False,19,52,53,1,0,refit,False
+755.6,"Other congenital anomalies of lower limb, including pelvic girdle",True,30,61,81,20,0,refit,False
+755.61,Congenital hip dysplasia and deformity,False,9,19,19,0,0,unchanged,False
+756,Other congenital musculoskeletal anomalies,True,31,21,66,45,0,refit,False
+756.1,Congenital anomalies of abdominal wall; diaphragm,False,7,8,8,0,0,unchanged,False
+756.2,Pectus and other congenital anomalies of ribs/sternum,True,3,5,7,2,0,refit,False
+756.21,Pectus excavatum,False,1,1,1,0,0,unchanged,False
+756.22,Pectus carinatum,False,1,1,1,0,0,unchanged,False
+756.3,"Congenital anomalies of muscle, tendon, fascia, and connective tissue",False,5,8,8,0,0,unchanged,False
+756.5,Congenital osteodystrophies,False,9,12,23,11,0,refit,False
+757,Congenital anomalies of the integument,False,6,10,11,1,0,refit,False
+758,Chromosomal anomalies and genetic disorders,True,20,10,97,87,0,refit,False
+758.1,Chromosomal anomalies,False,17,80,86,6,0,refit,False
+759,Other and unspecified congenital anomalies,True,15,35,39,4,0,refit,False
+759.1,"Anomalies of endocrine glands, congenital",False,2,2,2,0,0,unchanged,False
+760,Back pain,False,4,8,8,0,0,unchanged,False
+761,Cervicalgia,False,1,1,1,0,0,unchanged,False
+763,"Thoracic or lumbosacral neuritis or radiculitis, unspecified",False,1,8,9,1,0,refit,False
+764,Sciatica,False,1,8,8,0,0,unchanged,False
+765,Cervical radiculitis,False,1,11,12,1,0,refit,False
+766,"Neuralgia, neuritis, and radiculitis NOS",False,1,4,4,0,0,unchanged,False
+767,Cervicocranial/Cervicobrachial syndrome,False,2,2,0,0,2,refit,False
+769,Nonallopathic lesions NEC,False,11,11,11,0,0,unchanged,False
+770,Myalgia and myositis unspecified,False,1,39,40,1,0,refit,False
+771,Musculoskeletal symptoms referable to limbs,True,4,3,4,1,0,refit,False
+771.1,Swelling of limb,False,1,1,1,0,0,unchanged,False
+771.2,Cramp of limb,False,1,0,0,0,0,unchanged,False
+772,Symptoms of the muscles,True,7,66,142,76,0,refit,False
+772.1,Muscular wasting and disuse atrophy,False,1,35,36,1,0,refit,False
+772.2,Spasm of muscle,False,1,34,34,0,0,unchanged,False
+772.3,Muscle weakness,False,1,1,1,0,0,unchanged,False
+772.4,Rhabdomyolysis,False,1,1,1,0,0,unchanged,False
+772.6,Facial weakness,False,1,1,1,0,0,unchanged,False
+773,Pain in limb,False,2,41,38,0,3,refit,False
+780,Hypothermia/Chills,False,3,4,6,2,0,refit,True
+781,Symptoms involving nervous and musculoskeletal systems,True,10,7,59,52,0,refit,False
+781.1,Loss of height,False,1,1,1,0,0,unchanged,False
+781.2,Abnormal posture,False,1,1,1,0,0,unchanged,False
+782,Symptoms involving skin and other integumentary tissue,True,6,0,6,6,0,refit,False
+782.3,Edema,False,2,3,4,1,0,refit,False
+782.6,Pallor and flushing,False,3,2,2,0,0,unchanged,False
+783,Fever of unknown origin,True,5,5,4,1,2,refit,False
+783.1,Postprocedural fever,False,1,1,1,0,0,unchanged,False
+785,Abdominal pain,False,20,46,46,0,0,unchanged,False
+788,Syncope and collapse,False,1,1,1,0,0,unchanged,False
+789,Nausea and vomiting,True,6,9,9,0,0,unchanged,False
+789.1,Persistent vomiting,False,1,0,0,0,0,unchanged,False
+790,Nonspecific findings on examination of blood,True,7,14,27,13,0,refit,False
+790.1,Elevated sedimentation rate,False,1,1,1,0,0,unchanged,False
+790.6,Other abnormal blood chemistry,False,1,9,9,0,0,unchanged,False
+790.8,Elevated C-reactive protein (CRP),False,1,1,1,0,0,unchanged,False
+790.9,Abnormal arterial blood gases,False,1,1,1,0,0,unchanged,False
+791,Gangrene,False,1,37,32,0,5,refit,False
+792,Abnormal Papanicolaou smear of cervix and cervical HPV,True,18,7,15,8,0,refit,False
+792.1,Papanicolaou smear of cervix or vagina with atypical squamous cells,False,8,8,8,0,0,unchanged,False
+793,Nonspecific abnormal findings on radiological and other examination of musculoskeletal system,True,1,2,9,7,0,refit,False
+793.2,"Nonspecific abnormal findings on radiological and other examination of other intrathoracic organs (echocardiogram, etc)",False,1,7,7,0,0,unchanged,False
+794,"Abnormal results of other function studies (bladder, pancreas, placenta, spleen, etc)",False,1,2,2,0,0,unchanged,False
+795,"Other and nonspecific abnormal cytological, histological and immunological findings",True,5,3,7,4,0,refit,False
+795.8,Abnormal tumor markers,True,3,4,4,2,2,refit,False
+795.81,Elevated carcinoembryonic antigen [CEA],False,1,1,1,0,0,unchanged,False
+795.82,Elevated cancer antigen 125 [CA 125],False,1,1,1,0,0,unchanged,False
+796,Elevated prostate specific antigen [PSA],False,1,3,3,0,0,unchanged,False
+797,Shock,True,4,3,4,1,0,refit,False
+797.1,Cardiogenic shock,False,1,1,1,0,0,unchanged,False
+798,Malaise and fatigue,True,3,6,10,4,0,refit,False
+798.1,Chronic fatigue syndrome,False,1,5,5,0,0,unchanged,False
+799,Debility unspecified,False,1,0,0,0,0,unchanged,False
+800,Fracture of lower limb,True,81,3125,6443,4262,944,refit,False
+800.1,Fracture of neck of femur,False,24,891,688,278,481,refit,False
+800.2,Fracture of unspecified part of femur,False,21,400,2172,1781,9,refit,False
+800.3,Fracture of tibia and fibula,False,25,512,2453,1976,35,refit,True
+800.4,Fracture of patella,False,4,211,517,400,94,refit,True
+801,Fracture of ankle and foot,True,32,579,2289,1710,0,refit,True
+801.1,Fracture of foot,False,11,212,453,453,212,refit,True
+802,Fracture of pelvis,False,19,266,669,403,0,refit,True
+803,Fracture of upper limb,True,123,2972,5342,3275,905,refit,False
+803.1,Fracture of humerus,False,33,469,1416,947,0,refit,True
+803.2,Fracture of radius and ulna,True,55,777,3381,2616,12,refit,True
+803.21,Colles' fracture,False,2,12,0,0,12,refit,True
+803.3,Fracture of clavicle or scapula,False,30,176,493,320,3,refit,True
+804,Fracture of hand or wrist,False,52,800,2229,1429,0,refit,True
+805,Fracture of vertebral column without mention of spinal cord injury,False,92,1077,1243,293,127,refit,False
+807,Fracture of ribs,False,23,22,51,30,1,refit,True
+809,Fracture of unspecified bones,False,22,332,30,4,306,refit,False
+816,Cerebral laceration and contusion,False,91,105,220,115,0,refit,True
+817,Concussion,False,10,36,63,27,0,refit,True
+818,Intracranial hemorrhage (injury),True,74,76,267,191,0,refit,True
+818.1,Subdural hemorrhage (injury),False,18,21,0,0,21,refit,True
+818.2,Subarachnoid hemorrhage (injury),False,18,21,0,0,21,refit,True
+819,Skull and face fracture and other intercranial injury,False,417,681,886,355,150,refit,True
+823,Torus fracture,False,4,24,0,0,24,refit,True
+830,Dislocation,False,159,1663,2316,723,70,refit,False
+835,Internal derangement of knee,False,22,166,160,3,9,refit,False
+836,Traumatic arthropathy,False,11,32,32,0,0,unchanged,False
+840,Sprains and strains,True,55,644,2061,1417,0,refit,True
+840.1,Muscle/tendon sprain,False,3,6,0,0,6,refit,True
+840.2,Rotator cuff (capsule) sprain,False,1,6,0,0,6,refit,True
+840.3,Joint/ligament sprain,False,22,195,910,716,1,refit,True
+841,Sprains and strains of back and neck,False,14,22,0,0,22,refit,True
+842,Other sprains and strains,False,14,537,2,0,535,refit,True
+850,Hemorrhage or hematoma complicating a procedure,False,5,121,123,24,22,refit,False
+851,Complications of transplants and reattached limbs,False,16,35,120,85,0,refit,True
+853,Complication of colostomy or enterostomy,False,3,8,8,0,0,unchanged,False
+854,"Complications of cardiac/vascular device, implant, and graft",False,7,153,424,271,0,refit,True
+855,"Complication of nervous system device, implant, and graft",False,2,60,0,0,60,refit,True
+856,Vascular complications of surgery and medical procedures,False,7,16,4,0,12,refit,True
+857,"Mechanical complication of unspecified genitourinary device, implant, and graft",False,5,115,354,239,0,refit,True
+858,Complication of internal orthopedic device,False,12,234,590,356,0,refit,False
+859,Complication due to other implant and internal device,False,11,171,380,242,33,refit,True
+860,Bone marrow or stem cell transplant,False,4,9,9,1,1,refit,False
+870,Open wounds of head; neck; and trunk,True,129,804,1794,1071,81,refit,True
+870.1,Open wound or laceration of eye or eyelid,False,14,70,131,71,10,refit,True
+870.2,Open wound of ear,False,23,77,79,42,40,refit,True
+870.3,Other open wound of head and face,False,14,65,159,94,0,refit,True
+870.4,Open wound of nose and sinus,False,10,12,25,13,0,refit,True
+870.5,Open wound of lip and mouth,False,16,25,55,30,0,refit,True
+870.6,Open wound of neck,False,15,91,181,92,2,refit,True
+870.8,Open wound of genital organs,False,10,75,130,68,13,refit,True
+871,Open wounds of extremities,True,66,1229,1954,1130,405,refit,True
+871.1,Open wound of hand except finger(s),False,4,126,79,43,90,refit,True
+871.2,Open wound of finger(s),False,4,311,652,341,0,refit,True
+871.3,Open wound of foot except toe(s) alone,False,4,37,79,42,0,refit,True
+871.4,Open wound of toe(s),False,4,144,350,206,0,refit,True
+872,Traumatic amputation,False,33,522,869,347,0,refit,True
+873,Broken tooth,False,2,5,6,4,3,refit,True
+874,Complication of amputation stump,False,5,22,34,12,0,refit,True
+875,Non-healing surgical wound,False,1,0,0,0,0,unchanged,False
+876,Posttraumatic wound infection not elsewhere classified,False,1,0,0,0,0,unchanged,False
+905,Late effects of musculoskeletal and connective tissue injuries,False,1,0,0,0,0,unchanged,False
+906,Late effects of injuries to skin and subcutaneous tissues,False,1,0,0,0,0,unchanged,False
+907,Injuries to the nervous system,False,63,631,689,215,157,refit,True
+908,Late effects of other injuries,False,1,0,0,0,0,unchanged,False
+909,Late effects of external causes,False,1,0,0,0,0,unchanged,False
+910,"Superficial injury, infected",False,27,0,0,0,0,unchanged,False
+911,Blister,False,18,174,379,205,0,refit,True
+912,Insect bite,False,18,174,440,266,0,refit,True
+913,Toxic effect of venom,False,1,304,656,352,0,refit,True
+915,Superficial injury without mention of infection,False,43,1588,2104,717,201,refit,True
+916,Contusion,False,50,384,528,153,9,refit,True
+930,Allergic reaction to food,False,30,124,103,36,57,refit,False
+931,Contact dermatitis and other eczema due to plants [except food],False,1,3,3,0,0,unchanged,False
+938,Dermatitis due to solar radiation,True,11,10,25,15,0,refit,False
+938.1,Acute dermatitis due to solar radiation,False,4,9,9,0,0,unchanged,False
+938.2,Chronic dermatitis due to solar radiation,False,3,5,5,0,0,unchanged,False
+939,Atopic/contact dermatitis due to other or unspecified,True,20,53,63,10,0,refit,False
+939.1,Contact and allergic dermatitis of eyelid,False,1,8,8,0,0,unchanged,False
+941,Adverse reaction to serum or vaccine,False,45,89,77,6,18,refit,False
+942,Infusion and transfusion reaction,False,30,53,4,0,49,refit,True
+946,Anaphylactic shock NOS,False,2,6,4,2,4,refit,True
+947,Urticaria,False,9,10,18,8,0,refit,False
+949,"Allergies, other",True,8,11,32,21,0,refit,False
+949.1,Diaper or napkin rash,False,1,1,1,0,0,unchanged,False
+952,Spinal cord injury without evidence of spinal bone injury,False,28,212,515,303,0,refit,True
+957,Injury to other and unspecified nerves,False,1,22,0,0,22,refit,True
+958,Certain early complications of trauma or procedure,True,20,32,94,66,4,refit,True
+958.1,Postoperative shock,False,5,9,18,9,0,refit,True
+958.2,Traumatic and surgical subcutaneous emphysema,False,2,4,4,2,2,refit,True
+960,Poisoning by antibiotics,True,26,68,240,172,0,refit,False
+960.1,Adverse effects of antibacterials (not penicillins),False,8,42,40,30,32,refit,False
+960.2,Allergy/adverse effect of penicillin,False,4,13,5,3,11,refit,True
+960.3,Poisoning by antifungal antibiotics,False,2,11,0,0,11,refit,True
+961,Poisoning by other anti-infectives,True,23,71,143,74,2,refit,False
+961.1,Poisoning/allergy of sulfonamides,False,3,12,21,9,0,refit,True
+962,Poisoning by hormones and synthetic substitutes,True,25,27,267,240,0,refit,False
+962.1,Adrenal cortical steroids causing adverse effects in therapeutic use,False,2,20,5,0,15,refit,True
+962.2,Insulins and antidiabetic agents causing adverse effects in therapeutic use,False,4,18,0,0,18,refit,True
+962.3,Hormones and synthetic substitutes causing adverse effects in therapeutic use,False,16,106,34,17,89,refit,True
+963,Poisoning by primarily systemic agents,True,23,62,193,146,15,refit,False
+963.1,Antineoplastic and immunosuppressive drugs causing adverse effects,False,5,15,13,10,12,refit,True
+964,Poisoning by agents primarily affecting blood constituents,True,23,89,90,59,58,refit,False
+964.1,Anticoagulants causing adverse effects,False,5,35,13,5,27,refit,True
+965,"Poisoning by analgesics, antipyretics, and antirheumatics",True,37,77,206,151,22,refit,True
+965.1,Opiates and related narcotics causing adverse effects in therapeutic use,False,9,72,57,35,50,refit,False
+965.2,Antirheumatics causing adverse effects in therapeutic use,False,4,13,0,0,13,refit,True
+965.3,Salicylates causing adverse effects in therapeutic use,False,3,26,4,1,23,refit,True
+966,Poisoning by anticonvulsants and anti-Parkinsonism drugs,False,14,66,144,95,17,refit,True
+967,Adverse effects of sedatives or other central nervous system depressants and anesthetics,False,62,112,143,75,44,refit,False
+969,Poisoning by psychotropic agents,False,54,291,580,372,83,refit,True
+971,Poisoning by drugs primarily affecting the autonomic nervous system,False,18,121,179,97,39,refit,True
+972,Poisoning by agents primarily affecting the cardiovascular system,True,23,82,191,133,24,refit,True
+972.1,Cardiac rhythm regulators causing adverse effects in therapeutic use,False,4,25,0,0,25,refit,True
+972.2,Antilipemic and antiarteriosclerotic drugs causing adverse effects in therapeutic use,False,2,11,0,0,11,refit,True
+972.6,Antihypertensive agents causing adverse effects,False,2,22,12,6,16,refit,True
+973,Poisoning by agents primarily affecting the gastrointestinal system,False,21,110,161,81,30,refit,True
+974,"Poisoning by water, mineral, and uric acid metabolism drugs",False,19,44,24,0,20,refit,True
+975,Poisoning by agents primarily acting on the smooth and skeletal muscles and respiratory system,False,21,121,164,84,41,refit,True
+976,"Poisoning by agents primarily affecting skin & mucous membrane, ophthalmological, otorhinolaryngological, & dental drugs",False,25,113,160,80,33,refit,True
+977,Personal history of allergy to medicinal agents,False,3,3,0,0,3,refit,False
+979,Adverse drug events and drug allergies,False,25,1286,563,148,871,refit,False
+980,Encounter for long-term (current) use of antibiotics,False,1,1,0,0,1,refit,False
+981,Toxic effect of (non-ethyl) alcohol and petroleum and other solvents,False,35,216,360,180,36,refit,True
+983,"Toxic effect of corrosive aromatics, acids, and caustic alkalis",False,14,60,110,58,8,refit,True
+984,Toxic effect of lead and its compounds (including fumes),False,7,65,98,33,0,refit,False
+985,Toxic effect of other metals,False,11,121,165,56,12,refit,True
+986,Toxic effect of carbon monoxide,False,7,41,88,47,0,refit,True
+987,"Toxic effect of other gases, fumes, or vapors",False,11,128,233,115,10,refit,True
+988,Toxic effect of noxious substances eaten as food,False,6,53,195,150,8,refit,True
+989,"Toxic effect of other substances, chiefly nonmedicinal as to source",False,16,799,535,159,423,refit,True
+990,Effects radiation NOS,False,11,16,18,2,0,refit,True
+994,Sepsis and SIRS,True,7,0,21,21,0,refit,False
+994.1,Systemic inflammatory response syndrome (SIRS),False,3,2,3,1,0,refit,False
+994.2,Sepsis,True,3,18,18,0,0,unchanged,False
+994.21,Septic shock,False,1,1,1,0,0,unchanged,False
+996,Complications peculiar to certain specified procedures,False,3,0,0,0,0,unchanged,False
