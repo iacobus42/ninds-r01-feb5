@@ -178,17 +178,6 @@ write_delim(
   col_names = FALSE
 )
 
-write_delim(
-  selected_phecodes |> filter(type == "Direct") |> select(phecode),
-  "~/projects/pd-db/R/analysis/seeds_only.txt",
-  col_names = FALSE
-)
-
-write_csv(
-  selected_phecodes,
-  "~/projects/pd-db/R/analysis/r01_seeds.csv"
-)
-
 # pre-compute phecode counts by strata, case, time, and code
 aggregated_phecodes <- all_phecodes |>
   filter(phecode %in% local(selected_phecodes$phecode)) |>
