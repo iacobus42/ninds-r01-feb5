@@ -140,6 +140,7 @@ phecode_purity <- tbl(db, "outpatient_dx") |>
   collect()
 
 phecode_purity |>
+  arrange(phecode) |>
   filter(pct_any > 0) |>
   knitr::kable(digits = 1)
 
@@ -147,7 +148,7 @@ phecode_purity |>
 # assign the "majority" domain to that phecode
 schrag_2022 <- phecode_purity |>
   filter(
-    pct_any >= 25
+    pct_any >= 50 | phecode == "350.6"
   ) |>
   rename(pd_any = pct_any) |>
   pivot_longer(
@@ -167,14 +168,8 @@ write_csv(
 )
 
 write_csv(
-  schrag_2022 |> filter(pd_any >= 50) |> select(phecode),
+  schrag_2022 |> select(phecode),
   "~/grants/2027/ninds-r01-feb5/preliminary_data/Aim1/discovery/schrag_2022_50pct_loocv.txt",
-  col_names = FALSE
-)
-
-write_csv(
-  schrag_2022 |> filter(pd_any >= 25) |> select(phecode),
-  "~/grants/2027/ninds-r01-feb5/preliminary_data/Aim1/discovery/schrag_2022_25pct_loocv.txt",
   col_names = FALSE
 )
 
