@@ -32,22 +32,28 @@ fit_paths <- glue::glue(
 )
 
 # Construct List of Target, Tide Phecodes
-seeds <- read_csv(seed_path)
+seeds <- read_csv(
+  seed_path,
+  col_types = cols(
+    phecode = col_character(),
+    pd_any = col_number(),
+    domain = col_character()
+  ))
 
 args <- commandArgs(trailingOnly = TRUE)
 loocv_phecode <- args[[1]]
-seeds_in <- seeds$phecode[seeds$type == "Direct" & seeds$phecode != loocv_phecode]
-# only need to check Not Associated here since only seeds are inputs
-tide_phecodes <- seeds$phecode[seeds$type == "Not associated"]
-
-if (file.exists(glue::glue("{fit_paths}/{loocv_phecode}.rds"))) {
-  q()
-}
+seeds_in <- seeds |> 
+  filter(phecode != loocv_phecode) |>
+  pull(phecode)
+seeds_domain <- seeds |>
+  filter(domain == domain[phecode == loocv_phecode]) |>
+  filter(phecode != loocv_phecode) |>
+  pull(phecode)
 
 # Assemble Model Data
 db <- connect_to_duckdb(db_path)
 
-target <- tbl(db, "aggregated_phecodes") |>
+overall <- tbl(db, "aggregated_phecodes") |>
   filter(phecode %in% seeds_in) |>
   group_by(
     strata, case, relative_time_period
@@ -61,8 +67,22 @@ target <- tbl(db, "aggregated_phecodes") |>
     join_by("strata", "case", "relative_time_period" == "time_period")
   )
 
+domain <- tbl(db, "aggregated_phecodes") |>
+  filter(phecode %in% seeds_domain) |>
+  group_by(
+    strata, case, relative_time_period
+  ) |>
+  summarize(
+    n_events = sum(n_events),
+    .groups = "drop"
+  ) |>
+  right_join(
+    tbl(db, "pop_at_risk"),
+    join_by("strata", "case", "relative_time_period" == "time_period")
+  )
+
 tide <- tbl(db, "aggregated_phecodes") |>
-  filter(phecode %in% tide_phecodes) |>
+  filter(!(phecode %in% local(seeds$phecode))) |>
   group_by(strata, case, relative_time_period) |>
   summarize(
     n_events = sum(n_events),
@@ -73,8 +93,19 @@ tide <- tbl(db, "aggregated_phecodes") |>
     join_by("strata", "case", "relative_time_period" == "time_period")
   ) 
 
-outcomes <- union_all(
-  target |>
+overall_outcomes <- union_all(
+  overall |>
+    mutate(
+      code_type = "target"
+    ),
+  tide |>
+    mutate(
+      code_type = "tide"
+    )
+)
+
+domain_outcomes <- union_all(
+  domain |>
     mutate(
       code_type = "target"
     ),
@@ -97,7 +128,19 @@ demographics <- tbl(db, "cohort") |>
   select(strata, age, female) |>
   distinct()
 
-model_data <- outcomes |>
+overall_model_data <- overall_outcomes |>
+  inner_join(demographics, "strata") |>
+  mutate(age_at_t = floor(age + relative_time_period / 2)) |>
+  select(strata, case, relative_time_period, code_type, n_events, days_at_risk, age_at_t, female) |>
+  collect() |>
+  mutate(
+    n_events = replace_na(n_events, 0)
+  ) |>
+  mutate(
+    interaction_term = code_type == "target" & case == TRUE
+  )
+
+domain_model_data <- domain_outcomes |>
   inner_join(demographics, "strata") |>
   mutate(age_at_t = floor(age + relative_time_period / 2)) |>
   select(strata, case, relative_time_period, code_type, n_events, days_at_risk, age_at_t, female) |>
@@ -112,19 +155,49 @@ model_data <- outcomes |>
 DBI::dbDisconnect(db)
 
 # Fit and Save Model
-model <- feglm(
+overall_model <- feglm(
   n_events ~ 
     i(relative_time_period, case, -20) + 
     i(relative_time_period, interaction_term, -20) | 
     code_type^case + code_type^relative_time_period + code_type^age_at_t + code_type^female,
-  data = model_data |> filter(relative_time_period >= -30),
+  data = overall_model_data |> filter(relative_time_period >= -30),
   family = quasipoisson(),
   offset = ~ log(days_at_risk),
   vcov = ~ strata,
   lean = TRUE
 )
 
+domain_model <- feglm(
+  n_events ~ 
+    i(relative_time_period, case, -20) + 
+    i(relative_time_period, interaction_term, -20) | 
+    code_type^case + code_type^relative_time_period + code_type^age_at_t + code_type^female,
+  data = domain_model_data |> filter(relative_time_period >= -30),
+  family = quasipoisson(),
+  offset = ~ log(days_at_risk),
+  vcov = ~ strata,
+  lean = TRUE
+)
+
+domain <- seeds$domain[seeds$phecode == loocv_phecode] 
+
+results <- bind_rows(
+  broom::tidy(overall_model) |>
+    mutate(
+      series = "pooled"
+    ),
+  broom::tidy(domain_model) |>
+    mutate(
+      series = "domain"
+    )
+) |>
+  mutate(
+    loocv = loocv_phecode,
+    domain = domain
+  ) |>
+  select(loocv, domain, series, term, estimate, std.error)
+
 write_rds(
-  broom::tidy(model),
+  results,
   glue::glue("{fit_paths}/{loocv_phecode}.rds")
 )
