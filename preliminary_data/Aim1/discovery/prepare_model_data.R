@@ -172,57 +172,26 @@ with_1000_people <- all_phecodes |>
 selected_phecodes <- populated |>
   inner_join(with_1000_people, "phecode")
 
-seeds <- readxl::read_xlsx(seed_path) |>
-  select(
-    phecode, type = `Direct/Indirect/Not Associated`
-  ) |>
-  mutate(
-    phecode_numeric = as.numeric(phecode)
-  )
-
-# need the delta update from Lee and Johnson for the 102 selected here but
-# not in their first lists
-selected_phecodes |>
-  mutate(phecode = as.numeric(phecode)) |>
-  anti_join(seeds, by = "phecode")
-
-seeds |>
-  anti_join(
-    selected_phecodes |>
-      mutate(phecode = as.numeric(phecode)),
-    "phecode"
-  )
-
-# export seeds with the corrected "style"
-phecodes_for_analysis <- seeds |>
-  rename(phecode_num = phecode) |>
-  inner_join(
-    selected_phecodes |> 
-      mutate(phecode_num = as.numeric(phecode)), 
-    by = "phecode_num"
-  ) |>
-  select(phecode, type)
-
 write_delim(
-  phecodes_for_analysis |> select(phecode),
+  selected_phecodes |> select(phecode),
   "~/projects/pd-db/R/analysis/phecodes_for_analysis.txt",
   col_names = FALSE
 )
 
 write_delim(
-  phecodes_for_analysis |> filter(type == "Direct") |> select(phecode),
+  selected_phecodes |> filter(type == "Direct") |> select(phecode),
   "~/projects/pd-db/R/analysis/seeds_only.txt",
   col_names = FALSE
 )
 
 write_csv(
-  phecodes_for_analysis,
+  selected_phecodes,
   "~/projects/pd-db/R/analysis/r01_seeds.csv"
 )
 
 # pre-compute phecode counts by strata, case, time, and code
 aggregated_phecodes <- all_phecodes |>
-  filter(phecode %in% local(phecodes_for_analysis$phecode)) |>
+  filter(phecode %in% local(selected_phecodes$phecode)) |>
   group_by(strata, case, relative_time_period, phecode) |>
   summarize(
     n_events = as.numeric(n()),
