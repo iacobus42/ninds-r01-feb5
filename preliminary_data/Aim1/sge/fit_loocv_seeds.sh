@@ -23,13 +23,13 @@
 /bin/echo Starting on: `date`
 
 # submit the job with:
-# qsub -t 1-$(wc -l < ~/projects/pd-db/R/analysis/phecodes_for_analysis.txt) fit_loocv_seeds.sh
+# qsub -t 1-$(wc -l < ~/grants/2027/ninds-r01-feb5/preliminary_data/Aim1/discovery/schrag_2022_50pct_loocv.txt) fit_loocv_seeds.sh
 
 # set up open mp to allow fixest to use >1 core
 export OMP_NUM_THREADS=$NSLOTS
 export OPENBLAS_NUM_THREADS=1
 
-read phecode < <(sed -n "${SGE_TASK_ID}p" ~/projects/pd-db/R/analysis/seeds_only.txt)
+read phecode < <(sed -n "${SGE_TASK_ID}p" ~/grants/2027/ninds-r01-feb5/preliminary_data/Aim1/discovery/schrag_2022_50pct_loocv.txt)
 echo "task ${SGE_TASK_ID}: phecode=${phecode}"
 
 cd ~/grants/2027/ninds-r01-feb5/preliminary_data/Aim1/discovery/
