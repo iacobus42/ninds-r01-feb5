@@ -25,7 +25,7 @@ connect_to_duckdb <- function(path, read_only = TRUE, cores = 28, mem_limit = "5
 
 db_path <- "/Shared/lss_jsimmeri/data/pd-db/data.duckdb"
 
-seed_path <- "~/projects/pd-db/R/analysis/r01_seeds.csv"
+seed_path <- "~/grants/2027/ninds-r01-feb5/preliminary_data/Aim1/discovery/schrag_2022.csv"
 
 fit_paths <- glue::glue(
   "/Shared/lss_jsimmeri/data/grants/2027/ninds-r01/aim1/loocv/"
