@@ -25,18 +25,24 @@ connect_to_duckdb <- function(path, read_only = TRUE, cores = 28, mem_limit = "5
 
 db_path <- "/Shared/lss_jsimmeri/data/pd-db/data.duckdb"
 
-seed_path <- "~/projects/pd-db/R/analysis/r01_seeds.csv"
+seed_path <- "~/grants/2027/ninds-r01-feb5/preliminary_data/Aim1/discovery/schrag_2022.csv"
 
 fit_paths <- glue::glue(
   "/Shared/lss_jsimmeri/data/grants/2027/ninds-r01/aim1/phecode_fits/"
 )
 
 # Construct List of Target, Tide Phecodes
-seeds <- read_csv(seed_path)
+seeds <- read_csv(
+  seed_path,
+  col_types = cols(
+    phecode = col_character(),
+    pd_any = col_number(),
+    domain = col_character()
+  ))
 
 args <- commandArgs(trailingOnly = TRUE)
 target_phecode <- args[[1]]
-tide_phecodes <- seeds$phecode[seeds$type == "Not associated" & seeds$phecode != target_phecode]
+exclude_phecodes <- c(seeds$phecode, target_phecode)
 
 if (file.exists(glue::glue("{fit_paths}/{target_phecode}.rds"))) {
   q()
@@ -59,7 +65,7 @@ target <- tbl(db, "aggregated_phecodes") |>
   )
 
 tide <- tbl(db, "aggregated_phecodes") |>
-  filter(phecode %in% tide_phecodes) |>
+  filter(!(phecode %in% exclude_phecodes)) |>
   group_by(strata, case, relative_time_period) |>
   summarize(
     n_events = sum(n_events),
