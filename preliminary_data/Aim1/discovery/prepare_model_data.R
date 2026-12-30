@@ -167,7 +167,20 @@ with_1000_people <- all_phecodes |>
   collect() 
 
 selected_phecodes <- populated |>
-  inner_join(with_1000_people, "phecode")
+  inner_join(with_1000_people, "phecode") |>
+  select(phecode)
+
+# need to also include/force include all seeds
+schrag_2022 <- read_csv(
+  "~/grants/2027/ninds-r01-feb5/preliminary_data/Aim1/discovery/schrag_2022.csv"
+)
+
+selected_phecodes <- selected_phecodes |>
+  bind_rows(
+    schrag_2022 |>
+      select(phecode)
+  ) |>
+  distinct()
 
 write_delim(
   selected_phecodes |> select(phecode),
