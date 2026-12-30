@@ -37,11 +37,10 @@ REVIEWED = {
     "Z9889":  [],          # other postprocedural states: only neighbor is bariatric surgery
 }
 
-# Corrections to the published map itself, where it disagrees with how ICD-9 maps the same diagnosis.
-BASE_FIXES = {
-    "K5904": ["563"],      # chronic idiopathic constipation: published as impaction of intestine (560.2)
-    "R7303": ["250.42"],   # prediabetes: published as intestinal disaccharidase deficiencies (271.3)
-}
+# Optional changes to codes the published map already has. Empty on purpose: published mappings are
+# kept exactly as they are, and this script only adds codes the published map does not have.
+# Example: {"K5904": ["563"]} would move chronic idiopathic constipation out of 560.2 (impaction).
+BASE_FIXES = {}
 
 nodot = lambda s: s.upper().replace(".", "")
 
@@ -285,9 +284,17 @@ def main():
     for p, up in hier.up.items():
         ks = final.loc[final.phecode == p, "dx"]
         assert all(up <= have[k] for k in ks), f"{p}: a parent is missing"
-    for k, want in {"G912": {"331", "331.1"}, "G250": {"333", "333.1"}, "G20A1": {"332"}, "F32A": {"296", "296.2"}, "K5904": {"563"},
+    for k, want in {"G912": {"331", "331.1"}, "G250": {"333", "333.1"}, "G20A1": {"332"}, "F32A": {"296", "296.2"},
                     "G4733": {"327", "327.3", "327.32"}}.items():
         assert have[k] == want, (k, have[k])
+
+    # published codes must be exactly as published, apart from anything listed in BASE_FIXES
+    pub = list(pyreadr.read_r(os.path.join(phecode_dir, "Phecode_map_unrolled.rda")).values())[0]
+    pub = pub[(pub.vocabulary_id == "ICD10CM") & ~pub.code.str.contains("-")]
+    pub = pub.assign(k=pub.code.map(nodot)).groupby("k").phecode.apply(set)
+    moved = [k for k in pub.index if k not in BASE_FIXES and pub[k] != have[k]]
+    assert not moved, f"published mappings changed: {moved[:10]}"
+    print(f"published codes unchanged: {len(pub) - len(BASE_FIXES):,}; codes added: {final.dx.nunique() - len(pub):,}")
 
     print(f"final map: {len(final):,} rows, {final.dx.nunique():,} codes, {final.phecode.nunique():,} phecodes")
     print(detail.method.value_counts().to_string())
