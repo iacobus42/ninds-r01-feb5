@@ -42,6 +42,11 @@ seeds <- read_csv(
 
 args <- commandArgs(trailingOnly = TRUE)
 loocv_phecode <- args[[1]]
+
+if (file.exists(glue::glue("{fit_paths}/{loocv_phecode}.rds"))) {
+  q()
+}
+
 seeds_in <- seeds |> 
   filter(phecode != loocv_phecode) |>
   pull(phecode)
