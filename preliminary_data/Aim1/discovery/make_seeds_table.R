@@ -239,8 +239,7 @@ rest_label_applied <- tbl(db, "phecode_map") |>
     phecode %in% rest_codes
   ) |>
   anti_join(to_remove_for_rest, join_by("icd_version", "dx")) |>
-  select(phecode, icd_version, dx) |>
-  mutate(phecode = paste(phecode, "_rest", sep = ""))
+  select(phecode, icd_version, dx)
 
 candidate_phecodes <- tbl(db, "phecode_map") |>
   filter(
