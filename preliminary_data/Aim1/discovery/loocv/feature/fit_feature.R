@@ -5,11 +5,12 @@ args <- commandArgs(trailingOnly = TRUE)
 feature_index <- as.numeric(args[[1]])
 
 features <- c(
-  "gait", "neck pain", "shoulder pain", "joint stiffness", "tremor", "anxiety", 
-  "depression", "memory", "hearing loss", "smell", "skin sensation", "visual",
-  "pain", "restless legs", "hypersomnia", "insomnia", "other sleep", 
-  "parasomnia", "sleep apnea", "dermatophytosis", "psoriasis", "seborrheic",
-  "constipation", "dizziness", "fatigue", "urinary", "hypotension", "sexual"
+  "anxiety", "psoriasis", "pain", "restless legs", "hypersomnia", 
+  "fatigue", "neck pain", "hypotension", "smell and taste", "dermatophytosis", 
+  "skin sensations", "constipation", "gait", "joint stiffness", 
+  "memory", "tremor", "insomnia", "depression", "dizziness", "hearing loss", 
+  "urinary", "circadian/other sleep", "sleep apnea", "visual disturbances", 
+  "parasomnia", "seborrheic dermatitis", "sexual dysfunction"
 )
 
 target_feature <- features[feature_index]
