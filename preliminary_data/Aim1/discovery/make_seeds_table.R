@@ -229,7 +229,7 @@ rest_codes <- c(
 
 to_remove_for_rest <- tbl(db, "phecode_map") |>
   filter(
-    phecode %in% local(features$phecode)
+    phecode %in% local(schrag_features$phecode)
   ) |>
   select(icd_version, dx) |>
   distinct()
@@ -243,7 +243,7 @@ rest_label_applied <- tbl(db, "phecode_map") |>
 
 candidate_phecodes <- tbl(db, "phecode_map") |>
   filter(
-    !(phecode %in% features$phecode),
+    !(phecode %in% schrag_features$phecode),
     !(phecode %in% exclude),
     !(phecode %in% rest_codes)
   ) |>
