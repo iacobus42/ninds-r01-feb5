@@ -48,7 +48,11 @@ connect_to_duckdb <- function(path, read_only = TRUE, cores = 28, mem_limit = "5
 }
 
 # Generate Model Data for Fitting
-## Find Common Phecodes
+## Find Common Phecodes - only do this for the potential candidate ACFs + seeds
+candidate_phecodes <- tbl(db, "schrag_candidate_phecodes") |>
+  union_all(tbl(db, "schrag_features")) |>
+  select(phecode, icd_version, dx)
+
 db <- connect_to_duckdb(db_path, read_only = FALSE)
 
 outpatient_phecodes <- tbl(db, "outpatient_dx") |>
@@ -63,7 +67,7 @@ outpatient_phecodes <- tbl(db, "outpatient_dx") |>
     ) 
   ) |>
   inner_join(
-    tbl(db, "phecode_map"),
+    candidate_phecodes,
     join_by("icd_version", "dx")
   ) |>
   select(
@@ -83,7 +87,7 @@ inpatient_phecodes <- tbl(db, "inpatient_dx") |>
     ) 
   ) |>
   inner_join(
-    tbl(db, "phecode_map"),
+    candidate_phecodes,
     join_by("icd_version", "dx")
   ) |>
   select(
@@ -106,7 +110,7 @@ facilities_phecodes <- tbl(db, "facilities_dx") |>
     icd_verison = ifelse(icd_version == 9, 9, 10)
   ) |>
   inner_join(
-    tbl(db, "phecode_map"),
+    candidate_phecodes,
     join_by("icd_version", "dx")
   ) |>
   select(
