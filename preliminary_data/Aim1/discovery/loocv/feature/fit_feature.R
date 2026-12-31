@@ -190,7 +190,7 @@ model <- feglm(
 
 write_rds(
   model,
-  glue::glue("{loocv_path}/{target_feature}.rds")
+  glue::glue("{loocv_path}/{stringr::str_replace(target_feature, '\\/', ' ')}.rds")
 )
 
 DBI::dbDisconnect(db)
