@@ -41,8 +41,11 @@ bin_width <- 180
 
 # Generate Model Data for Fitting
 ## Find Common Phecodes - only do this for the potential candidate ACFs + seeds
+schrag_features_icd <- tbl(db, "schrag_features") |>
+  inner_join(tbl(db, "phecode_map"), "phecode") |>
+  select(phecode, icd_version, dx)
 candidate_phecodes <- tbl(db, "schrag_candidate_phecodes") |>
-  union_all(tbl(db, "schrag_features")) |>
+  union_all(schrag_features_icd) |>
   select(phecode, icd_version, dx)
 
 outpatient_phecodes <- tbl(db, "outpatient_dx") |>
