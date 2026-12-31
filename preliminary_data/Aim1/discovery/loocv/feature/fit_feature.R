@@ -1,7 +1,18 @@
 library(tidyverse)
 library(fixest)
 
-target_feature <- "joint stiffness"
+args <- commandArgs(trailingOnly = TRUE)
+feature_index <- args[[1]]
+
+features <- c(
+  "gait", "neck pain", "shoulder pain", "joint stiffness", "tremor", "anxiety", 
+  "depression", "memory", "hearing loss", "smell", "skin sensation", "visual",
+  "pain", "restless legs", "hypersomnia", "insomnia", "other sleep", 
+  "parasomnia", "sleep apnea", "dermatophytosis", "psoriasis", "seborrheic",
+  "constipation", "dizziness", "fatigue", "urinary", "hypotension", "sexual"
+)
+
+target_feature <- features[feature_index]
 
 fixest::setFixest_nthreads(as.integer(Sys.getenv("NSLOTS")))
 fit_paths <- "/Shared/lss_jsimmeri/data/grants/2027/ninds-r01/aim1/schrag_fits/feature/"
@@ -114,6 +125,68 @@ model <- feglm(
 write_rds(
   model,
   glue::glue("{fit_paths}/{target_feature}.rds")
+)
+
+# LOOCV for domain
+loocv_target_phecodes <- tbl(db, "schrag_features") |>
+  semi_join(
+    target_phecodes, "domain"
+  ) |>
+  filter(feature != target_feature)
+
+target <- tbl(db, "aggregated_phecodes") |>
+  semi_join(loocv_target_phecodes, "phecode") |>
+  group_by(
+    strata, case, relative_time_period
+  ) |>
+  summarize(
+    n_events = sum(n_events),
+    .groups = "drop"
+  ) |>
+  right_join(
+    tbl(db, "pop_at_risk"),
+    join_by("strata", "case", "relative_time_period" == "time_period")
+  )
+
+outcomes <- union_all(
+  target |>
+    mutate(
+      code_type = "target"
+    ),
+  tide |>
+    mutate(
+      code_type = "tide"
+    )
+)
+
+model_data <- outcomes |>
+  inner_join(demographics, "strata") |>
+  mutate(age_at_t = floor(age + relative_time_period / 2)) |>
+  select(strata, case, relative_time_period, code_type, n_events, days_at_risk, age_at_t, female) |>
+  collect() |>
+  mutate(
+    n_events = replace_na(n_events, 0)
+  ) |>
+  mutate(
+    interaction_term = code_type == "target" & case == TRUE
+  )
+
+model <- feglm(
+  n_events ~ 
+    i(relative_time_period, case, -20) + 
+    i(relative_time_period, interaction_term, -20) | 
+    code_type^case + code_type^relative_time_period + code_type^age_at_t + code_type^female,
+  data = model_data |> filter(relative_time_period >= -30),
+  family = quasipoisson(),
+  offset = ~ log(days_at_risk),
+  vcov = ~ strata,
+  lean = TRUE
+) |>
+  broom::tidy()
+
+write_rds(
+  model,
+  glue::glue("{loocv_path}/{target_feature}.rds")
 )
 
 DBI::dbDisconnect(db)
