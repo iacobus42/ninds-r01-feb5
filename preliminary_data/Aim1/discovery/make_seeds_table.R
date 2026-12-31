@@ -252,7 +252,7 @@ candidate_phecodes <- tbl(db, "phecode_map") |>
 DBI::dbWriteTable(
   db,
   "schrag_candidate_phecodes",
-  candidate_phecodes,
+  candidate_phecodes |> collect(),
   temporary = FALSE,
   overwrite = TRUE
 )
