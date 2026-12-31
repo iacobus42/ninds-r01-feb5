@@ -14,6 +14,9 @@ features <- c(
 
 target_feature <- features[feature_index]
 
+print(feature_index)
+print(target_feature)
+
 fixest::setFixest_nthreads(as.integer(Sys.getenv("NSLOTS")))
 fit_paths <- "/Shared/lss_jsimmeri/data/grants/2027/ninds-r01/aim1/schrag_fits/feature/"
 loocv_path <- "/Shared/lss_jsimmeri/data/grants/2027/ninds-r01/aim1/loocv/feature/"
