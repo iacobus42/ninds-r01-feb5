@@ -2,7 +2,7 @@ library(tidyverse)
 library(fixest)
 
 args <- commandArgs(trailingOnly = TRUE)
-feature_index <- args[[1]]
+feature_index <- as.numeric(args[[1]])
 
 features <- c(
   "gait", "neck pain", "shoulder pain", "joint stiffness", "tremor", "anxiety", 
