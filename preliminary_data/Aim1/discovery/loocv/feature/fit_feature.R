@@ -126,9 +126,10 @@ model <- feglm(
 ) |>
   broom::tidy()
 
+target_file_name <- stringr::str_replace(target_feature, '\\/', ' ')
 write_rds(
   model,
-  glue::glue("{fit_paths}/{stringr::str_replace(target_feature, '\\/', ' ')}.rds")
+  glue::glue("{fit_paths}/{target_file_name}.rds")
 )
 
 # LOOCV for domain
@@ -190,7 +191,7 @@ model <- feglm(
 
 write_rds(
   model,
-  glue::glue("{loocv_path}/{stringr::str_replace(target_feature, '\\/', ' ')}.rds")
+  glue::glue("{loocv_path}/{target_file_name}.rds")
 )
 
 DBI::dbDisconnect(db)
