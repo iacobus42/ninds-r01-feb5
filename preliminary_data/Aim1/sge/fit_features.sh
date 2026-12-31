@@ -29,5 +29,7 @@
 export OMP_NUM_THREADS=$NSLOTS
 export OPENBLAS_NUM_THREADS=1
 
+echo "task ${SGE_TASK_ID}"
+
 cd ~/grants/2027/ninds-r01-feb5/preliminary_data/Aim1/discovery/loocv/feature/
-apptainer exec "$HOME/r.sif" Rscript fit_feature.R "${SGE_TASK_ID}"
+apptainer exec "$HOME/r.sif" Rscript fit_feature.R "$SGE_TASK_ID"
