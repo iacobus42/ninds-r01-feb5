@@ -144,35 +144,7 @@ phecode_purity |>
   filter(pct_any > 0) |>
   knitr::kable(digits = 1)
 
-# take filters at 50% and 25% PD flagged
-# assign the "majority" domain to that phecode
-schrag_2022 <- phecode_purity |>
-  filter(
-    pct_any >= 50 | phecode == "350.6"
-  ) |>
-  rename(pd_any = pct_any) |>
-  pivot_longer(
-    starts_with("pct"),
-    names_to = "measure",
-    values_to = "percent"
-  ) |>
-  group_by(phecode) |>
-  filter(percent == max(percent)) |>
-  ungroup() |>
-  mutate(domain = stringr::str_replace(measure, "pct_", "")) |>
-  select(phecode, pd_any, domain)
-
-write_csv(
-  schrag_2022,
-  "~/grants/2027/ninds-r01-feb5/preliminary_data/Aim1/discovery/schrag_2022.csv"
-)
-
-write_csv(
-  schrag_2022 |> select(phecode),
-  "~/grants/2027/ninds-r01-feb5/preliminary_data/Aim1/discovery/schrag_2022_50pct_loocv.txt",
-  col_names = FALSE
-)
-
+# retained features
 schrag_features <- tribble(
   ~ "domain", ~ "feature", ~ "phecode",
   "motor", "gait", c(350.2, 741.3),
@@ -207,6 +179,17 @@ schrag_features <- tribble(
   mutate(
     phecode = as.character(phecode)
   )
+
+write_csv(
+  schrag_features,
+  "~/grants/2027/ninds-r01-feb5/preliminary_data/Aim1/discovery/schrag_2022.csv"
+)
+
+write_csv(
+  schrag_features |> select(phecode),
+  "~/grants/2027/ninds-r01-feb5/preliminary_data/Aim1/discovery/schrag_2022_50pct_loocv.txt",
+  col_names = FALSE
+)
 
 # Some phecodes are excluded as candidates because they contain
 # or are contained within one or more of the seed phecodes above
