@@ -54,10 +54,10 @@ target <- tbl(db, "aggregated_phecodes") |>
 
 tide <- tbl(db, "aggregated_phecodes") |>
   anti_join(
-    tbl(db, "schrag_features") |>
-      filter(phecode != target_phecode),
+    tbl(db, "schrag_features"),
     "phecode"
   ) |>
+  filter(phecode != target_phecode) |>
   group_by(strata, case, relative_time_period) |>
   summarize(
     n_events = sum(n_events),
