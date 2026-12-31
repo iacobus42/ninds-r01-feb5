@@ -113,7 +113,7 @@ model <- feglm(
 
 write_rds(
   model,
-  glue::glue("{fit_paths}/{domain}.rds")
+  glue::glue("{fit_paths}/{target_domain}.rds")
 )
 
 DBI::dbDisconnect(db)
