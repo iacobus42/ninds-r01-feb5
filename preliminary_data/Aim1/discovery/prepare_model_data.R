@@ -1,32 +1,8 @@
-# Table of Contents
-# 1. Develop Reference PD Series
-# 2. Calculate IRRs for all phecodes
-# 3. Show correlation between phecode and PD reference series
-# 4. Find phecodes with elevated incidence during the pre-workout period
-# 5. Develop filter using LOOCV using only strict seeds
-# 6. Validate filter using expansion seeds
-# 7. Inspect and select possible misattributions
-
 # Parameters and Initalization
 ## Package Load
 library(tidyverse)
 
-## Paths
-# Where to find the database for the cohort
-db_path <- "/Shared/lss_jsimmeri/data/pd-db/data.duckdb"
-
-# Location of the feglm() fits for the by phecode model
-fit_paths <- glue::glue(
-  "/Shared/lss_jsimmeri/data/grants/2027/ninds-r01/aim1/phecode_fits/"
-)
-
-output_dir <- "/nfsscratch/Users/jsimmeri/pd-db/r01-a0/find_features/"
-#"~/projects/pd-db/r01-a0/aim1/find_features/"
-
-## Parameters
-bin_width <- 180
-
-# Functions
+## Functions
 connect_to_duckdb <- function(path, read_only = TRUE, cores = 28, mem_limit = "512GB", temp_dir = "/nfsscratch/Users/jsimmeri/duckdb_tmp/") {
   if (!dir.exists(temp_dir)) {
     dir.create(temp_dir)
@@ -47,13 +23,27 @@ connect_to_duckdb <- function(path, read_only = TRUE, cores = 28, mem_limit = "5
   return(duckdb_con)
 }
 
+## Paths
+# Where to find the database for the cohort
+db_path <- "/Shared/lss_jsimmeri/data/pd-db/data.duckdb"
+db <- connect_to_duckdb(db_path, read_only = FALSE)
+
+# Location of the feglm() fits for the by phecode model
+fit_paths <- glue::glue(
+  "/Shared/lss_jsimmeri/data/grants/2027/ninds-r01/aim1/phecode_fits/"
+)
+
+output_dir <- "/nfsscratch/Users/jsimmeri/pd-db/r01-a0/find_features/"
+#"~/projects/pd-db/r01-a0/aim1/find_features/"
+
+## Parameters
+bin_width <- 180
+
 # Generate Model Data for Fitting
 ## Find Common Phecodes - only do this for the potential candidate ACFs + seeds
 candidate_phecodes <- tbl(db, "schrag_candidate_phecodes") |>
   union_all(tbl(db, "schrag_features")) |>
   select(phecode, icd_version, dx)
-
-db <- connect_to_duckdb(db_path, read_only = FALSE)
 
 outpatient_phecodes <- tbl(db, "outpatient_dx") |>
   semi_join(
