@@ -128,7 +128,7 @@ model <- feglm(
 
 write_rds(
   model,
-  glue::glue("{fit_paths}/{target_feature}.rds")
+  glue::glue("{fit_paths}/{stringr::str_replace(target_feature, '\\/', ' ')}.rds")
 )
 
 # LOOCV for domain
