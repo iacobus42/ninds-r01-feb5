@@ -1,6 +1,6 @@
 library(tidyverse)
 
-schrag_symptoms <- tribble(
+schrag_icd10 <- tribble(
   ~ domain,      ~ feature,         ~ prefix,
   "motor",       "gait",            "R26",
   "motor",       "neck pain",       "M54.2",
@@ -56,13 +56,13 @@ connect_to_duckdb <- function(path, read_only = TRUE, cores = 28, mem_limit = "5
 }
 
 db_path <- "/Shared/lss_jsimmeri/data/pd-db/data.duckdb"
-db <- connect_to_duckdb(db_path)
+db <- connect_to_duckdb(db_path, FALSE)
 
-phecode_membership <- vector("list", nrow(schrag_symptoms))
-for (i in 1:nrow(schrag_symptoms)) {
-  domain <- schrag_symptoms$domain[[i]]
-  feature <- schrag_symptoms$feature[[i]]
-  codes <- schrag_symptoms$prefix[[i]]
+phecode_membership <- vector("list", nrow(schrag_icd10))
+for (i in 1:nrow(schrag_icd10)) {
+  domain <- schrag_icd10$domain[[i]]
+  feature <- schrag_icd10$feature[[i]]
+  codes <- schrag_icd10$prefix[[i]]
 
   include_pattern <- str_c(
     str_c("^(", str_c(stringr::str_replace(codes, "\\.", ""), collapse = "|"), ")")
@@ -171,6 +171,99 @@ write_csv(
   schrag_2022 |> select(phecode),
   "~/grants/2027/ninds-r01-feb5/preliminary_data/Aim1/discovery/schrag_2022_50pct_loocv.txt",
   col_names = FALSE
+)
+
+schrag_features <- tribble(
+  ~ "domain", ~ "feature", ~ "phecode",
+  "motor", "gait", c(350.2, 741.3),
+  "motor", "tremor", c(333.1, 350.1),
+  "motor", "neck pain", c(761),
+  "motor", "joint stiffness", c(741.2),
+  "psychiatric", "memory", c(292.2, 292.3),
+  "psychiatric", "depression", c(296.2),
+  "psychiatric", "anxiety", c(300.1),
+  "autonomic", "urinary", c(596.5, 599.4, 599.5, 599.9),
+  "autonomic", "constipation", c(563),
+  "autonomic", "dizziness", c(386.9),
+  "autonomic", "fatigue", c(798),
+  "autonomic", "hypotension", c(458),
+  "autonomic", "sexual dysfunction", c(605),
+  "sensory", "smell and taste", c(350.6),
+  "sensory", "hearing loss", c(389),
+  "sensory", "visual disturbances", c(368.9),
+  "sensory", "skin sensations", c(687.4),
+  "sensory", "pain", c(338, 355.1),
+  "sleep", "restless legs", c(327.71),
+  "sleep", "hypersomnia", c(327.1),
+  "sleep", "insomnia", c(327.4),
+  "sleep", "circadian/other sleep", c(327.6),
+  "sleep", "parasomnia", c(327.5),
+  "sleep", "sleep apnea", c(327.3),
+  "skin", "dermatophytosis", c(110.1),
+  "skin", "psoriasis", c(696),
+  "skin", "seborrheic dermatitis", c(690.1)
+) |>
+  unnest("phecode") |>
+  mutate(
+    phecode = as.character(phecode)
+  )
+
+# Some phecodes are excluded as candidates because they contain
+# or are contained within one or more of the seed phecodes above
+# For instances where the seed phecode contains sub-codes, remove
+# those subcodes completely. 
+# If the seed is a subcode, take the parent code and define a "rest"
+# which are all other members of the parent
+
+exclude <- c(
+  "296.22", "300.11", "300.12", "300.13", "458.1", "458.2", "458.9",
+  "798.1", "110.11", "110.12", "110.13", "327", "327.31", "327.32", "327.41", 
+  "327.7", "338.1", "338.2", "368.91", "389.1", "389.2", "696.2",
+  "696.3", "696.4", "696.41", "696.42"
+)
+
+rest_codes <- c(
+  "292", "296", "300", "333", "350", "386", "596", "599", "741", "110", "355",
+  "368", "687", "690"
+)
+
+to_remove_for_rest <- tbl(db, "phecode_map") |>
+  filter(
+    phecode %in% local(features$phecode)
+  ) |>
+  select(icd_version, dx) |>
+  distinct()
+
+rest_label_applied <- tbl(db, "phecode_map") |>
+  filter(
+    phecode %in% rest_codes
+  ) |>
+  anti_join(to_remove_for_rest, join_by("icd_version", "dx")) |>
+  select(phecode, icd_version, dx) |>
+  mutate(phecode = paste(phecode, "_rest", sep = ""))
+
+candidate_phecodes <- tbl(db, "phecode_map") |>
+  filter(
+    !(phecode %in% features$phecode),
+    !(phecode %in% exclude),
+    !(phecode %in% rest_codes)
+  ) |>
+  union_all(rest_label_applied)
+
+DBI::dbWriteTable(
+  db,
+  "schrag_candidate_phecodes",
+  candidate_phecodes,
+  temporary = FALSE,
+  overwrite = TRUE
+)
+
+DBI::dbWriteTable(
+  db,
+  "schrag_features",
+  schrag_features,
+  temporary = FALSE,
+  overwrite = TRUE
 )
 
 DBI::dbDisconnect(db)
